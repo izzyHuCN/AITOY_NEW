@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+state/
+releases/
+build/
+firmware/build/
+firmware/sdkconfig
+firmware/sdkconfig.old
+firmware/managed_components/
+firmware/dependencies.lock
+*.pem
+*.key

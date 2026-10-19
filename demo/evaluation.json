@@ -1,0 +1,29 @@
+{
+  "purpose": "Framework smoke cases only; not a representative child-speech dataset or an 80% claim",
+  "cases": [
+    {"query":"你是谁呀","answer_id":"identity"},
+    {"query":"请介绍一下你自己","answer_id":"identity"},
+    {"query":"你叫什么名字？","answer_id":"identity"},
+    {"query":"你的灯是什么颜色呀","answer_id":"light"},
+    {"query":"你的彩蛋是什么样的？","answer_id":"eggs"},
+    {"query":"你抱着什么呀","answer_id":"eggs"},
+    {"query":"你的耳朵会发光吗？","answer_id":"ears"},
+    {"query":"你的后腿是什么样的呀","answer_id":"legs"},
+    {"query":"你站着高还是坐着高？","answer_id":"legs"},
+    {"query":"你的鼻子会动吗？","answer_id":"nose"},
+    {"query":"你戴帽子吗？","answer_id":"hat"},
+    {"query":"你有没有帽子？","answer_id":"hat"},
+    {"query":"你是谁","confidence_milli":100,"answer_id":null},
+    {"query":"我不想知道你是谁","answer_id":null},
+    {"query":"圣诞老人是谁","answer_id":null},
+    {"query":"小熊的帽子是什么颜色","answer_id":null},
+    {"query":"今天天气怎么样","answer_id":null},
+    {"query":"为什么天空是蓝色的","answer_id":null},
+    {"query":"现在几点了","answer_id":null},
+    {"query":"打开灯圈","answer_id":null},
+    {"query":"播放一首音乐","answer_id":null},
+    {"query":"不要介绍你自己","answer_id":null},
+    {"query":"你不戴帽子吗","answer_id":null},
+    {"query":"","answer_id":null}
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "role": "rabbit_r26",
+  "locale": "zh",
+  "version": 1,
+  "records": [
+    {
+      "answer_id": "identity",
+      "pattern": "你是谁",
+      "text": "蹦蹦！我是圣诞兔子，胡萝卜饼干呢？",
+      "audio_id": "boot",
+      "required_any": "你|自己",
+      "forbidden": "圣诞老人|小熊|机器狗",
+      "kind": "answer"
+    },
+    {
+      "answer_id": "identity",
+      "pattern": "你叫什么名字",
+      "text": "蹦蹦！我是圣诞兔子，胡萝卜饼干呢？",
+      "audio_id": "boot",
+      "required_any": "你|自己",
+      "forbidden": "圣诞老人|小熊|机器狗",
+      "kind": "answer"
+    },
+    {
+      "answer_id": "identity",
+      "pattern": "介绍一下你自己",
+      "text": "蹦蹦！我是圣诞兔子，胡萝卜饼干呢？",
+      "audio_id": "boot",
+      "required_any": "你|自己",
+      "forbidden": "圣诞老人|小熊|机器狗",
+      "kind": "answer"
+    },
+    {
+      "answer_id": "hat",
+      "pattern": "你戴帽子吗",
+      "text": "我不戴帽子，头顶就顶着长耳朵。",
+      "audio_id": "hat_1",
+      "required_any": "你",
+      "forbidden": "",
+      "kind": "answer"
+    },
+    {
+      "answer_id": "hat",
+      "pattern": "你有没有帽子",
+      "text": "我不戴帽子，头顶就顶着长耳朵。",
+      "audio_id": "hat_1",
+      "required_any": "你",
+      "forbidden": "",
+      "kind": "answer"
+    },
+    {
+      "answer_id": "hat",
+      "pattern": "你的头上有什么",
+      "text": "我不戴帽子，头顶就顶着长耳朵。",
+      "audio_id": "hat_1",
+      "required_any": "你",
+      "forbidden": "",
+      "kind": "answer"
+    },
+    {
+      "answer_id": "light",
+      "pattern": "你会发什么光",
+      "text": "我一亮就是暖黄的光，从里面透。",
+      "audio_id": "belly_1",
+      "required_any": "你|光|灯",
+      "forbidden": "",
+      "kind": "answer"
+    },
+    {
+      "answer_id": "light",
+      "pattern": "你的灯是什么颜色",
+      "text": "我一亮就是暖黄的光，从里面透。",
+      "audio_id": "belly_1",
+      "required_any": "你|光|灯",
+      "forbidden": "",
+      "kind": "answer"
+    },
+    {
+      "answer_id": "light",
+      "pattern": "你发的光是什么颜色",
+      "text": "我一亮就是暖黄的光，从里面透。",
+      "audio_id": "belly_1",
+      "required_any": "你|光|灯",
+      "forbidden": "",
+      "kind": "answer"
+    },
+    {
+      "answer_id": "eggs",
+      "pattern": "你抱着什么",
+      "text": "我抱着彩蛋，两颗蛋都亮着光。",
+      "audio_id": "belly_3",
+      "required_any": "你|彩蛋",
+      "forbidden": "",
+      "kind": "answer"
+    },
+    {
+      "answer_id": "eggs",
+      "pattern": "你的彩蛋是什么样的",
+      "text": "我抱着彩蛋，两颗蛋都亮着光。",
+      "audio_id": "belly_3",
+      "required_any": "你|彩蛋",
+      "forbidden": "",
+      "kind": "answer"
+    },
+    {
+      "answer_id": "eggs",
+      "pattern": "你手里有什么",
+      "text": "我抱着彩蛋，两颗蛋都亮着光。",
+      "audio_id": "belly_3",
+      "required_any": "你|彩蛋",
+      "forbidden": "",
+      "kind": "answer"
+    },
+    {
+      "answer_id": "ears",
+      "pattern": "你的耳朵是什么样的",
+      "text": "我的长耳朵竖着，光从耳尖透。",
+      "audio_id": "head_2",
+      "required_any": "你|耳朵",
+      "forbidden": "",
+      "kind": "answer"
+    },
+    {
+      "answer_id": "ears",
+      "pattern": "你的耳朵会发光吗",
+      "text": "我的长耳朵竖着，光从耳尖透。",
+      "audio_id": "head_2",
+      "required_any": "你|耳朵",
+      "forbidden": "",
+      "kind": "answer"
+    },
+    {
+      "answer_id": "ears",
+      "pattern": "你的长耳朵好漂亮",
+      "text": "我的长耳朵竖着，光从耳尖透。",
+      "audio_id": "head_2",
+      "required_any": "你|耳朵",
+      "forbidden": "",
+      "kind": "answer"
+    },
+    {
+      "answer_id": "legs",
+      "pattern": "你的腿长吗",
+      "text": "我的后腿长，站着比坐着高一截。",
+      "audio_id": "foot_1",
+      "required_any": "你",
+      "forbidden": "",
+      "kind": "answer"
+    },
+    {
+      "answer_id": "legs",
+      "pattern": "你的后腿是什么样的",
+      "text": "我的后腿长，站着比坐着高一截。",
+      "audio_id": "foot_1",
+      "required_any": "你",
+      "forbidden": "",
+      "kind": "answer"
+    },
+    {
+      "answer_id": "legs",
+      "pattern": "你站着高还是坐着高",
+      "text": "我的后腿长，站着比坐着高一截。",
+      "audio_id": "foot_1",
+      "required_any": "你",
+      "forbidden": "",
+      "kind": "answer"
+    },
+    {
+      "answer_id": "nose",
+      "pattern": "你的鼻子在做什么",
+      "text": "别碰鼻子，它一动一动在闻青草。",
+      "audio_id": "nose_1",
+      "required_any": "你|鼻子",
+      "forbidden": "",
+      "kind": "answer"
+    },
+    {
+      "answer_id": "nose",
+      "pattern": "你的鼻子会动吗",
+      "text": "别碰鼻子，它一动一动在闻青草。",
+      "audio_id": "nose_1",
+      "required_any": "你|鼻子",
+      "forbidden": "",
+      "kind": "answer"
+    },
+    {
+      "answer_id": "fallback_wake",
+      "pattern": "",
+      "text": "蹦！我在这儿，蹦蹦跳跳的！",
+      "audio_id": "wake",
+      "required_any": "",
+      "forbidden": "",
+      "kind": "fallback"
+    },
+    {
+      "answer_id": "fallback_head_1",
+      "pattern": "",
+      "text": "拍拍我的头，长耳朵亮出一圈光。",
+      "audio_id": "head_1",
+      "required_any": "",
+      "forbidden": "",
+      "kind": "fallback"
+    },
+    {
+      "answer_id": "fallback_hand_1",
+      "pattern": "",
+      "text": "你握住我的手，我正抱着彩蛋。",
+      "audio_id": "hand_1",
+      "required_any": "",
+      "forbidden": "",
+      "kind": "fallback"
+    }
+  ]
+}

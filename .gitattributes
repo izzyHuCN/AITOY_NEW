@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.bin -text
+*.pak -text
+*.ogg -text
+*.docx -text
+*.sig -text
+*.pub text eol=lf

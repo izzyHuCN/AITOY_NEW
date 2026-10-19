@@ -1,0 +1,508 @@
+{
+  "scope": "Harness sessions for C:/AITOY only; public message blocks; no reasoning/tool bodies copied",
+  "sessions": 50,
+  "records": 125972,
+  "public_messages": 2469,
+  "index": [
+    {
+      "id": "041a559e-f737-477a-ae7f-ce1704f87595",
+      "title": "你是只读侦察员，任务：把 C:\\",
+      "parent": "session-9c303005-d739-418c-8d48-49641e4c08ff",
+      "modified": "2026-10-07T11:37:51",
+      "records": 284,
+      "user_messages": 4,
+      "public_assistant_messages": 2,
+      "sha256": "a5de3c35163c08e95e4ef52b619c77e30ae2687e494d4e4df0fee06b7b77965f"
+    },
+    {
+      "id": "095cd51d-dce7-4e9f-93eb-1af15ec24b2f",
+      "title": "你是一次离线资料准备的执行",
+      "parent": "session-e4bf29c8-5995-4c60-b9b2-df683cffe356",
+      "modified": "2026-10-14T00:27:22",
+      "records": 748,
+      "user_messages": 5,
+      "public_assistant_messages": 2,
+      "sha256": "e9c34c0d476cfcd5f6aac30efee320729c2603ec077bf3c0268263350a4de6d7"
+    },
+    {
+      "id": "09a533bf-74dc-4f18-81bb-2692b5de2b7e",
+      "title": "你在 C:\\AITOY 工作区执行一次**",
+      "parent": "session-9c303005-d739-418c-8d48-49641e4c08ff",
+      "modified": "2026-10-06T00:00:38",
+      "records": 224,
+      "user_messages": 9,
+      "public_assistant_messages": 5,
+      "sha256": "4c33d5390635df13be08b762be6e5b6a15841f9e678a301ea6522afd398a7ef5"
+    },
+    {
+      "id": "12a1f7bd-3d94-4ec3-8ab9-8fc7a2827315",
+      "title": "任务：为「AIToy 玩偶接入新闻",
+      "parent": "session-e4bf29c8-5995-4c60-b9b2-df683cffe356",
+      "modified": "2026-10-14T00:28:49",
+      "records": 1173,
+      "user_messages": 5,
+      "public_assistant_messages": 16,
+      "sha256": "e138f9166e477f17005c0ff3f0ab123eac08e592c4fc7651a72a3ada240a8185"
+    },
+    {
+      "id": "210296b2-4a5d-4e78-9385-eb4f9f22ce13",
+      "title": "你在 C:\\AITOY 工作区执行一次**",
+      "parent": "session-9c303005-d739-418c-8d48-49641e4c08ff",
+      "modified": "2026-10-05T23:59:17",
+      "records": 127,
+      "user_messages": 5,
+      "public_assistant_messages": 10,
+      "sha256": "4436bf3be693173ea5eb232b0f87adda785a59549c3d375be19f00cb85f4b066"
+    },
+    {
+      "id": "2c8ef8f5-4df4-411b-bfa1-b0648e68bc28",
+      "title": "只读盘点任务（禁止任何写操",
+      "parent": "session-9c303005-d739-418c-8d48-49641e4c08ff",
+      "modified": "2026-10-06T00:00:50",
+      "records": 80,
+      "user_messages": 4,
+      "public_assistant_messages": 3,
+      "sha256": "d860c95b8b1cb746a8bd4913f5e0569a3f50347d4dcd2dc9ac84d3fe967b1d3e"
+    },
+    {
+      "id": "2d327076-4a32-4e25-a50e-b86f70ec2c65",
+      "title": "<system-reminder> You are teammate \"app-",
+      "parent": "session-aaced392-c1a2-4398-a3f2-3f543140a17a",
+      "modified": "2026-10-15T17:20:25",
+      "records": 110,
+      "user_messages": 5,
+      "public_assistant_messages": 1,
+      "sha256": "6f65a03ba3762b30fac25d86ad1b7d995f6f0cfbe521d55b1be77713531a8a1e"
+    },
+    {
+      "id": "381fe16b-6c82-40f2-a553-8348e9efe0c8",
+      "title": "你是只读侦察员，任务：摸清",
+      "parent": "session-9c303005-d739-418c-8d48-49641e4c08ff",
+      "modified": "2026-10-07T11:38:33",
+      "records": 250,
+      "user_messages": 4,
+      "public_assistant_messages": 18,
+      "sha256": "db9a273630c48c73296ccd4ad35ae0b14740a66998ec83636dd1d8bf3ccad0cf"
+    },
+    {
+      "id": "3a742115-2fe3-4b9d-a650-870c28b52daa",
+      "title": "你在 C:\\AITOY 工作区执行一次**",
+      "parent": "session-9c303005-d739-418c-8d48-49641e4c08ff",
+      "modified": "2026-10-06T00:02:08",
+      "records": 338,
+      "user_messages": 4,
+      "public_assistant_messages": 2,
+      "sha256": "cc10a8103e651252790beefb1c764f3b80f0c5b84563119804d21e40531f75db"
+    },
+    {
+      "id": "3b613d73-9c75-43cd-a09e-5149c35221d9",
+      "title": "你在修一个真实项目（C:\\AITOY",
+      "parent": "session-9c303005-d739-418c-8d48-49641e4c08ff",
+      "modified": "2026-10-06T10:50:55",
+      "records": 108,
+      "user_messages": 4,
+      "public_assistant_messages": 2,
+      "sha256": "d5bc6f0e47fb659ed69c46eebe72738770f99f9364ef9091ed17903762cb6805"
+    },
+    {
+      "id": "3bcfe382-75b2-4b05-8ee5-9b80e803517f",
+      "title": "任务：把音乐候选从「固定取",
+      "parent": "session-e4bf29c8-5995-4c60-b9b2-df683cffe356",
+      "modified": "2026-10-14T01:39:41",
+      "records": 3086,
+      "user_messages": 8,
+      "public_assistant_messages": 5,
+      "sha256": "c81b4d73f0e75d4405af809f4033d77d27b28c93627eefef65f485795a567533"
+    },
+    {
+      "id": "3dd423d3-1c1a-4d7c-80fe-6190a2206e4d",
+      "title": "你是只读调查员。工作区 C:\\AIT",
+      "parent": "09a533bf-74dc-4f18-81bb-2692b5de2b7e",
+      "modified": "2026-10-05T23:58:40",
+      "records": 45,
+      "user_messages": 5,
+      "public_assistant_messages": 2,
+      "sha256": "7fbaaec7df54675ce4f2d78d0ba1c9cfcf4c6ede75d476c79d98407becb27a9b"
+    },
+    {
+      "id": "3efacdc1-5cb4-46a0-84a1-ed41291c50e5",
+      "title": "你在 Windows 工作目录 C:\\AITOY 下",
+      "parent": "session-e4bf29c8-5995-4c60-b9b2-df683cffe356",
+      "modified": "2026-10-13T18:15:52",
+      "records": 93,
+      "user_messages": 5,
+      "public_assistant_messages": 2,
+      "sha256": "33800e5b5c65075b817b1f07d7cfa3fe33fd2c318af2e858123916f17f8f5f88"
+    },
+    {
+      "id": "44c8c7d9-24ad-4d06-b8c0-54602eeb69e7",
+      "title": "你是修复子代理，只负责一个",
+      "parent": "session-e4bf29c8-5995-4c60-b9b2-df683cffe356",
+      "modified": "2026-10-14T01:22:12",
+      "records": 525,
+      "user_messages": 5,
+      "public_assistant_messages": 13,
+      "sha256": "28f1b773c165a23f1fa718d80ef3c91fca6f683576b84d24123277517cc12fb7"
+    },
+    {
+      "id": "455f112b-1c7d-484c-8857-9cf2349fb68d",
+      "title": "你是一个独立子代理，在 Window",
+      "parent": "session-e4bf29c8-5995-4c60-b9b2-df683cffe356",
+      "modified": "2026-10-14T13:00:04",
+      "records": 3544,
+      "user_messages": 8,
+      "public_assistant_messages": 4,
+      "sha256": "3b56c4b5d0195da11aaf8e0d10f0a2e60c291868669065902712beeef99021d2"
+    },
+    {
+      "id": "4586655a-b3fe-4bdc-8cdb-f310da56c9c1",
+      "title": "你是新闻小候选第五轮的实施",
+      "parent": "session-e4bf29c8-5995-4c60-b9b2-df683cffe356",
+      "modified": "2026-10-14T13:15:51",
+      "records": 1107,
+      "user_messages": 5,
+      "public_assistant_messages": 4,
+      "sha256": "eb43fe5247551d32dffd0c01af72be6e21f90f687176529767c823ced1990c2a"
+    },
+    {
+      "id": "46a27ac3-9720-46bb-8374-247d93d8ecc4",
+      "title": "你是「天气候选修 bug」子代理",
+      "parent": "session-e4bf29c8-5995-4c60-b9b2-df683cffe356",
+      "modified": "2026-10-14T01:02:48",
+      "records": 1210,
+      "user_messages": 5,
+      "public_assistant_messages": 4,
+      "sha256": "b5dfb54d43e7dce482dddf737ccb6b858b121bb3b462b3bcea7cc306ed34d0b0"
+    },
+    {
+      "id": "537d1204-91ec-43c9-9730-93102175008c",
+      "title": "只读盘点任务（禁止任何写操",
+      "parent": "session-9c303005-d739-418c-8d48-49641e4c08ff",
+      "modified": "2026-10-06T00:03:20",
+      "records": 134,
+      "user_messages": 4,
+      "public_assistant_messages": 8,
+      "sha256": "51e23923e88e2908481f4f000ffa180d9e5a899868634d5871ac6c2c062be03c"
+    },
+    {
+      "id": "57d76ae7-cc1e-4950-9a47-2549020699f0",
+      "title": "只读调查，绝对不要修改任何",
+      "parent": "session-09e41dd2-efdf-44be-8d74-614e0b291083",
+      "modified": "2026-10-19T10:28:25",
+      "records": 718,
+      "user_messages": 7,
+      "public_assistant_messages": 1,
+      "sha256": "d8c1f196cce2ea5e667faa56c928cea62668701b593d32df5c37d8d556e60aa6"
+    },
+    {
+      "id": "5f62b8b6-a92c-4ff8-8642-b8e53b39901f",
+      "title": "你在 C:\\AITOY 工作区执行一次**",
+      "parent": "session-9c303005-d739-418c-8d48-49641e4c08ff",
+      "modified": "2026-10-05T23:58:52",
+      "records": 142,
+      "user_messages": 4,
+      "public_assistant_messages": 3,
+      "sha256": "bd022ded653748820ef83cd00654d59cd45249a030278d2f5b0ba5208a4b9e3b"
+    },
+    {
+      "id": "791fe856-55d7-47b4-9906-d759bbaa8afd",
+      "title": "你在 C:\\AITOY 仓库做**只读**数",
+      "parent": "session-0b497370-a42b-436e-9f8b-d6a3b8295379",
+      "modified": "2026-10-15T17:27:28",
+      "records": 229,
+      "user_messages": 5,
+      "public_assistant_messages": 1,
+      "sha256": "8a8e1238951447d4548046a35ffaec5676e5551fa3a33558182e372d1e81f660"
+    },
+    {
+      "id": "7c826024-8622-44fa-94f3-2f4b6e95d8f8",
+      "title": "你在 C:\\AITOY 工作区执行一次**",
+      "parent": "session-9c303005-d739-418c-8d48-49641e4c08ff",
+      "modified": "2026-10-05T23:59:28",
+      "records": 202,
+      "user_messages": 4,
+      "public_assistant_messages": 3,
+      "sha256": "da61cad872446e277e40e47715f1b992accf54ac1543e3d260459e8eb4fe3c55"
+    },
+    {
+      "id": "83ba9878-7e6e-4e31-9488-ac7632a63819",
+      "title": "你是 AITOY 项目的技术调研员。",
+      "parent": "session-09e41dd2-efdf-44be-8d74-614e0b291083",
+      "modified": "2026-10-18T19:00:15",
+      "records": 362,
+      "user_messages": 4,
+      "public_assistant_messages": 17,
+      "sha256": "74e629a5643345bec73b90f8db360147556a25c23cdc1b5f4db39700ef38f315"
+    },
+    {
+      "id": "8b248cc4-8606-4ff8-8e14-5278f4942bb8",
+      "title": "你是只读调查员。工作区 C:\\AIT",
+      "parent": "09a533bf-74dc-4f18-81bb-2692b5de2b7e",
+      "modified": "2026-10-05T23:59:12",
+      "records": 61,
+      "user_messages": 5,
+      "public_assistant_messages": 2,
+      "sha256": "89320bdb72a2c6c7cf20fd35aca165fdd32789ccf0d3298669dba46a4c8d743f"
+    },
+    {
+      "id": "9c516161-dfa4-40cd-bb08-a69e43d7a1f6",
+      "title": "只读调查，绝对不要修改任何",
+      "parent": "session-09e41dd2-efdf-44be-8d74-614e0b291083",
+      "modified": "2026-10-19T10:24:37",
+      "records": 467,
+      "user_messages": 5,
+      "public_assistant_messages": 2,
+      "sha256": "1474c88083023e61784f6b71163b2039058e317823fa5130eed935d86341c42e"
+    },
+    {
+      "id": "a514d2fe-1d21-4685-a452-15b5a75fa2ce",
+      "title": "任务：音乐播放链**只读调研 +",
+      "parent": "session-e4bf29c8-5995-4c60-b9b2-df683cffe356",
+      "modified": "2026-10-14T00:33:36",
+      "records": 945,
+      "user_messages": 5,
+      "public_assistant_messages": 2,
+      "sha256": "62917ee3af00c762cd0f122329d40f6eb93a6f500d6ba25b24d8ed69d2eaacc2"
+    },
+    {
+      "id": "a76c1c01-503c-41b3-9997-fbb8ecc42a62",
+      "title": "STRICT READ-ONLY TASK. Workspace: C:\\AIT",
+      "parent": "d8168dea-4648-4d2c-8d8c-84002f7ee320",
+      "modified": "2026-10-06T00:04:16",
+      "records": 334,
+      "user_messages": 4,
+      "public_assistant_messages": 2,
+      "sha256": "880360b16d5c829bc62d60a117ea4158dbc4ecb720cae24100daa36e8c383213"
+    },
+    {
+      "id": "a9209251-0014-420d-8f23-4190b85160f9",
+      "title": "你在修一个真实项目（C:\\AITOY",
+      "parent": "session-9c303005-d739-418c-8d48-49641e4c08ff",
+      "modified": "2026-10-06T10:57:29",
+      "records": 259,
+      "user_messages": 5,
+      "public_assistant_messages": 13,
+      "sha256": "c41c87716f491225bf00bbc9ded82db3cbb747e1b209ed02f55cafc0b0c09f27"
+    },
+    {
+      "id": "bbf74ed3-fc0d-4cd0-b084-91b12ac13924",
+      "title": "你在 C:\\AITOY 工作区执行一次**",
+      "parent": "session-9c303005-d739-418c-8d48-49641e4c08ff",
+      "modified": "2026-10-06T00:01:38",
+      "records": 328,
+      "user_messages": 4,
+      "public_assistant_messages": 6,
+      "sha256": "a9e2c318c624ac7e9873a4cc5a6dfbbc729e8476f0153bacdac49669ca8eded0"
+    },
+    {
+      "id": "c3b5aac6-7664-4701-a4e1-c51cff7875e0",
+      "title": "你是调研员，只做只读调研，",
+      "parent": "session-09e41dd2-efdf-44be-8d74-614e0b291083",
+      "modified": "2026-10-19T10:56:58",
+      "records": 188,
+      "user_messages": 4,
+      "public_assistant_messages": 5,
+      "sha256": "c9b22eb8b7bd3eba553085ea040b188a17dd616c3a0440b17f1e77ae7db1f530"
+    },
+    {
+      "id": "c4f96ab8-8c57-4b20-9827-86d819e0d193",
+      "title": "你是一个独立子代理，在 Window",
+      "parent": "session-e4bf29c8-5995-4c60-b9b2-df683cffe356",
+      "modified": "2026-10-14T12:34:14",
+      "records": 881,
+      "user_messages": 5,
+      "public_assistant_messages": 3,
+      "sha256": "b21288aa3b4f3e05191b86e33a3d1a628df7378fbd96cf7d24ecb68b7773d705"
+    },
+    {
+      "id": "c5847db0-ee96-4093-90a6-25608db4198a",
+      "title": "你在 C:\\AITOY 仓库做**只读**资",
+      "parent": "session-0b497370-a42b-436e-9f8b-d6a3b8295379",
+      "modified": "2026-10-15T17:30:05",
+      "records": 405,
+      "user_messages": 5,
+      "public_assistant_messages": 2,
+      "sha256": "dfbeec47eb4f0d2e34f06511549691062b89b6bb8a2b6864dabc1813f27611f9"
+    },
+    {
+      "id": "c6dfb0d9-0591-418c-969c-05d205607961",
+      "title": "你在 Windows 工作目录 C:\\AITOY 下",
+      "parent": "session-e4bf29c8-5995-4c60-b9b2-df683cffe356",
+      "modified": "2026-10-13T18:14:56",
+      "records": 57,
+      "user_messages": 5,
+      "public_assistant_messages": 2,
+      "sha256": "f4f15d8b0b53d0b1d58774fc682c1d5eb2b06f8ba6fc74c8e2fcab949172c096"
+    },
+    {
+      "id": "cf68b137-a1df-4426-9045-291f89479b5b",
+      "title": "STRICT READ-ONLY TASK. Workspace: C:\\AIT",
+      "parent": "d8168dea-4648-4d2c-8d8c-84002f7ee320",
+      "modified": "2026-10-06T00:03:25",
+      "records": 140,
+      "user_messages": 4,
+      "public_assistant_messages": 6,
+      "sha256": "21f6c2d9deb6721fdfd38505e887444518f5dda232b67bfb1e973ea293dac85a"
+    },
+    {
+      "id": "d66de2cf-1b15-44c7-b33d-b91336ef7bef",
+      "title": "你在 C:\\AITOY 工作区执行一次**",
+      "parent": "session-9c303005-d739-418c-8d48-49641e4c08ff",
+      "modified": "2026-10-05T23:59:06",
+      "records": 196,
+      "user_messages": 4,
+      "public_assistant_messages": 7,
+      "sha256": "8385c383ac52fba9804a6ad004496895710c1278dad72865825c1bdbcbbb2261"
+    },
+    {
+      "id": "d8168dea-4648-4d2c-8d8c-84002f7ee320",
+      "title": "你在 C:\\AITOY 工作区执行一次**",
+      "parent": "session-9c303005-d739-418c-8d48-49641e4c08ff",
+      "modified": "2026-10-06T00:04:22",
+      "records": 361,
+      "user_messages": 7,
+      "public_assistant_messages": 14,
+      "sha256": "f1c8d5ef28dd15387c96c66b3c9b072d0e67dc79222638d4f9eed78663e3d98e"
+    },
+    {
+      "id": "dabbcd68-2008-4844-884a-d2efd0ac033f",
+      "title": "你是只读侦察员，任务：把 C:\\",
+      "parent": "session-9c303005-d739-418c-8d48-49641e4c08ff",
+      "modified": "2026-10-07T11:36:47",
+      "records": 284,
+      "user_messages": 4,
+      "public_assistant_messages": 9,
+      "sha256": "c6d404513e7de0a356978a91c97c7329638ffc2c94282fec90c6bb05bf41fb5d"
+    },
+    {
+      "id": "db9f0662-03f8-48c5-b4b8-d975eddc6e34",
+      "title": "你是修复子代理，只负责一个",
+      "parent": "session-e4bf29c8-5995-4c60-b9b2-df683cffe356",
+      "modified": "2026-10-14T01:23:52",
+      "records": 801,
+      "user_messages": 5,
+      "public_assistant_messages": 3,
+      "sha256": "182ff20619fb8eb0bf063c63c9f735e0a33cf25db3eb9d4b3506acd054c79235"
+    },
+    {
+      "id": "dc48074b-ac61-491a-bd04-09a7aa5b38b6",
+      "title": "你是 AITOY 项目的排障研究员。",
+      "parent": "session-09e41dd2-efdf-44be-8d74-614e0b291083",
+      "modified": "2026-10-19T00:12:22",
+      "records": 782,
+      "user_messages": 6,
+      "public_assistant_messages": 4,
+      "sha256": "2c743b0903dda088a49cf6fc146f1fb250a451866bbeb9e8bb69bd76bec07f95"
+    },
+    {
+      "id": "f37bafcd-0db0-44a8-8c8c-d6e49f2b5faf",
+      "title": "你是「新闻候选修 bug」子代理",
+      "parent": "session-e4bf29c8-5995-4c60-b9b2-df683cffe356",
+      "modified": "2026-10-14T00:56:46",
+      "records": 666,
+      "user_messages": 4,
+      "public_assistant_messages": 3,
+      "sha256": "c4bb0be29d31de2b8774c49f8e357f2c9b791296f2077a1c3ad5726d2f2cd192"
+    },
+    {
+      "id": "faf9d648-fd58-43f6-9b35-c21af54cb1a8",
+      "title": "你是只读侦察员，任务：把 C:\\",
+      "parent": "session-9c303005-d739-418c-8d48-49641e4c08ff",
+      "modified": "2026-10-07T11:35:31",
+      "records": 298,
+      "user_messages": 4,
+      "public_assistant_messages": 2,
+      "sha256": "a8f59256be4cb06a71bcb30d2724a3bb4f076255fbf36f477ed7a9e926b4f297"
+    },
+    {
+      "id": "import-01a11ac2-7a99-7e20-a28e-399d43a6c573",
+      "title": "Codex · 了解一下项目，了解一下我用zcode工作区和deepseekharness工作区在这个文件夹中打开的所有对话记录和工作流程，你就能了解到我现在…",
+      "parent": null,
+      "modified": "2026-10-10T15:38:39",
+      "records": 3092,
+      "user_messages": 75,
+      "public_assistant_messages": 125,
+      "sha256": "7d4296f0a70492848d7c7fa5e47809a37d515d5ed486e02503d716e9e4b6af4d"
+    },
+    {
+      "id": "session-09e41dd2-efdf-44be-8d74-614e0b291083",
+      "title": "排查新板子音频问题",
+      "parent": null,
+      "modified": "2026-10-19T14:39:58",
+      "records": 6984,
+      "user_messages": 98,
+      "public_assistant_messages": 37,
+      "sha256": "a2aa1aa212b70d9928d1020523f0e23c11ebc33882950b7005c30af613ac2078"
+    },
+    {
+      "id": "session-0b497370-a42b-436e-9f8b-d6a3b8295379",
+      "title": "App 侧接手与 177 套准备",
+      "parent": null,
+      "modified": "2026-10-17T22:44:45",
+      "records": 8492,
+      "user_messages": 85,
+      "public_assistant_messages": 40,
+      "sha256": "a3b7806eff01690157ea7a66adf3e05d5f1224691243f8cdc1363e683f23a4ef"
+    },
+    {
+      "id": "session-3224c745-3b8a-4d03-bcb8-be4a8df3ed3b",
+      "title": "圣诞精灵通用触摸三语音频",
+      "parent": null,
+      "modified": "2026-10-14T11:49:36",
+      "records": 567,
+      "user_messages": 7,
+      "public_assistant_messages": 3,
+      "sha256": "21a9bd94b893b6fb2891dfff2a897c30a3697e954388d87c484708b3f65bff96"
+    },
+    {
+      "id": "session-4f1fa2b8-2961-4893-9305-c09fe4b28c1d",
+      "title": "继续读取codex工作区记录",
+      "parent": null,
+      "modified": "2026-10-10T12:30:05",
+      "records": 1005,
+      "user_messages": 17,
+      "public_assistant_messages": 6,
+      "sha256": "a79a62849df4ea0f92b311164beaabfd2af2a92516c4e234ec28e0d94b65a90f"
+    },
+    {
+      "id": "session-5b084673-1c22-49f4-ba65-7d63a7e2e71b",
+      "title": "圣诞展板参展注意事项总结",
+      "parent": null,
+      "modified": "2026-10-15T11:24:50",
+      "records": 263,
+      "user_messages": 6,
+      "public_assistant_messages": 1,
+      "sha256": "ab0daf703a80fb5c28ef9c85b1cfdb03e1485030bc8a5f85ea3b2034205843df"
+    },
+    {
+      "id": "session-9c303005-d739-418c-8d48-49641e4c08ff",
+      "title": "读取文件夹内容并总结",
+      "parent": null,
+      "modified": "2026-10-08T21:27:28",
+      "records": 12767,
+      "user_messages": 451,
+      "public_assistant_messages": 174,
+      "sha256": "01aecf8802f794de1d9aa4616d2bd6c05841766f58b9675516e5f8b78c902da4"
+    },
+    {
+      "id": "session-aaced392-c1a2-4398-a3f2-3f543140a17a",
+      "title": "音乐修复精简接手：允许离线W",
+      "parent": null,
+      "modified": "2026-10-16T11:21:12",
+      "records": 32654,
+      "user_messages": 220,
+      "public_assistant_messages": 110,
+      "sha256": "b7fc9bb8d2ce5abc761d9cf5c0d6672046d3aa897afd8e6c150846dd712fd528"
+    },
+    {
+      "id": "session-e4bf29c8-5995-4c60-b9b2-df683cffe356",
+      "title": "阿里云展位迁移交接部署",
+      "parent": null,
+      "modified": "2026-10-17T13:04:08",
+      "records": 37856,
+      "user_messages": 423,
+      "public_assistant_messages": 173,
+      "sha256": "36d34efd7f13ac427e105d6a000345358893474aa91d6ddbfb8f690591f98837"
+    }
+  ]
+}

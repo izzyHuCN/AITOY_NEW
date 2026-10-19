@@ -1,0 +1,25 @@
+{
+  "date": "2026-10-19",
+  "python_tests": 51,
+  "python_passed": true,
+  "cpp_conformance_vectors": 33,
+  "cpp_wrong_language_rejected": true,
+  "firmware_compiled": true,
+  "firmware_bytes": 233376,
+  "firmware_sha256": "8c1b7022a2ab8f4d780a9f88de994c513809cc008f95b292ec5dfce12ea23735",
+  "catalog_bytes": 2464,
+  "recorded_audio_bytes": 87602,
+  "mcu_catalog_object_bytes": 3592,
+  "board": {
+    "mac": "44:b1:76:a4:a9:44",
+    "port": "COM18",
+    "routing_cases": 6,
+    "routing_passed": true,
+    "summary": "A9:44已完整备份并替换为新框架，6项真机存储与路由检查全部通过；云端关闭，真实麦克风ASR及播放驱动尚未接入。",
+    "asr_tested": false,
+    "audio_playback_tested": false
+  },
+  "harness_serial_opened": false,
+  "production_service_changed": false,
+  "paid_provider_calls": 0
+}
