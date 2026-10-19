@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-10-19T19:48:02+08:00",
+  "generated_at": "2026-10-19T19:57:53+08:00",
   "project": "AITOY_NEW 独立 A/B 路线（AI 玩偶本地优先，无板协作包）",
   "base_commit": "bfe5aec312387e56517dc783fef994ab766c36f8",
   "base_commit_message": "v0.3.2 语音闸门与有限词表识别 + 同事协作包",
@@ -56,8 +56,8 @@
     },
     {
       "path": "COLLAB/00_START_HERE.md",
-      "bytes": 3402,
-      "sha256": "22e86c2164532eafc63df79dcc3314fd06d750d8bfd8c98c6130204f77d3beb6"
+      "bytes": 3567,
+      "sha256": "7820037af212922e9a5a6dfbd430f4a9647d395e4da62f36258bff3cc0a18684"
     },
     {
       "path": "COLLAB/01_PROJECT_AND_TWO_LINES.md",
@@ -88,6 +88,26 @@
       "path": "COLLAB/06_RISKS_FORBIDDEN_QUESTIONS.md",
       "bytes": 5648,
       "sha256": "d11c70a0530be455ea683176185e5960dec8c9c6a103adf5db887a404e82772d"
+    },
+    {
+      "path": "COLLAB/07_MESSAGE_TO_COLLEAGUE.md",
+      "bytes": 3171,
+      "sha256": "1e5338f1639e6ca2032d71ad7371419a5b7677d46cf051703d30b44fb7415915"
+    },
+    {
+      "path": "COLLAB/reference/ENVIRONMENT.txt",
+      "bytes": 1013,
+      "sha256": "2f569aafdfd0c994571936bbc0da1266cab7d371bdccca9ce3de4b314a519382"
+    },
+    {
+      "path": "COLLAB/reference/BASELINE_20261019.txt",
+      "bytes": 1783,
+      "sha256": "5fbbf8e631ebfc413f368b390f5464855ed4d573907beee89556f3c8335992b4"
+    },
+    {
+      "path": "COLLAB/reference/BOARD_LOG_EXCERPT.txt",
+      "bytes": 1179,
+      "sha256": "6b76804959757253f5687811270e76cf9c93568c1d50c17dfeffd6f9d4fa5547"
     },
     {
       "path": "demo/factory/catalog.bin",
@@ -132,7 +152,8 @@
   ],
   "start_here": [
     "COLLAB_AI_BRIEF.md",
-    "COLLAB/00_START_HERE.md"
+    "COLLAB/00_START_HERE.md",
+    "COLLAB/07_MESSAGE_TO_COLLEAGUE.md"
   ],
   "known_gaps": [
     "固件 v0.3.2 语音路径未识别/低置信时静默，不播兜底音频（A_FALLBACK 在语音上不可达）",
@@ -145,5 +166,5 @@
     "README.md / TESTING.md / HANDOVER.md 部分表述过时，以代码与 COLLAB 01/03 为准",
     "真机仅 70C 一块板验证；A944 掉线；多板/多角色/多语言未验证"
   ],
-  "package_note": "压缩包含 .git；同事从 base_commit 建分支即可。本 SNAPSHOT 所在提交只追加清单，不含代码改动。"
+  "package_note": "压缩包含 .git 与 COLLAB/07、reference/（基线证据、真机日志、环境版本）；同事从 base_commit 建分支即可。本 SNAPSHOT 只记录清单，不含代码改动。"
 }

@@ -1,0 +1,19 @@
+AITOY_NEW 协作包 — 参考环境
+生成日期：2026-10-19（Asia/Shanghai）
+
+操作系统        Microsoft Windows NT 10.0.26300.0
+Git             git version 2.55.0.windows.3
+Python          Python 3.11.2
+Python 路径     C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe
+CMake           3.30.2（C:\Espressif\tools\cmake\3.30.2\bin）
+Ninja           1.12.1（C:\Espressif\tools\ninja\1.12.1）
+ESP-IDF         5.5（C:\AITOY\esp-idf-5.5；仅构建固件时需要，协作任务不需要）
+仓库            C:\AITOY_NEW
+分支            codex/hybrid-ab-framework
+基线提交        bfe5aec312387e56517dc783fef994ab766c36f8（v0.3.2 代码）
+快照提交        384b8c955a54664002262974bb28914356d88e48（含协作包）
+远端            https://github.com/izzyHuCN/AITOY_NEW.git（私有）
+
+说明：
+- 以上是项目负责人的 Windows 机器路径；Linux/CI 见 04 第 4 节。
+- 换机器时版本可不同，但须满足 04 第 1 节约束；不要把绝对路径抄进脚本。

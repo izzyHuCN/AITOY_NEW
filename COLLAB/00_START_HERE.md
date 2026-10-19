@@ -7,7 +7,7 @@
 - 完整仓库（含 `.git` 历史），基线提交见 [SNAPSHOT.json](SNAPSHOT.json) 的 `base_commit`。
 - 主机 Python 参考实现、C++ 匹配与 VoiceGate、55 项测试、演示脚本、签名内容包样例、评测样例。
 - 板端固件源码（只读，用于理解；不要求你编译或运行）。
-- 本套协作文档：00–06 + `SNAPSHOT.json`。
+- 本套协作文档：00–07 + `SNAPSHOT.json` + `reference/`（基线证据、真机日志、环境版本）。
 
 包里**没有**（刻意排除）：
 
@@ -36,6 +36,7 @@
 5. [04_BUILD_TEST_NO_BOARD.md](04_BUILD_TEST_NO_BOARD.md)：构建、测试、无板边界
 6. [05_COLLAB_RETURN_FLOW.md](05_COLLAB_RETURN_FLOW.md)：分支、patch、NOTES、验收
 7. [06_RISKS_FORBIDDEN_QUESTIONS.md](06_RISKS_FORBIDDEN_QUESTIONS.md)：风险、禁区、待用户决策的问题
+8. [07_MESSAGE_TO_COLLEAGUE.md](07_MESSAGE_TO_COLLEAGUE.md)：给人看的封面信（可最后看）
 
 ## 五条关键事实
 

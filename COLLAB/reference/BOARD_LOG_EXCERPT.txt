@@ -1,0 +1,20 @@
+AITOY_NEW 真机日志摘录
+来源：state/voice-watch-70c.log（已删串口前缀，节选；时间为 UTC）
+板子：68:EE:8F:60:77:0C（v0.3.2，麦克风 + 有限词表中文识别）
+
+2026-10-19T11:25:22  GATE_ARM wake=350 pair=250 pair_ms=3000 question=850 window_s=30
+2026-10-19T11:25:27  PLAY_START id=wake pcm_bytes=130432
+2026-10-19T11:28:54  GATE_ARM
+2026-10-19T11:28:56  DETECTED command_id=1 confidence=0.698 rms=933
+2026-10-19T11:28:59  DETECTED command_id=1 confidence=0.453 rms=645
+2026-10-19T11:29:05  DETECTED command_id=1 confidence=0.926 rms=165
+2026-10-19T11:29:05  VOICE_ROUTE route=A_LOCAL intent=identity
+2026-10-19T11:29:05  PLAY_START id=boot pcm_bytes=118144
+2026-10-19T11:29:07  PLAY_END rc=ESP_OK
+2026-10-19T11:39:34  DETECTED command_id=100 confidence=0.437 rms=52
+2026-10-19T11:39:34  PLAY_START id=wake
+
+解读（只读证据，不含推断之外的结论）：
+- 0.698 与 0.453 两次都被 question=850 门槛拒绝，板端静默，没有播兜底音频。
+- 0.926 一次通过，路由到 A_LOCAL / identity，播放 boot 音频并正常结束。
+- command_id=100 是唤醒词条目，低置信也直接放行唤醒音（当前实现）。

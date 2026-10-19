@@ -1,0 +1,32 @@
+AITOY_NEW 基线证据（2026-10-19，Asia/Shanghai）
+适用提交：384b8c9（v0.3.2 语音 + 协作包）
+
+1) 主机测试（项目负责人机器，Windows）
+命令：powershell -NoProfile -ExecutionPolicy Bypass -File tools\Check.ps1
+结果：EXIT=0
+  voice gate checks passed
+  Ran 55 tests in 16.152s
+  OK
+  evaluate: cases=24 local_answers=12 correct_local_answers=12 false_local_answers=0 fallbacks=12 typed_text_accuracy=1.0 provider_calls=0
+  时序：host_matching_p50_ms=0.16625 host_matching_p95_ms=0.4856（随负载波动，只作数量级参考）
+
+2) 路由烟测（tools\demo.py）
+说明：输入是打字文本，input_kind=typed_text_not_asr；不是语音识别结果。
+
+| 输入 | route | reason | answer_id | score | provider_calls |
+|---|---|---|---|---|---|
+| 你是谁 | A_LOCAL | local_match | identity | 1000 | 0 |
+| 今天天气怎么样（云关闭） | A_FALLBACK | cloud_locally_blocked | fallback_wake | 0 | 0 |
+| 今天天气怎么样 --cloud-sim | B_CLOUD | cloud_answer | （空） | 0 | 1 |
+
+3) 编码提醒
+PowerShell 5.1 控制台默认按本地代码页显示，直接打印中文 JSON 可能乱码；文件本身是 UTF-8。
+建议：先执行 chcp 65001，或把输出重定向到文件后用 UTF-8 读取。乱码不代表数据损坏。
+
+4) 真机证据（授权测试板 68:EE:8F:60:77:0C，固件 v0.3.2）
+见 COLLAB/reference/BOARD_LOG_EXCERPT.txt。A 线命中→播放录音已真通；低置信被拒后静默，语音路径的 A_FALLBACK 与 B 线尚未打通。
+
+5) 诚实边界
+- 24 例评测只证明主机参考实现能跑通，不代表用户要求的 80%+ 覆盖。
+- 真机只验证了 A 线命中分支；兜底与云端分支在板端仍缺失。
+- 所有阈值/金额/次数都是原型参数，不是产品结论。
