@@ -1,0 +1,46 @@
+{
+  "assumptions": {
+    "asr": "qwen3-asr-flash 北京普通接口 0.00022元/秒 非流式realtime价",
+    "llm": "qwen3.7-flash 北京0至32K 非思考 输入0.2输出0.8元每百万token",
+    "tts": "腾讯通用语音合成 1个汉字按1字符；不使用长文本接口",
+    "scope": "只比较成功单次推理。不含上游并发增购、重试、流量、税费、套餐闲置、运维、审核或内容生产",
+    "short_reply": "20至80仅为测算点；100至200为用户希望设置的上限区间，不是下限"
+  },
+  "content_10000_answers_80_chars_one_voice": {
+    "draft_llm_input_tokens_per_answer": 1000,
+    "draft_llm_output_tokens_per_answer": 400,
+    "draft_llm_yuan": 5.2,
+    "tts_premium_yuan": 24,
+    "tts_large_model_paygo_yuan": 96,
+    "text_review_seconds_assumption_per_answer": 30,
+    "audio_seconds_assumption_per_answer": 20,
+    "review_hours": 138.88888888888889,
+    "labor_yuan_at_assumed_100_per_hour": 13888.888888888889
+  },
+  "update_10000_devices": {
+    "mb_per_device": 100,
+    "decimal_gb_total": 1000,
+    "direct_oss_yuan_per_gb": 0.5,
+    "direct_oss_yuan": 500,
+    "cdn_yuan_per_gb": 0.24,
+    "cdn_yuan": 240,
+    "origin_miss_ratio_assumption": 0.05,
+    "origin_yuan_per_gb": 0.15,
+    "origin_yuan": 7.5,
+    "cdn_plus_origin_yuan": 247.5
+  },
+  "maintenance_example_only": {
+    "infrastructure_budget_yuan_per_month_assumption": 500,
+    "engineering_hours_per_month_assumption": 8,
+    "fully_loaded_hourly_yuan_assumption": 100,
+    "annual_yuan": 15600,
+    "per_device_year_at_10000_devices": 1.56
+  },
+  "sources": {
+    "llm_asr": "https://help.aliyun.com/zh/model-studio/model-pricing",
+    "tts": "https://cloud.tencent.com/document/product/1073/34112",
+    "tts_character": "https://cloud.tencent.com/document/product/1073/34091",
+    "oss": "https://help.aliyun.com/zh/oss/billing-examples/",
+    "cdn": "https://help.aliyun.com/zh/cdn/product-overview/guidelines-for-choosing-resource-plans"
+  }
+}

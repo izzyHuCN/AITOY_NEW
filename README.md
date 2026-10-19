@@ -1,15 +1,17 @@
 # AITOY 本地优先 A B 软件框架
 
-独立仓库：`C:\AITOY-HYBRID`；分支 `codex/hybrid-ab-framework`。首版面向中文圣诞兔子。原路线继续由 Harness 在 `C:\AITOY` 维护。
+独立仓库：`C:\AITOY_NEW`；分支 `codex/hybrid-ab-framework`。首版面向中文圣诞兔子。原路线继续由 Harness 在 `C:\AITOY` 维护。
 
 框架现在可执行：本地问题匹配 → 读取真实预制录音；未命中 → 本地权益提示检查 → 服务端原子接纳和费用预留 → 模拟云短答；任何不可用情况 → 本地轮换兜底。默认不联网、不调用收费模型。
 
 ## 快速运行
 
+用户测试：双击根目录 `Start-LocalTest.cmd`。操作步骤见 [TESTING.md](TESTING.md)，新会话先读 [HANDOVER.md](HANDOVER.md)。
+
 Python 3.11及以上，需要 `cryptography`。本机已有 ESP-IDF Python 可直接使用；换电脑可安装本项目依赖。
 
 ```powershell
-cd C:\AITOY-HYBRID
+cd C:\AITOY_NEW
 $py = 'C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe'
 & $py tools\demo.py '你是谁' --extract-audio
 & $py tools\demo.py '为什么天空是蓝色的'

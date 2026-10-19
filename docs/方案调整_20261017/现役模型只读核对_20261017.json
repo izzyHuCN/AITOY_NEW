@@ -1,0 +1,25 @@
+{
+  "checked_at_utc": "2026-10-17T04:48:39.366993+00:00",
+  "scope": "production database configuration only; no live inference or billing verification",
+  "doll_groups": [
+    {
+      "llm_id": "LLM_DeepSeekLLM",
+      "llm_model": "deepseek-flash",
+      "asr_id": "ASR_DoubaoStreamASRApiKey",
+      "tts_id": "TTS_HuoshanApiKey",
+      "count": "118"
+    },
+    {
+      "llm_id": "LLM_DeepSeekLLM",
+      "llm_model": "deepseek-flash",
+      "asr_id": "ASR_Qwen3Flash",
+      "tts_id": "TTS_HuoshanApiKey",
+      "count": "59"
+    }
+  ],
+  "resource_ids": {
+    "ASR_DoubaoStreamASRApiKey": "volc.seedasr.sauc.duration",
+    "TTS_HuoshanApiKey": "seed-tts-2.0"
+  },
+  "mutations": false
+}
