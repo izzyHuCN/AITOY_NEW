@@ -149,7 +149,7 @@ DemoProvider 契约：ceiling_micro=100_000，固定回答"这是模拟云端的
 - Body ≤4096B；发 Transfer-Encoding 直接 413。
 - 头：X-Device-ID、X-Timestamp（Unix 秒）、X-Signature。
 - 签名串（**逐字**，\\n 表示换行）：
-  POST\\n/v1/turn\\n{device}\\n{timestamp}\\n{sha256(body).hexdigest()}
+  POST\n/v1/turn\n{device}\n{timestamp}\n{sha256(body).hexdigest()}
   用设备密钥做 HMAC-SHA256，hex 小写。
 - 时间偏差 >60s 或设备密钥不存在或签名不符 → 401 authentication；JSON 字段不是恰好 request_id, role, locale, text（且都是 str）→ 400 invalid_request；任何内部异常 → 503 unavailable，**响应不得包含请求内容/密钥/异常栈**。
 - transport.LoopbackGateway(endpoint, device_id, secret, timeout_s=4)：只接受 http + 127.0.0.1/localhost + 无 userinfo/query/fragment，否则构造即 ValueError；异常一律 transport_failed。

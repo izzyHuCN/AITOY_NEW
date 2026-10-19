@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "generated_at": "2026-10-19T19:48:02+08:00",
+  "project": "AITOY_NEW 独立 A/B 路线（AI 玩偶本地优先，无板协作包）",
+  "base_commit": "bfe5aec312387e56517dc783fef994ab766c36f8",
+  "base_commit_message": "v0.3.2 语音闸门与有限词表识别 + 同事协作包",
+  "branch": "codex/hybrid-ab-framework",
+  "remote": "https://github.com/izzyHuCN/AITOY_NEW.git",
+  "versions": {
+    "app_version": "0.3.2",
+    "catalog_schema": 1,
+    "firmware_abi": 1,
+    "content_stage": "prototype_not_production_approved",
+    "python": ">=3.11"
+  },
+  "baseline": {
+    "check_command": "powershell -NoProfile -File tools\\Check.ps1",
+    "check_exit": 0,
+    "unittest": {
+      "ran": 55,
+      "result": "OK",
+      "seconds": 16.152
+    },
+    "evaluate": {
+      "cases": 24,
+      "local_answers": 12,
+      "correct_local_answers": 12,
+      "false_local_answers": 0,
+      "fallbacks": 12,
+      "typed_text_accuracy": 1,
+      "provider_calls": 0,
+      "host_matching_ms_note": "随负载波动：p50 约 0.04-0.17ms，p95 约 0.08-0.49ms，仅作数量级参考"
+    },
+    "route_smoke": {
+      "A_LOCAL": "python tools\\demo.py 你是谁 -> route=A_LOCAL reason=local_match provider_calls=0",
+      "A_FALLBACK": "python tools\\demo.py 今天天气怎么样 -> route=A_FALLBACK reason=cloud_locally_blocked",
+      "B_CLOUD": "python tools\\demo.py 今天天气怎么样 --cloud-sim -> route=B_CLOUD reason=cloud_answer provider_calls=1"
+    }
+  },
+  "content_pack": {
+    "path": "demo/factory",
+    "role": "rabbit_r26",
+    "locale": "zh",
+    "records": 23,
+    "answers": 7,
+    "fallbacks": 3,
+    "catalog_bytes": 2464,
+    "audio_bytes": 87602,
+    "note": "已签名测试包，禁止修改；修改即破坏签名基线与 C++/Python 对照"
+  },
+  "inventory": [
+    {
+      "path": "COLLAB_AI_BRIEF.md",
+      "bytes": 12631,
+      "sha256": "b6b4e0755028d1dee73743043757777a45eaea7ee7c78e74700b80913cd30e7a"
+    },
+    {
+      "path": "COLLAB/00_START_HERE.md",
+      "bytes": 3402,
+      "sha256": "22e86c2164532eafc63df79dcc3314fd06d750d8bfd8c98c6130204f77d3beb6"
+    },
+    {
+      "path": "COLLAB/01_PROJECT_AND_TWO_LINES.md",
+      "bytes": 8023,
+      "sha256": "4f58ade1db810b35101992b34ac9861744dce8226b35f202832b0c33bfe489ae"
+    },
+    {
+      "path": "COLLAB/02_PARALLEL_TASKS.md",
+      "bytes": 14088,
+      "sha256": "380b25b8dacc8b4775eb267ab34006b05342b9105ee3f2f2ec3f489d8b2ba66c"
+    },
+    {
+      "path": "COLLAB/03_ARCHITECTURE_CONTRACTS.md",
+      "bytes": 15039,
+      "sha256": "d85f3c905e52f3a8ae2dd296f59f397575bdbd4b345ac6cbd1f169fecd3ebfcd"
+    },
+    {
+      "path": "COLLAB/04_BUILD_TEST_NO_BOARD.md",
+      "bytes": 7626,
+      "sha256": "064007157ce7b2a9dedabcf5b7f364b57697eb49708d7f6bdab850bf195114cd"
+    },
+    {
+      "path": "COLLAB/05_COLLAB_RETURN_FLOW.md",
+      "bytes": 5587,
+      "sha256": "24bd1ae6d718b5e1a7f453826a6a5e22a53d4139b40bea5d6cb060b32970774e"
+    },
+    {
+      "path": "COLLAB/06_RISKS_FORBIDDEN_QUESTIONS.md",
+      "bytes": 5648,
+      "sha256": "d11c70a0530be455ea683176185e5960dec8c9c6a103adf5db887a404e82772d"
+    },
+    {
+      "path": "demo/factory/catalog.bin",
+      "bytes": 2464,
+      "sha256": "fe1b35de702179a73e3bc9e26838f4e7b032e15fb1dea5d839ca9e720c3f8100"
+    },
+    {
+      "path": "demo/evaluation.json",
+      "bytes": 1515,
+      "sha256": "21ab850cb2fb865b348f00a7faabf8001e82980dc395f7baa7daac502c70677b"
+    }
+  ],
+  "hardware": {
+    "authorized_boards": [
+      {
+        "mac": "44:B1:76:A4:A9:44",
+        "name": "A944",
+        "status": "此前测试板，2026-10-19 19:11 起从 USB 消失（掉线）"
+      },
+      {
+        "mac": "68:EE:8F:60:77:0C",
+        "name": "70C",
+        "status": "当前测试板：已全片备份、已烧 v0.3.2、自检与真机 A_LOCAL 已验"
+      }
+    ],
+    "protected_board": {
+      "mac": "68:EE:8F:60:77:38",
+      "rule": "Harness 专用，禁止打开串口/复位/烧录"
+    },
+    "boundary": "无板同事只做主机侧；任何写板操作必须由主负责人按 MAC 重新确认后执行"
+  },
+  "excluded_from_package": [
+    "build/",
+    "state/",
+    "artifacts/",
+    "releases/",
+    "firmware/sdkconfig",
+    "firmware-speech/sdkconfig",
+    "*.pem",
+    "*.key",
+    "仓库外私密全片备份"
+  ],
+  "start_here": [
+    "COLLAB_AI_BRIEF.md",
+    "COLLAB/00_START_HERE.md"
+  ],
+  "known_gaps": [
+    "固件 v0.3.2 语音路径未识别/低置信时静默，不播兜底音频（A_FALLBACK 在语音上不可达）",
+    "firmware/main/speech.cpp id=2 短语映射到 hat，语义应为 ears",
+    "同一 intent id 的两条短语可能只注册后一条（待确认）",
+    "cloud=DISABLED；真实 ASR/LLM/TTS 一个都没接，B 线仅 DemoProvider 模拟",
+    "设备端无 OTA/内容更新器；PackStore 双槽回滚只在主机侧实现与测试",
+    "内容仅 7 个问答 + 3 条兜底，远低于 100 条目标；评测仅 24 例",
+    "打字输入准确率不等于语音识别准确率；真机日志存在低置信被静默丢弃样本",
+    "README.md / TESTING.md / HANDOVER.md 部分表述过时，以代码与 COLLAB 01/03 为准",
+    "真机仅 70C 一块板验证；A944 掉线；多板/多角色/多语言未验证"
+  ],
+  "package_note": "压缩包含 .git；同事从 base_commit 建分支即可。本 SNAPSHOT 所在提交只追加清单，不含代码改动。"
+}
