@@ -2,6 +2,10 @@
 
 独立仓库：`C:\AITOY_NEW`；分支 `codex/hybrid-ab-framework`。首版面向中文圣诞兔子。原路线继续由 Harness 在 `C:\AITOY` 维护。
 
+GitHub 私有备份：https://github.com/izzyHuCN/AITOY_NEW 。旧目录 C:\AITOY-HYBRID 已移空并归档，不再存在。
+
+2026-10-19 后续进度：v0.2.0 新增专用板 ES8311/PCM 本地录音播放适配，GPIO6 先使能音频电源，GPIO40 控制功放；未接麦克风识别。最新实物验证见 `docs/BOARD_PLAYBACK_A944.md`，此前 v0.1.0 的“播放未安装”为历史状态。
+
 框架现在可执行：本地问题匹配 → 读取真实预制录音；未命中 → 本地权益提示检查 → 服务端原子接纳和费用预留 → 模拟云短答；任何不可用情况 → 本地轮换兜底。默认不联网、不调用收费模型。
 
 ## 快速运行

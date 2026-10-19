@@ -2,6 +2,16 @@
 
 更新：2026-10-19。所有回答使用简体中文。先读本文件、AGENTS.md、TESTING.md，再读 docs/PLAN.md 与 docs/PORTS.md。
 
+## 最新增量优先阅读
+
+下文“51项/播放未安装/原路径迁空”等是v0.1.0基线。后续已完成GitHub私有备份 https://github.com/izzyHuCN/AITOY_NEW ，旧 C:\AITOY-HYBRID 空目录已整体归档、原路径不再存在。回归已扩展为55项通过。
+
+v0.2.0接入ES8311 DAC/I2S，通过离线转码的PCM播放本地录音，不初始化PSRAM；GPIO6与GPIO4供电先高，功放GPIO40，音量65。固件自带PCM共1,103,872B；factory分区从基线的默认1MB扩为8MB，应用仍在0x10000。烧录前必须核对ROM实际MAC及仓库外原始全片备份SHA；tools/flash_dedicated.py仅允许指定专用板，不接受任意COM参数。
+
+当前硬件结果、当前版本和后续任务以 **docs/BOARD_PLAYBACK_A944.md** 为准。用户双击 **Start-BoardTest.cmd** 可在真实板子上播放录音；电脑仅送问题，不代替板端匹配或播放。麦克风识别仍未接入，下一步要继续此项。旧Word计划和BOARD_A944.md保留为基线，不据此判断当前播放状态。
+
+用户已明确反馈v0.2.0自我介绍“听到完整清晰中文”，实物播放通过。当前app SHA256为5ab8c9d42f6b751a998ded4e0ae2b012e6fa5150fc1f8f62bdb46ff75312539f。下一步改为先验证麦克风采样再接有限词表；不要重复让用户检查已通过的喇叭或无根据地换板。
+
 ## 用户目标和分工
 
 原有云端语音链路由 DeepSeek Harness 在 **C:\AITOY** 继续优化。我们在 **C:\AITOY_NEW** 实现参展备用的新架构，先做中文圣诞兔子本地问答。用户要求详细计划、可运行软件框架、方向完全隔离；后续明确授权用新增独立板替换成我们的固件。

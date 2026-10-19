@@ -1,0 +1,78 @@
+{
+  "sample_rate": 16000,
+  "channels": 1,
+  "bits_per_sample": 16,
+  "encoding": "s16le",
+  "records": [
+    {
+      "id": "belly_1",
+      "offset": 0,
+      "size": 102016,
+      "source_sha256": "bf6933dda937ecbd4d6149627123232cd796f419bb8d6abc0314399758d3ed7d",
+      "sha256": "9ac70755d86ff50a220fb7d19190fd6a29dd68fa5b7f5ebe55618383d39ddacf"
+    },
+    {
+      "id": "belly_3",
+      "offset": 102016,
+      "size": 107392,
+      "source_sha256": "06547083ff1547349706426f5920acaba06bbe4a470b3f47f2d57f714903be56",
+      "sha256": "0a2a788e1e1dc8103866962e2ce8a818727d80425b186f772cad0cafa3f6d496"
+    },
+    {
+      "id": "boot",
+      "offset": 209408,
+      "size": 118144,
+      "source_sha256": "fe309ce5093c0f650e5f2a87b0a044eb928c09650213224412cc33ca76f99e17",
+      "sha256": "a7dbee15dcaaf811fb73b9a3438e66cc4631b7c4e2fa9375dd135cd106ed1970"
+    },
+    {
+      "id": "foot_1",
+      "offset": 327552,
+      "size": 113536,
+      "source_sha256": "674b5494f06fbd84514c82c7816d51b3d6e5b837b6f241b5c12ad0c0703ec15f",
+      "sha256": "184743d9c32e5cbcfc4259e5d1cfbaf0071755981873d03cf1b68cd1a47cac54"
+    },
+    {
+      "id": "hand_1",
+      "offset": 441088,
+      "size": 95872,
+      "source_sha256": "779ed7622e61a7450aa2c05415050bc665f031fa8d8046373a12567cd46284b7",
+      "sha256": "8134411ba5a6a449c12aef73694959a5baf2766e23d811f89e99ae41f1487140"
+    },
+    {
+      "id": "hat_1",
+      "offset": 536960,
+      "size": 102016,
+      "source_sha256": "e37634f0c89628a51bb2fffb945b5ac681e5a0fa937e79c6a02ac3be3672c7ff",
+      "sha256": "30fda9f52b136443a9a42e6be1674bdf46d176b07b3bda13e7d68673f098b062"
+    },
+    {
+      "id": "head_1",
+      "offset": 638976,
+      "size": 113536,
+      "source_sha256": "be98e91002ee021b4f59065d27f44bce83ab369974fad802455c524b6fcd78e5",
+      "sha256": "8282912fb368e8c2d77a1417dbfd5d0bde095ac4b313bbfb317d42760e6b8661"
+    },
+    {
+      "id": "head_2",
+      "offset": 752512,
+      "size": 107392,
+      "source_sha256": "8a1ebe7ed1c2b5ca3f52f58422e58d520a5da6f9264b885e2a48507ed2ff4381",
+      "sha256": "df7dd48e99ef5f005998c59ca869564b063ee1de657ec28dc581a0727aaf6f05"
+    },
+    {
+      "id": "nose_1",
+      "offset": 859904,
+      "size": 113536,
+      "source_sha256": "06cc4b69bfc6b18a747ba26dbd6e2d91ae5163ba6cff5fb8ffec7a5eb321b698",
+      "sha256": "b07c2c6930c64fb83b47f95fa30634271721cfc1d148768d08ea68854b473409"
+    },
+    {
+      "id": "wake",
+      "offset": 973440,
+      "size": 130432,
+      "source_sha256": "dc308e297b0020bc69542fb72f60bdac86c436bdef322ea47eff2b5868203e18",
+      "sha256": "9288295228b7fbb25ea3c0871f8f30ab1774afe8e3c8295183f855e1dc19e898"
+    }
+  ]
+}

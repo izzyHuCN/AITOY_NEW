@@ -6,3 +6,4 @@
 *.docx -text
 *.sig -text
 *.pub text eol=lf
+firmware/components/espressif__esp_codec_dev/** -whitespace
