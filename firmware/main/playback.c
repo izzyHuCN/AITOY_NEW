@@ -1,6 +1,6 @@
 /* Board wiring from ESP-Spot llm_touch_toy README and esp32_s3_spot.
  * GPIO6 must power CODEC_3V3 before any codec initialization.
- * No network, lighting, touch, motion or microphone capture here.
+ * No network, lighting, touch or motion. ADC reads are explicit, not ASR.
  */
 #include "playback.h"
 #include <string.h>
@@ -41,17 +41,18 @@ esp_err_t playback_init(void) {
         .flags.enable_internal_pullup=true};
     ESP_RETURN_ON_ERROR(i2c_new_master_bus(&b, &bus), TAG, "I2C bus");
     ESP_RETURN_ON_ERROR(i2c_master_probe(bus, 0x18, 500), TAG, "ES8311 absent");
-    i2s_chan_handle_t tx;
+    i2s_chan_handle_t tx, rx;
     i2s_chan_config_t ch = I2S_CHANNEL_DEFAULT_CONFIG(I2S_NUM_0, I2S_ROLE_MASTER);
     ch.auto_clear_after_cb = true;
-    ESP_RETURN_ON_ERROR(i2s_new_channel(&ch, &tx, NULL), TAG, "I2S channel");
+    ESP_RETURN_ON_ERROR(i2s_new_channel(&ch, &tx, &rx), TAG, "I2S channel");
     i2s_std_config_t cfg = {
         .clk_cfg=I2S_STD_CLK_DEFAULT_CONFIG(16000),
         .slot_cfg=I2S_STD_PHILIPS_SLOT_DEFAULT_CONFIG(I2S_DATA_BIT_WIDTH_16BIT, I2S_SLOT_MODE_STEREO),
         .gpio_cfg={.mclk=GPIO_NUM_NC, .bclk=GPIO_NUM_16, .ws=GPIO_NUM_17,
-            .dout=GPIO_NUM_18, .din=GPIO_NUM_NC}};
+            .dout=GPIO_NUM_18, .din=GPIO_NUM_15}};
     ESP_RETURN_ON_ERROR(i2s_channel_init_std_mode(tx, &cfg), TAG, "I2S mode");
-    audio_codec_i2s_cfg_t dc = {.port=I2S_NUM_0, .tx_handle=tx};
+    ESP_RETURN_ON_ERROR(i2s_channel_init_std_mode(rx, &cfg), TAG, "I2S RX mode");
+    audio_codec_i2s_cfg_t dc = {.port=I2S_NUM_0, .tx_handle=tx, .rx_handle=rx};
     const audio_codec_data_if_t *data = audio_codec_new_i2s_data(&dc);
     audio_codec_i2c_cfg_t cc = {.port=I2C_NUM_0, .addr=ES8311_CODEC_DEFAULT_ADDR, .bus_handle=bus};
     const audio_codec_ctrl_if_t *ctrl = audio_codec_new_i2c_ctrl(&cc);
@@ -66,22 +67,28 @@ esp_err_t playback_init(void) {
     }
     if (rc || read!=warm) return ESP_FAIL;
     es8311_codec_cfg_t es = {.ctrl_if=ctrl, .gpio_if=audio_codec_new_gpio(),
-        .codec_mode=ESP_CODEC_DEV_WORK_MODE_DAC, .pa_pin=GPIO_NUM_40,
+        .codec_mode=ESP_CODEC_DEV_WORK_MODE_BOTH, .pa_pin=GPIO_NUM_40,
         .use_mclk=false, .hw_gain={.pa_voltage=5.0, .codec_dac_voltage=3.3}};
     const audio_codec_if_t *chip = es8311_codec_new(&es);
-    esp_codec_dev_cfg_t dev = {.dev_type=ESP_CODEC_DEV_TYPE_OUT, .codec_if=chip, .data_if=data};
+    esp_codec_dev_cfg_t dev = {.dev_type=ESP_CODEC_DEV_TYPE_IN_OUT, .codec_if=chip, .data_if=data};
     codec = esp_codec_dev_new(&dev);
     if (!codec) return ESP_ERR_NO_MEM;
     esp_codec_dev_sample_info_t info = {.bits_per_sample=16, .channel=1, .sample_rate=16000};
     if (esp_codec_dev_open(codec, &info) || esp_codec_dev_set_out_vol(codec, 65)) return ESP_FAIL;
+    if (esp_codec_dev_set_in_gain(codec, 24)) return ESP_FAIL;
     ESP_RETURN_ON_ERROR(gpio_input_enable(GPIO_NUM_40), TAG, "PA readback");
     ESP_RETURN_ON_ERROR(gpio_set_level(GPIO_NUM_40, 0), TAG, "idle mute");
     for (int n=0; n<512; ++n) {
         if (!gpio_get_level(GPIO_NUM_6)) return ESP_FAIL;
         esp_rom_delay_us(41);
     }
-    ESP_LOGI(TAG, "READY GPIO6=1 PA40=0 codec=ES8311 pcm=16000/mono/s16 volume=65 mic=DISABLED");
+    ESP_LOGI(TAG, "READY GPIO6=1 PA40=0 codec=ES8311 pcm=16000/mono/s16 volume=65 mic=ADC_READY gain=24");
     return ESP_OK;
+}
+
+esp_err_t microphone_read(int16_t *samples, size_t sample_count) {
+    if (!codec || !samples || !sample_count || sample_count>16000) return ESP_ERR_INVALID_ARG;
+    return esp_codec_dev_read(codec, samples, sample_count*sizeof(int16_t)) ? ESP_FAIL : ESP_OK;
 }
 
 esp_err_t playback_pcm(const uint8_t *bytes, size_t size) {

@@ -1,25 +1,40 @@
-"""Only speak through the dedicated A944 board. Never resets or flashes any device."""
+"""Only speak through user-authorized dedicated test boards. Never resets or flashes any device."""
 from pathlib import Path
 import argparse
 import re
 import time
 
-ALLOWED = '44B176A4A944'
+ALLOWED = ('44B176A4A944', '68EE8F60770C')
 PROTECTED = '68EE8F607738'
+NAMES = {'44B176A4A944': 'A944', '68EE8F60770C': '70C'}
 
 
 def mac_key(value):
     return re.sub('[^0-9A-F]', '', (value or '').upper())
 
 
-def select_port(ports):
-    matches = [p for p in ports if mac_key(p.serial_number) == ALLOWED]
+def select_port_object(ports, target=None):
+    wanted = mac_key(target) if target else None
+    if wanted and wanted not in ALLOWED:
+        raise RuntimeError(f'板子 {target} 不在授权测试清单内；拒绝打开。')
+    matches = [p for p in ports if mac_key(p.serial_number) in ALLOWED]
+    if wanted:
+        matches = [p for p in matches if mac_key(p.serial_number) == wanted]
     if len(matches) != 1:
-        raise RuntimeError('未找到唯一的专用板 A944；不会尝试其他串口。')
+        found = ', '.join(f'{p.device}={p.serial_number}' for p in matches) or '无'
+        raise RuntimeError(f'未找到唯一的授权测试板（目标 {target or "任一授权板"}，匹配 {found}）；不会尝试其他串口。')
     port = matches[0]
     if port.device.upper() == 'COM17' or mac_key(port.serial_number) == PROTECTED:
         raise RuntimeError('受保护的 Harness 端口，拒绝打开。请重新核对板子归属。')
-    return port.device
+    return port
+
+
+def select_port(ports, target=None):
+    return select_port_object(ports, target).device
+
+
+def board_label(port, ports=None):
+    return port
 
 
 def exchange(serial_port, command, timeout=45):
@@ -47,9 +62,10 @@ def main():
     from serial.tools import list_ports
     parser = argparse.ArgumentParser()
     parser.add_argument('--once', help='Send one supported question or @status')
+    parser.add_argument('--board', help='Authorized board MAC, e.g. 68EE8F60770C')
     args = parser.parse_args()
-    port = select_port(list_ports.comports())
-    print(f'仅打开新方向专用板 {port} / 44:B1:76:A4:A9:44；不复位、不烧录。')
+    port = select_port(list_ports.comports(), args.board)
+    print(f'仅打开授权测试板 {port}（目标 {args.board or "唯一授权板"}）；不复位、不烧录。')
     connection = serial.Serial(port=None, baudrate=115200, timeout=0.2, write_timeout=2)
     connection.dtr = False
     connection.rts = False
@@ -59,7 +75,7 @@ def main():
         status = exchange(connection, '@status', 5)
         if args.once == '@status':
             return
-        if 'version=0.2.0' not in status or 'playback=PCM_READY' not in status:
+        if not any(v in status for v in ('version=0.2.0','version=0.2.1','version=0.3.0','version=0.3.1','version=0.3.2')) or 'playback=PCM_READY' not in status:
             raise RuntimeError('当前固件的喇叭播放尚未就绪，停止测试。')
         print('这是实物喇叭播放测试：问题从电脑串口输入，麦克风识别尚未接入。')
         if args.once:

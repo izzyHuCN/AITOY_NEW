@@ -7,6 +7,10 @@ build/
 firmware/build/
 firmware/sdkconfig
 firmware/sdkconfig.old
+firmware-speech/sdkconfig
+firmware-speech/sdkconfig.old
+firmware-speech/managed_components/
+firmware-speech/dependencies.lock
 firmware/managed_components/
 firmware/dependencies.lock
 *.pem

@@ -1,0 +1,2837 @@
+{
+  "source": "official cached ESP-SR 2.2.2, ESP-DSP 1.6.0, dl_fft 0.7.0",
+  "files": [
+    {
+      "path": "espressif__dl_fft/.component_hash",
+      "sha256": "f64950181959e184f2583da7d2d97a0bf5ff415d832054c89c22b19fae36e0f6"
+    },
+    {
+      "path": "espressif__dl_fft/benchmark_esp32c5.md",
+      "sha256": "67f9837d9f28949032ff42d4e20f6fec7a4f3c92a2f70431449cd44f123be0c8"
+    },
+    {
+      "path": "espressif__dl_fft/benchmark_esp32p4.md",
+      "sha256": "558b95af28d374220d7c066e24cedc332ef9db19151078b9c72b3ebe7cd02a7c"
+    },
+    {
+      "path": "espressif__dl_fft/benchmark_esp32s3.md",
+      "sha256": "9d8edd8004d6b6f67a1575a404e21f9433ed608f8a1779735c99d0188fa531ce"
+    },
+    {
+      "path": "espressif__dl_fft/CHECKSUMS.json",
+      "sha256": "86d519ebaea75d89265ebed2d6d0b579d00fd85cbe43bfa0f0c78acb4db18dfe"
+    },
+    {
+      "path": "espressif__dl_fft/CMakeLists.txt",
+      "sha256": "839360df1ed549290513e6c4240db9fcd8b6f1d8c0533046a009ab0a943bace4"
+    },
+    {
+      "path": "espressif__dl_fft/dl_fft.h",
+      "sha256": "f2cca68876cce36d24d5e0e1b9fe8bac3e09f65c5d065c5451b43713cada65c0"
+    },
+    {
+      "path": "espressif__dl_fft/dl_fft.hpp",
+      "sha256": "ebf8cef0058d49c68fe6003eae07df429dbd96afb27546c0024b56f5bc3ab1bb"
+    },
+    {
+      "path": "espressif__dl_fft/dl_fft_f32.c",
+      "sha256": "bedaeda9ac1b53d6a7be32e1d367f2d85af7e77b011950446df721045bb00cf9"
+    },
+    {
+      "path": "espressif__dl_fft/dl_fft_s16.c",
+      "sha256": "f859769f3f767b2fbcbe3b2b4093b693d5670874638445d00845f25a633d5179"
+    },
+    {
+      "path": "espressif__dl_fft/dl_rfft.h",
+      "sha256": "0219466a0cfc4ab218b22af3cf7954c975a0f4e05dd7fc947ab98c3bc3f76796"
+    },
+    {
+      "path": "espressif__dl_fft/dl_rfft_f32.c",
+      "sha256": "148fcecfe3d289577c9212d3764da42adf602d181fffd5e18340e8616f36b5c8"
+    },
+    {
+      "path": "espressif__dl_fft/dl_rfft_s16.c",
+      "sha256": "8e6ecd7c0a19bde18baec5b86126f97dbefc2f8cf7735f1681e8b53b2a94a415"
+    },
+    {
+      "path": "espressif__dl_fft/idf_component.yml",
+      "sha256": "4c293c8a4771bd4180c7f1f7df655931da1121a54fcbf08b5273b12752c021f5"
+    },
+    {
+      "path": "espressif__dl_fft/README.md",
+      "sha256": "4d34fc42d8b3848867e1739b6e98f2759cbb18d46007c539a9c66e3995f8dde1"
+    },
+    {
+      "path": "espressif__dl_fft/base/dl_fft2r_fc32_ansi.c",
+      "sha256": "8ee9794462849e498ec6d7f707f3bada7723212ecf48531a8491f114a2c5a0ac"
+    },
+    {
+      "path": "espressif__dl_fft/base/dl_fft2r_sc16_ansi.c",
+      "sha256": "d6731bf99f42a13cd3c320ba22c19666a1093bf4a7dac859a4dadfb06ccabda1"
+    },
+    {
+      "path": "espressif__dl_fft/base/dl_fft2r_sc16_dif_ansi.c",
+      "sha256": "11c1387bf9ab462b94f1ff26a50d1fd9354ba4d4f3895edcaeffea41a2883fff"
+    },
+    {
+      "path": "espressif__dl_fft/base/dl_fft4r_fc32_ansi.c",
+      "sha256": "2cf9d2acbd80e4acd69601545baaef72a67924df1aacd7476530d01926ee3d7b"
+    },
+    {
+      "path": "espressif__dl_fft/base/dl_fft_base.c",
+      "sha256": "fc5dbeaa1b2bffea94afc646d85090146631ccd7b03607973feeeb8cff40e5f9"
+    },
+    {
+      "path": "espressif__dl_fft/base/dl_fft_base.h",
+      "sha256": "6da968e5991b3e4d32d2a3abe002a99ebfd60ef316994fdbdd9d5b379d812d7d"
+    },
+    {
+      "path": "espressif__dl_fft/base/dl_fft_dtype.h",
+      "sha256": "209a8da6f977565f2bbf80d8d8726afb1d3c9a6dbf1e48e342c1db6023066306"
+    },
+    {
+      "path": "espressif__dl_fft/base/dl_fft_table.c",
+      "sha256": "da36c2f6a79fd72589a108334d359e15708c064a1e3011533ea4bef757d49112"
+    },
+    {
+      "path": "espressif__dl_fft/base/isa/dl_fft_platform.h",
+      "sha256": "7adce5473481d06c2f00507e84000e8c8e885489c8279f3b678f6e9e339a1afa"
+    },
+    {
+      "path": "espressif__dl_fft/base/isa/esp32/dl_fft2r_fc32_ae32.S",
+      "sha256": "2aa2a8f98f05076b485c9e45056d9dc49fc17a200f1bdba609b01b1443a778df"
+    },
+    {
+      "path": "espressif__dl_fft/base/isa/esp32/dl_fft4r_fc32_ae32.S",
+      "sha256": "e64fa52065bde43eb844b89c107ed3d33a930511c6b43e90e52de9853a1a32e3"
+    },
+    {
+      "path": "espressif__dl_fft/base/isa/esp32p4/dl_fft2r_fc32_arp4.S",
+      "sha256": "25d706406cd3e7de3407ad8518790fb157097bad1a7e705a9d67736c4115f76b"
+    },
+    {
+      "path": "espressif__dl_fft/base/isa/esp32p4/dl_fft2r_sc16_arp4.S",
+      "sha256": "f07131f81cb932c8241f68159a5721084f2eeb99341ea85d53e85c1e56fc91c7"
+    },
+    {
+      "path": "espressif__dl_fft/base/isa/esp32p4/dl_fft4r_fc32_arp4.S",
+      "sha256": "16c9a05d68cda7e3b189d7c7290013bc7614aa879cc70b1e10e7c3ec4803b1ed"
+    },
+    {
+      "path": "espressif__dl_fft/base/isa/esp32s3/dl_fft2r_fc32_aes3.S",
+      "sha256": "53e570f9b1d888cf4b36a07ea099ecd80905beb2e957c5f9d390e2a14b5d49b4"
+    },
+    {
+      "path": "espressif__dl_fft/base/isa/esp32s3/dl_fft2r_sc16_aes3.S",
+      "sha256": "46867dc182ed6f85db0d6510354db1955b29be0c3e47a5968e53c7d9eb9ef05f"
+    },
+    {
+      "path": "espressif__dl_fft/base/isa/esp32s3/dl_fft4r_fc32_aes3.S",
+      "sha256": "51840adc29034c0e0983439b366bfe2f10e697c1c9667e27cdcb1394905d3930"
+    },
+    {
+      "path": "espressif__esp-dsp/.component_hash",
+      "sha256": "dc2623f32a11df16a871be90080f6e0a9dbd3ddd48082ce0b4a843fb57d15496"
+    },
+    {
+      "path": "espressif__esp-dsp/.gitignore",
+      "sha256": "6fbc505298182fee27f7d7e9bfb8fcddec2f7a2045f88e727a83fbd6833b94c4"
+    },
+    {
+      "path": "espressif__esp-dsp/.pre-commit-config.yaml",
+      "sha256": "2b9727895d2a312c9385ae047e840294ed66bcf8de5997e42651ced35a22be1d"
+    },
+    {
+      "path": "espressif__esp-dsp/build_all.sh",
+      "sha256": "480e173ba375446b1817fbae87ae47208929bfb0715624c5a9904d53f33b9d9f"
+    },
+    {
+      "path": "espressif__esp-dsp/CHANGELOG.md",
+      "sha256": "c59fd79544fe1f626c8afc660e79252782b9d06973cecb8e06948ec9d5d1168a"
+    },
+    {
+      "path": "espressif__esp-dsp/CHECKSUMS.json",
+      "sha256": "8c18809133e51de7fe5370931b6932e77a7c4e02d1d141959fe2ad312e822cce"
+    },
+    {
+      "path": "espressif__esp-dsp/CMakeLists.txt",
+      "sha256": "b102912d87c3ea350d02012c21878db4a2ec70c4c438b2aa61ab7761f0d13927"
+    },
+    {
+      "path": "espressif__esp-dsp/CONTRIBUTING.md",
+      "sha256": "cfbfbfb8c93abd1358f170df20580e173dc81b6d8b46299b87f0d2a97912fdd0"
+    },
+    {
+      "path": "espressif__esp-dsp/idf_component.yml",
+      "sha256": "b8b2e3392b255ca1e32cba91612983affe7c90b84c719638abae082248412949"
+    },
+    {
+      "path": "espressif__esp-dsp/Kconfig",
+      "sha256": "45fbafd7d589f71bd1621d190aa7349047e64b85dec821b589bba0eef87529f6"
+    },
+    {
+      "path": "espressif__esp-dsp/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "espressif__esp-dsp/README.md",
+      "sha256": "6df37f064a5ba4d5e0fc659b624737118c01ec2daa49ec4769b934710420398f"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/README.md",
+      "sha256": "9283a7db194a6cae06e1b523867b2384b7c07fcdc2b3f0e746487365dcdd02e9"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/.gitignore",
+      "sha256": "4102633155d43fcd1b159493255bfd36d6e0618eb88898d5c1f7f709d51041ea"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/README.md",
+      "sha256": "5f821c82bdd55c09bd5187f11969e8826b843cb1078d7467f526ee26db153d28"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/apps/3d_graphics/3d_graphics.gif",
+      "sha256": "146400da0e3d86cd800f2fda3af14d4439e234ea979255e44fd92dc3693ba40a"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/apps/3d_graphics/CMakeLists.txt",
+      "sha256": "beebfd49ff9c7e87f2ef26e863c7ae0ac3cb2209e7baff1909711379b8e363ea"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/apps/3d_graphics/README.md",
+      "sha256": "754d7453805a220efb0be93d1a0ab9610d2aa80db3702d69e2e3e619890bdb88"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/apps/3d_graphics/main/3d_graphics_demo.cpp",
+      "sha256": "c42e0e66dc6fa9f095b9163c6d25f3d2eaaa2bc8e798c01c590fec0aa957ff01"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/apps/3d_graphics/main/CMakeLists.txt",
+      "sha256": "ba3328f58ea93fa9669a5077e864395b40e2bc1d050dfc680550112d2243da5d"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/apps/3d_graphics/main/idf_component.yml",
+      "sha256": "de47a56e80488bf21bfa1df00c4183a2484d33eedee6c9f6810a7d7a6bc59ca5"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/apps/3d_graphics/main/Kconfig.projbuild",
+      "sha256": "7d94cd39b1be666d23697fa85a80477e87c28d3d742e42330acc95044e91ad69"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/apps/kalman_filter/CMakeLists.txt",
+      "sha256": "01718d487836726c604a86b56d5d4082f166c5b478d769f49180cbd769546e05"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/apps/kalman_filter/kalman_filter.gif",
+      "sha256": "62ad4a164152361e2d8f9af90440aa2f85c1e84d50b78e05c0e8aa83ff500f6e"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/apps/kalman_filter/README.md",
+      "sha256": "e9b79f723c50ffa9a94dc5f949d4f0a91fcc5f714ee220c8539e309be1dff8ad"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/apps/kalman_filter/main/CMakeLists.txt",
+      "sha256": "c36bc043edb0e36375e369ca5e17b094c9a96a70d66f43fa32c6350a7d1360f8"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/apps/kalman_filter/main/idf_component.yml",
+      "sha256": "cf1d7afb9bce403f8556627dc4484cbc7aea12918b43bf6abbce24a55a4080a9"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/apps/kalman_filter/main/kalman_filter_demo.cpp",
+      "sha256": "42b1ef804d607c72097cd2fc864feb04f61caa433beac53f2938b4e03164d0a7"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/apps/kalman_filter/main/Kconfig.projbuild",
+      "sha256": "7d94cd39b1be666d23697fa85a80477e87c28d3d742e42330acc95044e91ad69"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/graphics/.gitignore",
+      "sha256": "40e3db8aba72b2a635a60b2dbd7202fa585e27887fbc1cf9d87641aa4f81f9de"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/graphics/3d_matrix/3d_matrix_data/cube_matrix.h",
+      "sha256": "6f02ed3dcaf1f0f06b5381a26bfe6d952f1f3a6da5b355f814250423a4f19f5d"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/graphics/3d_matrix/3d_matrix_data/esp_logo.c",
+      "sha256": "79b7d1e5bf880c83a2eeb71e4097a0bf8857b3a81e6bf40496b11d4b9f749f5e"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/graphics/3d_matrix/3d_matrix_data/esp_logo.h",
+      "sha256": "3595a2c55e9b99716865d26db2a6c814cee0958ae21c1dce8bcb91069fd6a9f2"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/graphics/3d_matrix/3d_matrix_data/esp_text.c",
+      "sha256": "832218822d4c388ed87dc7f736727868051970865abed2509d7bdab11b433dee"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/graphics/3d_matrix/3d_matrix_data/esp_text.h",
+      "sha256": "86007bb67d76c0a628c334431508e6ef47598f50432bc9d5cd8b2c8aa2730cdd"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/graphics/3d_matrix/3d_matrix_data/image_to_3d_matrix.c",
+      "sha256": "11e74b70e4ce3eeebe1e1aac8107463c8ffdfb5ff81c9dab707bca292d556e41"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/graphics/3d_matrix/3d_matrix_data/image_to_3d_matrix.h",
+      "sha256": "6afc7adcc1202b4e949c8af92b69944c1246c69fc20ec87f962105bbe5e0bc22"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/graphics/3d_matrix/3d_matrix_src/graphics_support.cpp",
+      "sha256": "9a52ad331a1c5824db912e49ca9dcb22c4c1e7b3dc84d5332cef0aa66abbfaa7"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/graphics/3d_matrix/3d_matrix_src/graphics_support.h",
+      "sha256": "b02eeb628619f48c92d3c2dfe50914ef5b151b79d9fad6c71c4519960fdf1b19"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/graphics/img_to_3d_matrix/ImgTo3D.py",
+      "sha256": "c83535c98254dbdd1e39d3a9d941d52336c444ce8e4bf389b3fc725dfc9e401e"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/graphics/img_to_3d_matrix/example/README.md",
+      "sha256": "e72a6637f280425f3a0ce10f2f7a8586c6bd421d3b43fdac2bd4988a19370819"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/graphics/img_to_3d_matrix/example/converted_image/cpu_logo_conv.png",
+      "sha256": "ce3648b0de0ccfcf2226d69d909ea4868063f8ff775debdadba655f2c49227b7"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/graphics/img_to_3d_matrix/example/converted_image/cpu_logo_invert_conv.png",
+      "sha256": "90854cad27c15c9c3c9f9eec2338b51746cee3227474ccf69a80ab5c2afabaa3"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/graphics/img_to_3d_matrix/example/image/cpu_logo.png",
+      "sha256": "04b4bcdf4551ad9b2b051bc2827b8eae0ac15b84be0fa769b68e3bc1e5f943e3"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/graphics/img_to_3d_matrix/templates/template_img_to_3d.c",
+      "sha256": "4fb8322b0964c621571a3fb013ac59b2da4f3b4a32622c16168264b38f193568"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/azure_board_apps/graphics/img_to_3d_matrix/templates/template_img_to_3d.h",
+      "sha256": "3407b7870eb3464106d17b8bac58442951c6243a0dc904dc015fc0b5695e8474"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/lyrat_board_app/CMakeLists.txt",
+      "sha256": "29e4aee085e561bf7ff8d6ce92502ad51028564c428b157a2c510cd5593ccdc2"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/lyrat_board_app/partitions.csv",
+      "sha256": "27ed74ed73c85896e795594d4dc9edda208f31b1795a4cac91fb989c7bae663e"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/lyrat_board_app/README.md",
+      "sha256": "787c6220169073367facd43f5aa0a2d086f20f8130f1ca1ab5fe2507b9ddc42a"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/lyrat_board_app/sdkconfig.defaults",
+      "sha256": "eb65958ffd864486927db13847a59f42307bb3e2c74066c7a66de2fd739ed2f8"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/lyrat_board_app/main/audio_amp_main.c",
+      "sha256": "17a521fcee208113e11e3f9f97f9065bdb49ae5e250ee02203695099eecacf13"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/lyrat_board_app/main/CMakeLists.txt",
+      "sha256": "740d61f49823e87abc98fc66351d2ce9b3beae30599e86f1df337911092fe87c"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/lyrat_board_app/main/idf_component.yml",
+      "sha256": "8e928afa6aee2c6515a556afeec02f3797052ed5901ea53a0d5f89faf86bb3db"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/lyrat_board_app/spiffs/16bit_mono_44_1_khz.wav",
+      "sha256": "02110757bab85dc923e2fdbb543001778c65110ed4110f345b01f46d0812bc2d"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/m5stack_core_s3/apps/3d_graphics/CMakeLists.txt",
+      "sha256": "aed48df399682f92e44fb32a4e69e7d9c2bf15e89c88eaf61fb5cbb0ed081667"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/m5stack_core_s3/apps/3d_graphics/README.md",
+      "sha256": "4f5881ca0ae8463cc8e7ca20f672571fda149d62f0cd44865fb66bb34013cc45"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/m5stack_core_s3/apps/3d_graphics/sdkconfig.defaults",
+      "sha256": "2ef82b475dfb9cc6851cdd368d68e40a65c5533f156efd100b9afb67999051f7"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/m5stack_core_s3/apps/3d_graphics/main/3d_graphics_demo.cpp",
+      "sha256": "b460198830eede6848e18833c0c73fe05be0efb078cb1198bb9ea86655541fd7"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/m5stack_core_s3/apps/3d_graphics/main/CMakeLists.txt",
+      "sha256": "eb96bf18447be00846fd4a035e60a2f34f4932e1853c859bd6a4ad40c012d813"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/m5stack_core_s3/apps/3d_graphics/main/idf_component.yml",
+      "sha256": "1dd1dbbb688f6795c592bd25f8fb3dce0cc1826157452dd0e8b1b27e5cd06b95"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/m5stack_core_s3/apps/3d_graphics/main/init_display.c",
+      "sha256": "596758a59e2054c918ac30e9a1789186408e2b8d7cd3f719392f3cc8f32356f9"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/m5stack_core_s3/apps/kalman_filter/CMakeLists.txt",
+      "sha256": "ca55bb18da1eabcf9088a4b5d735aacfd9465dbf7c0e44ec23c0eac70d24c72e"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/m5stack_core_s3/apps/kalman_filter/README.md",
+      "sha256": "6aaf0dca1e43bb6c47d361c6e4cfaa41cc72120ec145e6ec62a45ad0ffa7bcf4"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/m5stack_core_s3/apps/kalman_filter/sdkconfig.defaults",
+      "sha256": "2ef82b475dfb9cc6851cdd368d68e40a65c5533f156efd100b9afb67999051f7"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/m5stack_core_s3/apps/kalman_filter/main/3d_kalman_demo.cpp",
+      "sha256": "8f6e01d0370ff81e810754715b53b972a3a30f49b3b1031265a9a28ba10e37b7"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/m5stack_core_s3/apps/kalman_filter/main/bmi270_context.c",
+      "sha256": "fb8e94e83dd1b9639e823bbd45477e1afb6b583cc7de121fe2c402b007205e3c"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/m5stack_core_s3/apps/kalman_filter/main/CMakeLists.txt",
+      "sha256": "7c4693fbd7162c5b360864b9e918843ddd5aad75382a69d19a51e93ccc24e860"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/m5stack_core_s3/apps/kalman_filter/main/idf_component.yml",
+      "sha256": "1dd1dbbb688f6795c592bd25f8fb3dce0cc1826157452dd0e8b1b27e5cd06b95"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/spectrum_box_lite/CMakeLists.txt",
+      "sha256": "c42ca96eec0f817d659b2ef8d920a125b25bcb85109af2416fec0e11be74f8e0"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/spectrum_box_lite/README.md",
+      "sha256": "c5992b9d14964e03ec61e0e9821c41290b0aaedee5940c9419742ee8c45e229b"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/spectrum_box_lite/sdkconfig.defaults",
+      "sha256": "983834c7ee83598750aa33e8647bff89088aa18a56d750ed02f68c9232c8bf42"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/spectrum_box_lite/main/CMakeLists.txt",
+      "sha256": "27d6d39ef0cb6a9097984b41e080b09f7ff972339a0bb4ddf771db4001cb9782"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/spectrum_box_lite/main/idf_component.yml",
+      "sha256": "bc73f702e9af35ed371ef8ebabe1357bd70ba32b9c40ab44b7bf3d439b314f45"
+    },
+    {
+      "path": "espressif__esp-dsp/applications/spectrum_box_lite/main/main.c",
+      "sha256": "abfcbf86440a203fa50ec9eef000d8e1943f522b0b72a06aa542a1fe035b6e53"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/README.md",
+      "sha256": "ce96cb4b01bc6e01ca6c55b88f81b6bd09caa9a7ce5ae872e1af661b8ffb2753"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/README.md",
+      "sha256": "9283a7db194a6cae06e1b523867b2384b7c07fcdc2b3f0e746487365dcdd02e9"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/.gitignore",
+      "sha256": "4102633155d43fcd1b159493255bfd36d6e0618eb88898d5c1f7f709d51041ea"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/README.md",
+      "sha256": "5f821c82bdd55c09bd5187f11969e8826b843cb1078d7467f526ee26db153d28"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/apps/3d_graphics/3d_graphics.gif",
+      "sha256": "146400da0e3d86cd800f2fda3af14d4439e234ea979255e44fd92dc3693ba40a"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/apps/3d_graphics/CMakeLists.txt",
+      "sha256": "beebfd49ff9c7e87f2ef26e863c7ae0ac3cb2209e7baff1909711379b8e363ea"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/apps/3d_graphics/README.md",
+      "sha256": "754d7453805a220efb0be93d1a0ab9610d2aa80db3702d69e2e3e619890bdb88"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/apps/3d_graphics/main/3d_graphics_demo.cpp",
+      "sha256": "c42e0e66dc6fa9f095b9163c6d25f3d2eaaa2bc8e798c01c590fec0aa957ff01"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/apps/3d_graphics/main/CMakeLists.txt",
+      "sha256": "ba3328f58ea93fa9669a5077e864395b40e2bc1d050dfc680550112d2243da5d"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/apps/3d_graphics/main/idf_component.yml",
+      "sha256": "de47a56e80488bf21bfa1df00c4183a2484d33eedee6c9f6810a7d7a6bc59ca5"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/apps/3d_graphics/main/Kconfig.projbuild",
+      "sha256": "7d94cd39b1be666d23697fa85a80477e87c28d3d742e42330acc95044e91ad69"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/apps/kalman_filter/CMakeLists.txt",
+      "sha256": "01718d487836726c604a86b56d5d4082f166c5b478d769f49180cbd769546e05"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/apps/kalman_filter/kalman_filter.gif",
+      "sha256": "62ad4a164152361e2d8f9af90440aa2f85c1e84d50b78e05c0e8aa83ff500f6e"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/apps/kalman_filter/README.md",
+      "sha256": "e9b79f723c50ffa9a94dc5f949d4f0a91fcc5f714ee220c8539e309be1dff8ad"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/apps/kalman_filter/main/CMakeLists.txt",
+      "sha256": "c36bc043edb0e36375e369ca5e17b094c9a96a70d66f43fa32c6350a7d1360f8"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/apps/kalman_filter/main/idf_component.yml",
+      "sha256": "cf1d7afb9bce403f8556627dc4484cbc7aea12918b43bf6abbce24a55a4080a9"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/apps/kalman_filter/main/kalman_filter_demo.cpp",
+      "sha256": "42b1ef804d607c72097cd2fc864feb04f61caa433beac53f2938b4e03164d0a7"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/apps/kalman_filter/main/Kconfig.projbuild",
+      "sha256": "7d94cd39b1be666d23697fa85a80477e87c28d3d742e42330acc95044e91ad69"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/graphics/.gitignore",
+      "sha256": "40e3db8aba72b2a635a60b2dbd7202fa585e27887fbc1cf9d87641aa4f81f9de"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/graphics/3d_matrix/3d_matrix_data/cube_matrix.h",
+      "sha256": "6f02ed3dcaf1f0f06b5381a26bfe6d952f1f3a6da5b355f814250423a4f19f5d"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/graphics/3d_matrix/3d_matrix_data/esp_logo.c",
+      "sha256": "79b7d1e5bf880c83a2eeb71e4097a0bf8857b3a81e6bf40496b11d4b9f749f5e"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/graphics/3d_matrix/3d_matrix_data/esp_logo.h",
+      "sha256": "3595a2c55e9b99716865d26db2a6c814cee0958ae21c1dce8bcb91069fd6a9f2"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/graphics/3d_matrix/3d_matrix_data/esp_text.c",
+      "sha256": "832218822d4c388ed87dc7f736727868051970865abed2509d7bdab11b433dee"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/graphics/3d_matrix/3d_matrix_data/esp_text.h",
+      "sha256": "86007bb67d76c0a628c334431508e6ef47598f50432bc9d5cd8b2c8aa2730cdd"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/graphics/3d_matrix/3d_matrix_data/image_to_3d_matrix.c",
+      "sha256": "11e74b70e4ce3eeebe1e1aac8107463c8ffdfb5ff81c9dab707bca292d556e41"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/graphics/3d_matrix/3d_matrix_data/image_to_3d_matrix.h",
+      "sha256": "6afc7adcc1202b4e949c8af92b69944c1246c69fc20ec87f962105bbe5e0bc22"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/graphics/3d_matrix/3d_matrix_src/graphics_support.cpp",
+      "sha256": "9a52ad331a1c5824db912e49ca9dcb22c4c1e7b3dc84d5332cef0aa66abbfaa7"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/graphics/3d_matrix/3d_matrix_src/graphics_support.h",
+      "sha256": "b02eeb628619f48c92d3c2dfe50914ef5b151b79d9fad6c71c4519960fdf1b19"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/graphics/img_to_3d_matrix/ImgTo3D.py",
+      "sha256": "c83535c98254dbdd1e39d3a9d941d52336c444ce8e4bf389b3fc725dfc9e401e"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/graphics/img_to_3d_matrix/example/README.md",
+      "sha256": "e72a6637f280425f3a0ce10f2f7a8586c6bd421d3b43fdac2bd4988a19370819"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/graphics/img_to_3d_matrix/example/converted_image/cpu_logo_conv.png",
+      "sha256": "ce3648b0de0ccfcf2226d69d909ea4868063f8ff775debdadba655f2c49227b7"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/graphics/img_to_3d_matrix/example/converted_image/cpu_logo_invert_conv.png",
+      "sha256": "90854cad27c15c9c3c9f9eec2338b51746cee3227474ccf69a80ab5c2afabaa3"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/graphics/img_to_3d_matrix/example/image/cpu_logo.png",
+      "sha256": "04b4bcdf4551ad9b2b051bc2827b8eae0ac15b84be0fa769b68e3bc1e5f943e3"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/graphics/img_to_3d_matrix/templates/template_img_to_3d.c",
+      "sha256": "4fb8322b0964c621571a3fb013ac59b2da4f3b4a32622c16168264b38f193568"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/azure_board_apps/graphics/img_to_3d_matrix/templates/template_img_to_3d.h",
+      "sha256": "3407b7870eb3464106d17b8bac58442951c6243a0dc904dc015fc0b5695e8474"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/lyrat_board_app/CMakeLists.txt",
+      "sha256": "29e4aee085e561bf7ff8d6ce92502ad51028564c428b157a2c510cd5593ccdc2"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/lyrat_board_app/partitions.csv",
+      "sha256": "27ed74ed73c85896e795594d4dc9edda208f31b1795a4cac91fb989c7bae663e"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/lyrat_board_app/README.md",
+      "sha256": "787c6220169073367facd43f5aa0a2d086f20f8130f1ca1ab5fe2507b9ddc42a"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/lyrat_board_app/sdkconfig.defaults",
+      "sha256": "eb65958ffd864486927db13847a59f42307bb3e2c74066c7a66de2fd739ed2f8"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/lyrat_board_app/main/audio_amp_main.c",
+      "sha256": "17a521fcee208113e11e3f9f97f9065bdb49ae5e250ee02203695099eecacf13"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/lyrat_board_app/main/CMakeLists.txt",
+      "sha256": "740d61f49823e87abc98fc66351d2ce9b3beae30599e86f1df337911092fe87c"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/lyrat_board_app/main/idf_component.yml",
+      "sha256": "8e928afa6aee2c6515a556afeec02f3797052ed5901ea53a0d5f89faf86bb3db"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/lyrat_board_app/spiffs/16bit_mono_44_1_khz.wav",
+      "sha256": "02110757bab85dc923e2fdbb543001778c65110ed4110f345b01f46d0812bc2d"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/m5stack_core_s3/apps/3d_graphics/CMakeLists.txt",
+      "sha256": "aed48df399682f92e44fb32a4e69e7d9c2bf15e89c88eaf61fb5cbb0ed081667"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/m5stack_core_s3/apps/3d_graphics/README.md",
+      "sha256": "4f5881ca0ae8463cc8e7ca20f672571fda149d62f0cd44865fb66bb34013cc45"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/m5stack_core_s3/apps/3d_graphics/sdkconfig.defaults",
+      "sha256": "2ef82b475dfb9cc6851cdd368d68e40a65c5533f156efd100b9afb67999051f7"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/m5stack_core_s3/apps/3d_graphics/main/3d_graphics_demo.cpp",
+      "sha256": "b460198830eede6848e18833c0c73fe05be0efb078cb1198bb9ea86655541fd7"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/m5stack_core_s3/apps/3d_graphics/main/CMakeLists.txt",
+      "sha256": "eb96bf18447be00846fd4a035e60a2f34f4932e1853c859bd6a4ad40c012d813"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/m5stack_core_s3/apps/3d_graphics/main/idf_component.yml",
+      "sha256": "1dd1dbbb688f6795c592bd25f8fb3dce0cc1826157452dd0e8b1b27e5cd06b95"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/m5stack_core_s3/apps/3d_graphics/main/init_display.c",
+      "sha256": "596758a59e2054c918ac30e9a1789186408e2b8d7cd3f719392f3cc8f32356f9"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/m5stack_core_s3/apps/kalman_filter/CMakeLists.txt",
+      "sha256": "ca55bb18da1eabcf9088a4b5d735aacfd9465dbf7c0e44ec23c0eac70d24c72e"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/m5stack_core_s3/apps/kalman_filter/README.md",
+      "sha256": "6aaf0dca1e43bb6c47d361c6e4cfaa41cc72120ec145e6ec62a45ad0ffa7bcf4"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/m5stack_core_s3/apps/kalman_filter/sdkconfig.defaults",
+      "sha256": "2ef82b475dfb9cc6851cdd368d68e40a65c5533f156efd100b9afb67999051f7"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/m5stack_core_s3/apps/kalman_filter/main/3d_kalman_demo.cpp",
+      "sha256": "8f6e01d0370ff81e810754715b53b972a3a30f49b3b1031265a9a28ba10e37b7"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/m5stack_core_s3/apps/kalman_filter/main/bmi270_context.c",
+      "sha256": "fb8e94e83dd1b9639e823bbd45477e1afb6b583cc7de121fe2c402b007205e3c"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/m5stack_core_s3/apps/kalman_filter/main/CMakeLists.txt",
+      "sha256": "7c4693fbd7162c5b360864b9e918843ddd5aad75382a69d19a51e93ccc24e860"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/m5stack_core_s3/apps/kalman_filter/main/idf_component.yml",
+      "sha256": "1dd1dbbb688f6795c592bd25f8fb3dce0cc1826157452dd0e8b1b27e5cd06b95"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/spectrum_box_lite/CMakeLists.txt",
+      "sha256": "c42ca96eec0f817d659b2ef8d920a125b25bcb85109af2416fec0e11be74f8e0"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/spectrum_box_lite/README.md",
+      "sha256": "c5992b9d14964e03ec61e0e9821c41290b0aaedee5940c9419742ee8c45e229b"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/spectrum_box_lite/sdkconfig.defaults",
+      "sha256": "983834c7ee83598750aa33e8647bff89088aa18a56d750ed02f68c9232c8bf42"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/spectrum_box_lite/main/CMakeLists.txt",
+      "sha256": "27d6d39ef0cb6a9097984b41e080b09f7ff972339a0bb4ddf771db4001cb9782"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/spectrum_box_lite/main/idf_component.yml",
+      "sha256": "bc73f702e9af35ed371ef8ebabe1357bd70ba32b9c40ab44b7bf3d439b314f45"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/applications/spectrum_box_lite/main/main.c",
+      "sha256": "abfcbf86440a203fa50ec9eef000d8e1943f522b0b72a06aa542a1fe035b6e53"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/apps/3d_graphics/3d_graphics.gif",
+      "sha256": "146400da0e3d86cd800f2fda3af14d4439e234ea979255e44fd92dc3693ba40a"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/apps/3d_graphics/CMakeLists.txt",
+      "sha256": "beebfd49ff9c7e87f2ef26e863c7ae0ac3cb2209e7baff1909711379b8e363ea"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/apps/3d_graphics/README.md",
+      "sha256": "754d7453805a220efb0be93d1a0ab9610d2aa80db3702d69e2e3e619890bdb88"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/apps/3d_graphics/main/3d_graphics_demo.cpp",
+      "sha256": "c42e0e66dc6fa9f095b9163c6d25f3d2eaaa2bc8e798c01c590fec0aa957ff01"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/apps/3d_graphics/main/CMakeLists.txt",
+      "sha256": "ba3328f58ea93fa9669a5077e864395b40e2bc1d050dfc680550112d2243da5d"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/apps/3d_graphics/main/idf_component.yml",
+      "sha256": "de47a56e80488bf21bfa1df00c4183a2484d33eedee6c9f6810a7d7a6bc59ca5"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/apps/3d_graphics/main/Kconfig.projbuild",
+      "sha256": "7d94cd39b1be666d23697fa85a80477e87c28d3d742e42330acc95044e91ad69"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/apps/kalman_filter/CMakeLists.txt",
+      "sha256": "01718d487836726c604a86b56d5d4082f166c5b478d769f49180cbd769546e05"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/apps/kalman_filter/kalman_filter.gif",
+      "sha256": "62ad4a164152361e2d8f9af90440aa2f85c1e84d50b78e05c0e8aa83ff500f6e"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/apps/kalman_filter/README.md",
+      "sha256": "e9b79f723c50ffa9a94dc5f949d4f0a91fcc5f714ee220c8539e309be1dff8ad"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/apps/kalman_filter/main/CMakeLists.txt",
+      "sha256": "c36bc043edb0e36375e369ca5e17b094c9a96a70d66f43fa32c6350a7d1360f8"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/apps/kalman_filter/main/idf_component.yml",
+      "sha256": "cf1d7afb9bce403f8556627dc4484cbc7aea12918b43bf6abbce24a55a4080a9"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/apps/kalman_filter/main/kalman_filter_demo.cpp",
+      "sha256": "42b1ef804d607c72097cd2fc864feb04f61caa433beac53f2938b4e03164d0a7"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/apps/kalman_filter/main/Kconfig.projbuild",
+      "sha256": "7d94cd39b1be666d23697fa85a80477e87c28d3d742e42330acc95044e91ad69"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/.gitignore",
+      "sha256": "4102633155d43fcd1b159493255bfd36d6e0618eb88898d5c1f7f709d51041ea"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/README.md",
+      "sha256": "5f821c82bdd55c09bd5187f11969e8826b843cb1078d7467f526ee26db153d28"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/apps/3d_graphics/3d_graphics.gif",
+      "sha256": "146400da0e3d86cd800f2fda3af14d4439e234ea979255e44fd92dc3693ba40a"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/apps/3d_graphics/CMakeLists.txt",
+      "sha256": "beebfd49ff9c7e87f2ef26e863c7ae0ac3cb2209e7baff1909711379b8e363ea"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/apps/3d_graphics/README.md",
+      "sha256": "754d7453805a220efb0be93d1a0ab9610d2aa80db3702d69e2e3e619890bdb88"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/apps/3d_graphics/main/3d_graphics_demo.cpp",
+      "sha256": "c42e0e66dc6fa9f095b9163c6d25f3d2eaaa2bc8e798c01c590fec0aa957ff01"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/apps/3d_graphics/main/CMakeLists.txt",
+      "sha256": "ba3328f58ea93fa9669a5077e864395b40e2bc1d050dfc680550112d2243da5d"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/apps/3d_graphics/main/idf_component.yml",
+      "sha256": "de47a56e80488bf21bfa1df00c4183a2484d33eedee6c9f6810a7d7a6bc59ca5"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/apps/3d_graphics/main/Kconfig.projbuild",
+      "sha256": "7d94cd39b1be666d23697fa85a80477e87c28d3d742e42330acc95044e91ad69"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/apps/kalman_filter/CMakeLists.txt",
+      "sha256": "01718d487836726c604a86b56d5d4082f166c5b478d769f49180cbd769546e05"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/apps/kalman_filter/kalman_filter.gif",
+      "sha256": "62ad4a164152361e2d8f9af90440aa2f85c1e84d50b78e05c0e8aa83ff500f6e"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/apps/kalman_filter/README.md",
+      "sha256": "e9b79f723c50ffa9a94dc5f949d4f0a91fcc5f714ee220c8539e309be1dff8ad"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/apps/kalman_filter/main/CMakeLists.txt",
+      "sha256": "c36bc043edb0e36375e369ca5e17b094c9a96a70d66f43fa32c6350a7d1360f8"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/apps/kalman_filter/main/idf_component.yml",
+      "sha256": "cf1d7afb9bce403f8556627dc4484cbc7aea12918b43bf6abbce24a55a4080a9"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/apps/kalman_filter/main/kalman_filter_demo.cpp",
+      "sha256": "42b1ef804d607c72097cd2fc864feb04f61caa433beac53f2938b4e03164d0a7"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/apps/kalman_filter/main/Kconfig.projbuild",
+      "sha256": "7d94cd39b1be666d23697fa85a80477e87c28d3d742e42330acc95044e91ad69"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/graphics/.gitignore",
+      "sha256": "40e3db8aba72b2a635a60b2dbd7202fa585e27887fbc1cf9d87641aa4f81f9de"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/graphics/3d_matrix/3d_matrix_data/cube_matrix.h",
+      "sha256": "6f02ed3dcaf1f0f06b5381a26bfe6d952f1f3a6da5b355f814250423a4f19f5d"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/graphics/3d_matrix/3d_matrix_data/esp_logo.c",
+      "sha256": "79b7d1e5bf880c83a2eeb71e4097a0bf8857b3a81e6bf40496b11d4b9f749f5e"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/graphics/3d_matrix/3d_matrix_data/esp_logo.h",
+      "sha256": "3595a2c55e9b99716865d26db2a6c814cee0958ae21c1dce8bcb91069fd6a9f2"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/graphics/3d_matrix/3d_matrix_data/esp_text.c",
+      "sha256": "832218822d4c388ed87dc7f736727868051970865abed2509d7bdab11b433dee"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/graphics/3d_matrix/3d_matrix_data/esp_text.h",
+      "sha256": "86007bb67d76c0a628c334431508e6ef47598f50432bc9d5cd8b2c8aa2730cdd"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/graphics/3d_matrix/3d_matrix_data/image_to_3d_matrix.c",
+      "sha256": "11e74b70e4ce3eeebe1e1aac8107463c8ffdfb5ff81c9dab707bca292d556e41"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/graphics/3d_matrix/3d_matrix_data/image_to_3d_matrix.h",
+      "sha256": "6afc7adcc1202b4e949c8af92b69944c1246c69fc20ec87f962105bbe5e0bc22"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/graphics/3d_matrix/3d_matrix_src/graphics_support.cpp",
+      "sha256": "9a52ad331a1c5824db912e49ca9dcb22c4c1e7b3dc84d5332cef0aa66abbfaa7"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/graphics/3d_matrix/3d_matrix_src/graphics_support.h",
+      "sha256": "b02eeb628619f48c92d3c2dfe50914ef5b151b79d9fad6c71c4519960fdf1b19"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/graphics/img_to_3d_matrix/ImgTo3D.py",
+      "sha256": "c83535c98254dbdd1e39d3a9d941d52336c444ce8e4bf389b3fc725dfc9e401e"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/graphics/img_to_3d_matrix/example/README.md",
+      "sha256": "e72a6637f280425f3a0ce10f2f7a8586c6bd421d3b43fdac2bd4988a19370819"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/graphics/img_to_3d_matrix/example/converted_image/cpu_logo_conv.png",
+      "sha256": "ce3648b0de0ccfcf2226d69d909ea4868063f8ff775debdadba655f2c49227b7"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/graphics/img_to_3d_matrix/example/converted_image/cpu_logo_invert_conv.png",
+      "sha256": "90854cad27c15c9c3c9f9eec2338b51746cee3227474ccf69a80ab5c2afabaa3"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/graphics/img_to_3d_matrix/example/image/cpu_logo.png",
+      "sha256": "04b4bcdf4551ad9b2b051bc2827b8eae0ac15b84be0fa769b68e3bc1e5f943e3"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/graphics/img_to_3d_matrix/templates/template_img_to_3d.c",
+      "sha256": "4fb8322b0964c621571a3fb013ac59b2da4f3b4a32622c16168264b38f193568"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/azure_board_apps/graphics/img_to_3d_matrix/templates/template_img_to_3d.h",
+      "sha256": "3407b7870eb3464106d17b8bac58442951c6243a0dc904dc015fc0b5695e8474"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/basic_math/CMakeLists.txt",
+      "sha256": "30acf4268b23d882e40b8634cd5f723151710db9937e91e08169cbfc7f75f7b4"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/basic_math/README.md",
+      "sha256": "9cce0951c5ce0d1e3f39682d80f89f148832f9b8fc3668d23647435d8a0429ff"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/basic_math/sdkconfig.defaults",
+      "sha256": "8cd326d00d798843ad4c0d3d89eeffe1dd95b7e1911aae8cf90a4374fbd31b7e"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/basic_math/main/CMakeLists.txt",
+      "sha256": "5340836e5555c9cf923e67b896a8c9a919b8c94a46a0915cd3325377b99645d0"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/basic_math/main/dsps_math_main.c",
+      "sha256": "a5d8a3a5f1737584c64a65728f41239a13bbc8bd2ecf61ad0f4b5362c819d064"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/basic_math/main/idf_component.yml",
+      "sha256": "25efc90c7468eb099f2987c44f2e659778e339d178c036da371e56151069325c"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/conv2d/CMakeLists.txt",
+      "sha256": "5a9e7e7246b967c6dddf2fcac7d74f41aad56151a163e40ceb10d8e06e11d6f3"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/conv2d/README.md",
+      "sha256": "de464d8125698e227176f1cb23e2a6bdf3cc8656adb3f8b06391f33ea7f139af"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/conv2d/sdkconfig.defaults",
+      "sha256": "55d39457e2228c8348631fe01e602f4236fff08767634c4d4c1eaf64326a0847"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/conv2d/main/CMakeLists.txt",
+      "sha256": "dde57bf9968ae054b11d05f9742d7c89321276cc3fbf866a7b6b70e7723a8742"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/conv2d/main/conv2d_main.c",
+      "sha256": "7591755ef0e46a49b4eb9a5019a01e6a03f288ff863d4be52773727059b5f361"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/conv2d/main/idf_component.yml",
+      "sha256": "25efc90c7468eb099f2987c44f2e659778e339d178c036da371e56151069325c"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/dotprod/CMakeLists.txt",
+      "sha256": "3a37bf4ec8a5b5ce7191ef94628bd4206542f67ef81af4112de546691ad72c11"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/dotprod/README.md",
+      "sha256": "62fb7b1f213b4246735cda91c97bc6285bd72087611e4e74bd9ef3e85498bba9"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/dotprod/sdkconfig.defaults",
+      "sha256": "8cd326d00d798843ad4c0d3d89eeffe1dd95b7e1911aae8cf90a4374fbd31b7e"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/dotprod/main/CMakeLists.txt",
+      "sha256": "f98b8bfc3a757863b38e77413a7839736af06add5bd8611140d31b0f7658a291"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/dotprod/main/dsps_dotproduct_main.c",
+      "sha256": "154d1e37a6c05f8a69ef0249db1f0ae658cd587f9794a3268252f73995f87bfd"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/dotprod/main/idf_component.yml",
+      "sha256": "25efc90c7468eb099f2987c44f2e659778e339d178c036da371e56151069325c"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/fft/CMakeLists.txt",
+      "sha256": "df42e9642f5717e6031e46036ba37c50cac554041dcfdd8bec9b468541f02be0"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/fft/README.md",
+      "sha256": "c6d93723775e8148b0017822ec11132317618004c0820b16127ef5cd0b22152a"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/fft/sdkconfig.defaults",
+      "sha256": "8cd326d00d798843ad4c0d3d89eeffe1dd95b7e1911aae8cf90a4374fbd31b7e"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/fft/main/CMakeLists.txt",
+      "sha256": "93a574af2745133ead7fdfb1a1ab63468c218829b34ea1a0c21fb8daa774c700"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/fft/main/dsps_fft_main.c",
+      "sha256": "61492b00bdb3a079936fbea6678208a0f61d0ec815cb524e4098a133aa2425d4"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/fft/main/idf_component.yml",
+      "sha256": "25efc90c7468eb099f2987c44f2e659778e339d178c036da371e56151069325c"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/fft4real/CMakeLists.txt",
+      "sha256": "6b1beb24c146ed3b987900a5720b605afc201c3c14b7107d7fb5dcf2cc90ad41"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/fft4real/README.md",
+      "sha256": "50b8a0821a46d277028d971c020e2ddf951b627b6e0bd01ff4be85c680077df5"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/fft4real/sdkconfig.defaults",
+      "sha256": "8cd326d00d798843ad4c0d3d89eeffe1dd95b7e1911aae8cf90a4374fbd31b7e"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/fft4real/main/CMakeLists.txt",
+      "sha256": "c89607e3a5a89b693e7194a55161264da2fff8f891aa785181d593e66a26cdaa"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/fft4real/main/dsps_fft4real_main.c",
+      "sha256": "f0efdd8cda8f308bd20fe8d436e8eac15d24aae83c0ff3a77c73a1347efc2a5e"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/fft4real/main/idf_component.yml",
+      "sha256": "25efc90c7468eb099f2987c44f2e659778e339d178c036da371e56151069325c"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/fft4real/main/linker.ld",
+      "sha256": "a1f0c7d872c9d25412575a3db0b039b5e9e3e1fd51e4f32d9c29ee07fed8904f"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/fft_window/CMakeLists.txt",
+      "sha256": "2b3ce34b456bd48bbab4d9a5f05bd04f19ef09aa3f56a820b32d4dba1dfd124b"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/fft_window/README.md",
+      "sha256": "7da5b5e255bd739d080263e522fd481c693be2d46a1048bc22a8154d19d982ea"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/fft_window/sdkconfig.defaults",
+      "sha256": "8cd326d00d798843ad4c0d3d89eeffe1dd95b7e1911aae8cf90a4374fbd31b7e"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/fft_window/main/CMakeLists.txt",
+      "sha256": "010fcd698006ac82e5fcabb472520686286b362bf6b5172b6ca2cd9a17434ec8"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/fft_window/main/dsps_window_main.c",
+      "sha256": "d6dc70c15f50c4c150f33fdff6ac12b89fec300c79e7c902a460e901fef08f81"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/fft_window/main/idf_component.yml",
+      "sha256": "25efc90c7468eb099f2987c44f2e659778e339d178c036da371e56151069325c"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/fir/CMakeLists.txt",
+      "sha256": "9cbfd96a9ab7d3ae79073a00571c1f2db8bf5e093b410de2d945f8cd1628f89a"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/fir/README.md",
+      "sha256": "9c208e83411ae5215bd57a8ec0e009d748c230dbc796f210b174a870fba2bed9"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/fir/sdkconfig.defaults",
+      "sha256": "8cd326d00d798843ad4c0d3d89eeffe1dd95b7e1911aae8cf90a4374fbd31b7e"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/fir/main/CMakeLists.txt",
+      "sha256": "60821039151e256d9be62ba7e4c51759a2e6216468e909002701f5d015294bba"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/fir/main/dsps_fir_main.c",
+      "sha256": "096350fe77ea2834365e85f5dfe8602d95a2d917377bab2a42daceed98cccdbf"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/fir/main/idf_component.yml",
+      "sha256": "25efc90c7468eb099f2987c44f2e659778e339d178c036da371e56151069325c"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/iir/CMakeLists.txt",
+      "sha256": "a4243498c66f33139457bf8af3d5b66584a5eb2e5cb8bc3d5a3f170c08895c0d"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/iir/README.md",
+      "sha256": "2b03eafb6af8224af8d35c48fb69a7ca6031cb1589abc207e4b284e05abd0d97"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/iir/sdkconfig.defaults",
+      "sha256": "8cd326d00d798843ad4c0d3d89eeffe1dd95b7e1911aae8cf90a4374fbd31b7e"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/iir/main/CMakeLists.txt",
+      "sha256": "4486b3011f8a9d0a53ff6853b40d1c4263a9c8dde9117ec160d027540edd7a6c"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/iir/main/dsps_iir_main.c",
+      "sha256": "58e8a43efe166407662dbde5fd38f0ea26ca3e9185d3cebcc0baa2617b958ffc"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/iir/main/idf_component.yml",
+      "sha256": "25efc90c7468eb099f2987c44f2e659778e339d178c036da371e56151069325c"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/kalman/CMakeLists.txt",
+      "sha256": "0466121d2d32f1a4155822325dad20eeaa22a74815d29feec0c67a205a79e7f3"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/kalman/README.md",
+      "sha256": "b79d3bf6f3dd9715a84546c79cef9384eb39d6c3f0f76abf7293d7f6236cf748"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/kalman/sdkconfig.defaults",
+      "sha256": "5740d88d016f5cbeeef8ffbce455af374bfd2f5c0acd66a9d803a0a5e63a8e31"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/kalman/main/CMakeLists.txt",
+      "sha256": "3ce70fd917552f6c4576b8367ca6a73b53b8e05a02723e0d543ca5206a2b9bdd"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/kalman/main/ekf_imu13states_main.cpp",
+      "sha256": "e415ffd4d308c316d04333cc222f16f2f7cd896bd822f1b30b50646f2f0391ff"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/kalman/main/idf_component.yml",
+      "sha256": "25efc90c7468eb099f2987c44f2e659778e339d178c036da371e56151069325c"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/lyrat_board_app/CMakeLists.txt",
+      "sha256": "29e4aee085e561bf7ff8d6ce92502ad51028564c428b157a2c510cd5593ccdc2"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/lyrat_board_app/partitions.csv",
+      "sha256": "27ed74ed73c85896e795594d4dc9edda208f31b1795a4cac91fb989c7bae663e"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/lyrat_board_app/README.md",
+      "sha256": "787c6220169073367facd43f5aa0a2d086f20f8130f1ca1ab5fe2507b9ddc42a"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/lyrat_board_app/sdkconfig.defaults",
+      "sha256": "eb65958ffd864486927db13847a59f42307bb3e2c74066c7a66de2fd739ed2f8"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/lyrat_board_app/main/audio_amp_main.c",
+      "sha256": "17a521fcee208113e11e3f9f97f9065bdb49ae5e250ee02203695099eecacf13"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/lyrat_board_app/main/CMakeLists.txt",
+      "sha256": "740d61f49823e87abc98fc66351d2ce9b3beae30599e86f1df337911092fe87c"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/lyrat_board_app/main/idf_component.yml",
+      "sha256": "8e928afa6aee2c6515a556afeec02f3797052ed5901ea53a0d5f89faf86bb3db"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/lyrat_board_app/spiffs/16bit_mono_44_1_khz.wav",
+      "sha256": "02110757bab85dc923e2fdbb543001778c65110ed4110f345b01f46d0812bc2d"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/matrix/CMakeLists.txt",
+      "sha256": "d55c68e338e97258bd9f7d68e2f5af5f73c1633c8554887772a7c5cd3f0e5449"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/matrix/README.md",
+      "sha256": "0d09dfbfadce7aeb43d45766dd6b75b571a0f278164a40eec69af3e0e4923451"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/matrix/sdkconfig.defaults",
+      "sha256": "8cd326d00d798843ad4c0d3d89eeffe1dd95b7e1911aae8cf90a4374fbd31b7e"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/matrix/main/CMakeLists.txt",
+      "sha256": "934615a4c55a017462eecf5c45a1f7591cd8aa064bd95910e407c0fd2712b849"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/matrix/main/dspm_matrix_main.cpp",
+      "sha256": "658ec84f84142e4c5c0c34e9f6e098048e6ba63ede0cff28da2f9a8fcb72c626"
+    },
+    {
+      "path": "espressif__esp-dsp/examples/matrix/main/idf_component.yml",
+      "sha256": "25efc90c7468eb099f2987c44f2e659778e339d178c036da371e56151069325c"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/common/include/dsp_common.h",
+      "sha256": "c37997972d8b0cb206dc23bdd2e51d3b68a19b1ec490445d30c5207bc42b303e"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/common/include/dsp_err.h",
+      "sha256": "a3f4d7382e0214db6b84881181913d5e8f78f874895adda836bb1fd38ee29256"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/common/include/dsp_err_codes.h",
+      "sha256": "949c15c39cad0e26ed510c0e45c05e77524f343c98a11eb6d779ef579423e90a"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/common/include/dsp_platform.h",
+      "sha256": "dd0c98be7565c00fd54d2a6074fbb6a1112fa21aa94be184b40e2e5cb6cde482"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/common/include/dsp_tests.h",
+      "sha256": "edadc718e91bacdffaaf0edb7a6e72be72c937e60e19766a5d5b93aa99497aa8"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/common/include/dsp_types.h",
+      "sha256": "8f499d079ed12a68725adf98a4681eee3c23da5a615b3ea7bdf903a54843dac9"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/common/include/esp_dsp.h",
+      "sha256": "7d7193450f432b6f28bb26ef56dd1cde5854b2885c8ffc115b3d510b5fbf3ca6"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/common/include_sim/esp_attr.h",
+      "sha256": "8da9eafef7b82612199465ccf4ca79b9652d5dc0d3188177446ef894cf345794"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/common/include_sim/esp_err.h",
+      "sha256": "8e2f7447ba0ce2415ac6835fa6ced4b3e59f35645cbe049ee038ef2c882c04e1"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/common/include_sim/esp_log.h",
+      "sha256": "c3681fb6edc0e21686e1260f7187d62df67630ef5f8c011b71a5a8650d883828"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/common/include_sim/sdkconfig.h",
+      "sha256": "cf5d831351e9374ab28b6be6dae1eacb84d1d1a49319e2ca632985fc1812cac0"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/common/misc/aes3_tie_log.c",
+      "sha256": "d33daed1c38c843be1d28615838f8a5a2c25aeb2669e93b36f3fe4411a80c054"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/common/misc/dsps_pwroftwo.cpp",
+      "sha256": "dd9a641a850218a47410fd4083032258e688bec03f6a2cfdf99e71fccc092a29"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/conv/float/dspi_conv_f32_ansi.c",
+      "sha256": "be6068ae1e4e51c48076e9338d99303894f6ce47f3ce296abbd7b25611f8e38b"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/conv/float/dsps_ccorr_f32_ae32.S",
+      "sha256": "af95f13deec06c24e187becc6c3d205f6808ec052d0545d89bb1a02b61555c16"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/conv/float/dsps_ccorr_f32_ansi.c",
+      "sha256": "4186fc645283a49b26739827b6deca876e9903dfb346f5b1bc36cb9ae08e5f51"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/conv/float/dsps_conv_f32_ae32.S",
+      "sha256": "b322d233eed4730ce1d2263738d241b70dbdc7023b11167f6376628edb4e68c9"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/conv/float/dsps_conv_f32_ansi.c",
+      "sha256": "516ea546958d6683b2d3ca7115bce0f2ca2cf7626a7b15517d16b8a6d0dc7e6c"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/conv/float/dsps_conv_f32_m_ae32.S",
+      "sha256": "db5fd4c19ba420c32310279823a5f505c47df32f2b8022f4eb713bc1072364b0"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/conv/float/dsps_corr_f32_ae32.S",
+      "sha256": "172e94f8bca2821133f3a512849c3936fe2690b3cd66a63f1ab5c0579b9eae11"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/conv/float/dsps_corr_f32_ansi.c",
+      "sha256": "5b587964afa29fe40639a7c184ded7e22f9165476adc8c1f38bac036bcae0fd6"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/conv/include/dspi_conv.h",
+      "sha256": "ace2a1960a3bf1708c19eef2f49646ba0c977179e97967771ed39b5ecaa12be9"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/conv/include/dsps_ccorr.h",
+      "sha256": "a75be53ba57820346eb1b2fa6e005a55d8580dfe99039cd92953b9a9f293f1f6"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/conv/include/dsps_conv.h",
+      "sha256": "d119a4c32f7374c47becead7817e0f0da3443736395020f036ffa4eb3dcde07b"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/conv/include/dsps_conv_platform.h",
+      "sha256": "8dffdef9192d652d0266687d3c6827577a3e26d6c4812641c333b5620fa0ebbb"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/conv/include/dsps_corr.h",
+      "sha256": "0f448396d639e3e6f76af1c96a6d176214fe53a7fbad9999d3fb9cf94528bd67"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/conv/test/test_dspi_conv_f32_ansi.c",
+      "sha256": "6d9e64b8a9e807a7bce58e79b424d52ebd1daa0877e829bfb2bd747542a7e4e9"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/conv/test/test_dsps_ccorr_f32_ae32.c",
+      "sha256": "41ed6948b416a41ac785b599a11ee700d6b30cee1c53955cc8d959ca254ae26b"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/conv/test/test_dsps_ccorr_f32_ansi.c",
+      "sha256": "6756c573d4176c70c01609e113a2a2c82a89fa4902953e1115e3fe329fa6a98c"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/conv/test/test_dsps_conv_f32_ae32.c",
+      "sha256": "46acd5a1e2fe12bcaab4ec9502699c0ae9e651994fc990514ecc2305fe6c5741"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/conv/test/test_dsps_conv_f32_ansi.c",
+      "sha256": "689f78ae01cf027f91f535995e5fa3725d31b7f9c18da83c5b608823804b3acd"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/conv/test/test_dsps_corr_f32_ae32.c",
+      "sha256": "c55476ca6e033e79641a22809ea06b698bab81a8dd2b2ed4f86ee0329072a7a9"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/conv/test/test_dsps_corr_f32_ansi.c",
+      "sha256": "5644e5e2fbdb26bd3b19e9d130fca6f32f9c1ea1a591ca625475df86b61cf834"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dct/float/dsps_dctiv_f32.c",
+      "sha256": "7d4393b06cc09b9b5c90398fd4ea5ab032a538cbe9f40f71fdde533506dc065f"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dct/float/dsps_dct_f32.c",
+      "sha256": "8c82cd785f8e1b879208de6cfd4da4b81f489036fc9e4e1a2d266f232208b044"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dct/float/dsps_dstiv_f32.c",
+      "sha256": "f911682db3b59021176dfccf334dcef255a9a8744fb57153919547f7f02cfe7d"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dct/include/dsps_dct.h",
+      "sha256": "1d1490e9bad6d7e913fe3a8a6edb7a4682cf716918eba682c5b3e7266338d0b5"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dct/test/test_dsps_dct_f32.c",
+      "sha256": "db8fcc27078197767a676b08de557855be5efb84610ca318762eb3565f04d061"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/fixed/dspi_dotprod_off_s16_aes3.S",
+      "sha256": "85f9b0b3230635a97bfa8e4904d7201088c4722a0090f860967e776ac9196373"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/fixed/dspi_dotprod_off_s16_ansi.c",
+      "sha256": "046864534ca23b957fe7a21af6504f0a8f06a4500b2a420a63882c71346c47e3"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/fixed/dspi_dotprod_off_s16_arp4.S",
+      "sha256": "1c520270453c695bccf72515db810908984ce0c8bdac704757ca4be5479724a3"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/fixed/dspi_dotprod_off_s8_aes3.S",
+      "sha256": "395d3962ef6602c60f765e25ac3cd0672e77008cd074372a6528aaee3d24a74f"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/fixed/dspi_dotprod_off_s8_ansi.c",
+      "sha256": "828e55033a67b2b3ed6ab47ff6e925b429e09f394d469624bcbc95965710cda0"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/fixed/dspi_dotprod_off_s8_arp4.S",
+      "sha256": "cce6cd190d5bd6a5908b6e4157a2e7ed2263ef1aa8153c37f169ae8c41a345dd"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/fixed/dspi_dotprod_off_u16_aes3.S",
+      "sha256": "bde6a653c7c2b29b8c9ebf0f5b60412fb18c49db613797b166445ec82a93a938"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/fixed/dspi_dotprod_off_u16_ansi.c",
+      "sha256": "b91c2de4d7b82d959ba8423687568cc04f19ff46a2799b7e5f2af76593f4b69e"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/fixed/dspi_dotprod_off_u16_arp4.S",
+      "sha256": "c52fac6f6c322586663a857e7f51e24529088e71d3706427e3a955655c49984b"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/fixed/dspi_dotprod_off_u8_aes3.S",
+      "sha256": "664098218a602b56d909c03bc95588560c757a0bf55f74230454126d1471d946"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/fixed/dspi_dotprod_off_u8_ansi.c",
+      "sha256": "0e6b6928940205cac988b7e2e2e936cce31e5f16a9971c1d538fdd6394e420c2"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/fixed/dspi_dotprod_off_u8_arp4.S",
+      "sha256": "96028851a3c8207ad458825f2cb0835f7c4463560aa1cc1945c54873bdb5891f"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/fixed/dspi_dotprod_s16_aes3.S",
+      "sha256": "4eb6151f7349d3e246d83804cf07bf02e5b75729c89d7686df1143a994b576c3"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/fixed/dspi_dotprod_s16_ansi.c",
+      "sha256": "0725802f0081a288c54b0849258472a691d1d836022df973504cd8c204129144"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/fixed/dspi_dotprod_s16_arp4.S",
+      "sha256": "f5433cd808f1aad3b3ed42a7193b079a76eba02caa7685a1ec40b4187f8434b8"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/fixed/dspi_dotprod_s8_aes3.S",
+      "sha256": "3010d829a9417e418fac8665bcd0f89eeac491414756fe97e6d486e25f169413"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/fixed/dspi_dotprod_s8_ansi.c",
+      "sha256": "86a228c44c3474a665875a33f1e53fa743746f76bc65177a0f83aed066cfc6a4"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/fixed/dspi_dotprod_s8_arp4.S",
+      "sha256": "cfff007d718f2e7f0bd83f7a116763b556843be99f1bf18eeb6486f40885b8c8"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/fixed/dspi_dotprod_u16_aes3.S",
+      "sha256": "5fe5671f71d69eb9c61d01a7d21e797c05c23f1caffc3b37620cb9df50c0c40d"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/fixed/dspi_dotprod_u16_ansi.c",
+      "sha256": "30723b2b81c5943c3eb36b4f51dac01847f2594d6c7af7a85f8f653b73c50696"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/fixed/dspi_dotprod_u16_arp4.S",
+      "sha256": "216e068427d11132964b64f737540d08fc017127216757a0a868c4f97dcce812"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/fixed/dspi_dotprod_u8_aes3.S",
+      "sha256": "388d90e0d045209bf692ef8f4d914a9c8c2051aec41af31dd7ec9004a4b0bbb9"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/fixed/dspi_dotprod_u8_ansi.c",
+      "sha256": "ac28a930021ae4f46284558dfcbbe0709ce22a456631ff599a3234495c0ae024"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/fixed/dspi_dotprod_u8_arp4.S",
+      "sha256": "5db540014863acbe883eb2e463b61b8535a426b42c511495491d8881c5bb2102"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/fixed/dsps_dotprod_s16_ae32.S",
+      "sha256": "fcb30d399c9aaa268862078da87fab38e38da0154da54bd147706f36676235e2"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/fixed/dsps_dotprod_s16_ansi.c",
+      "sha256": "0e04fae36b054ac9c42dcc0e3b6f63657df94e1bf05f606bc04979e2ca62982f"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/fixed/dsps_dotprod_s16_arp4.S",
+      "sha256": "b0990a16ee373aa9b4b9ab2bc659e02c6712ab53862a29731e4260fe9c9bae61"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/fixed/dsps_dotprod_s16_m_ae32.S",
+      "sha256": "0653f1b1dda0f814afebc2f4ee47913668c8faf4f07f1e08f7f43910dbdccd63"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/float/dspi_dotprod_f32_ansi.c",
+      "sha256": "14095504e87fdfb8864617b6ce01b5e07b2ebbd9296f96b9f5c89a62c3947cbe"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/float/dspi_dotprod_off_f32_ansi.c",
+      "sha256": "b5a82d446f2be6d1403f94ce498e2884f042aee2a9f9c2c12a6d41c6990d59de"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/float/dsps_dotprode_f32_ae32.S",
+      "sha256": "779f620800a0a7f17c13b90dd5652b3143721b05001d96eba167672513d9fc50"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/float/dsps_dotprode_f32_ansi.c",
+      "sha256": "9ce61e4e60a0da1b7a132117b2ccdb0e7c406a3acca1b40eb0f1e1cca6f1caa2"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/float/dsps_dotprode_f32_arp4.S",
+      "sha256": "28b217d69da893588fc43ed2b308a0c75fd577a25937f12ca370d848a4967c6f"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/float/dsps_dotprode_f32_m_ae32.S",
+      "sha256": "d79a95b4272f16fbe238b2162960457e62e5f0e33442f22677ab8cf5af2fffd0"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/float/dsps_dotprod_f32_ae32.S",
+      "sha256": "d8192c45f7b138b7191dd45a9bd82da45ee74746808a744b6b38950dd4fcbac7"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/float/dsps_dotprod_f32_aes3.S",
+      "sha256": "4e2cabc4cfd671cd98ec285975d3495983c9dc00db9bdc3257568df464d715a8"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/float/dsps_dotprod_f32_ansi.c",
+      "sha256": "f45f47ddaa5f651dbb76c05d06c2cb77274bc967443453047ba007a59294d7c7"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/float/dsps_dotprod_f32_arp4.S",
+      "sha256": "8b570a4dedf1371c495ffe77bc7a56bdded0ff0c6fe961f3400f4cc2855b61fa"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/float/dsps_dotprod_f32_m_ae32.S",
+      "sha256": "9270dfb4bf88f3593bcd0a2092028b94e555a1d07e17e7986d51b2cf9c311673"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/include/dspi_dotprod.h",
+      "sha256": "adec0e8344a8d574d46c8bb998ba30db89f9f0cb028c675d847a267106ba3fbb"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/include/dspi_dotprod_platform.h",
+      "sha256": "f38ef10d919225ee790b075a57fdbf782fb9f8b870d51d2410ae06681fd72f47"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/include/dsps_dotprod.h",
+      "sha256": "288340a24ecebc64dee959be02c96275cd3ea4eceda8982fe6b3e32ec1a8ed3d"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/include/dsps_dotprod_platform.h",
+      "sha256": "69082a4a31f2c00fbf336efa557c931da0a3a548fdc197453c1c899af16cec12"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/test/test_dotprode_f32.c",
+      "sha256": "65b7eb8bb951966a0991f7a5661ad5b6ac6b4ed112fc94b928ab9fe641aeadec"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/test/test_dotprod_f32.c",
+      "sha256": "a679e5f8af52d5536e59ab8d6acba322fdb153815fd8dc1a0574c937bfc62881"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/test/test_dotprod_s16.c",
+      "sha256": "a87e7a5a53a15c432c94343084016b676edde699affcb5aa4c00732a916363a8"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/test/test_dspi_dotprod_f32_ansi.c",
+      "sha256": "e8e8536f0c44a5c38f72e336ed121c56dcc0562470891d1f26957fa1d6833c3b"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/test/test_dspi_dotprod_off_f32_ansi.c",
+      "sha256": "263edd837eaa45380306215ed7f42d2eddbda097f5e51ac3b123079e4adfeabb"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/test/test_dspi_dotprod_off_s16_aes3.c",
+      "sha256": "af044de4d15a2442262cdef057bc18dc68ef05ecca10691af092d956539a9a17"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/test/test_dspi_dotprod_off_s16_ansi.c",
+      "sha256": "d03f2ff8d4e5d01c4f512bbb0a9516b0970121b1d58a6f870987e6a6ee944b55"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/test/test_dspi_dotprod_off_s8_aes3.c",
+      "sha256": "04949dd6eec78ee7bce866ff2e2633c42b5011fb19668e9de43e44ce364a04a7"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/test/test_dspi_dotprod_off_s8_ansi.c",
+      "sha256": "2fd0f88426b0e70aedf0032ca46f0022e3ee8d36c4e0125b316d82eb0f1357ef"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/test/test_dspi_dotprod_off_u16_aes3.c",
+      "sha256": "ba2734a5ad0ba49aeeb256db1ab5424564b89627a4265b33b6e83805e9aacb12"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/test/test_dspi_dotprod_off_u16_ansi.c",
+      "sha256": "bd8fd65242ec66ad500e3bcaade9c195d5b28ea3523747feb013602c86c8b0cb"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/test/test_dspi_dotprod_off_u8_aes3.c",
+      "sha256": "546efd451dc546fb13d5f6de0f67d0fd4052406cc9ccb96d18cbbb29a62da3fb"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/test/test_dspi_dotprod_off_u8_ansi.c",
+      "sha256": "436f1308151df5d7050ee86463346d66f6f8db58b9d8323834014031f244381a"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/test/test_dspi_dotprod_s16_aes3.c",
+      "sha256": "65c049e43ed94ef44ff227b36c99520a1eae4f21552050f8fe4ebe895a26baa0"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/test/test_dspi_dotprod_s16_ansi.c",
+      "sha256": "5077bc22c6d18ff8f7e852fd0e0218127634eb63ea44f017e752b71542c337eb"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/test/test_dspi_dotprod_s8_aes3.c",
+      "sha256": "925756d46b9bf257e1f176af1c26f7475e767478ea723d20096b91eedaf17541"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/test/test_dspi_dotprod_s8_ansi.c",
+      "sha256": "5bbc8f9b37838f20b58f8b560171db8d78773dbc60124d5a1bb904c9806bb38b"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/test/test_dspi_dotprod_u16_aes3.c",
+      "sha256": "4bb762ec110d110c566cbae482399e214ebb23ac092fe59ef51417f501449d4c"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/test/test_dspi_dotprod_u16_ansi.c",
+      "sha256": "b1ec0aa6de9c188df213f35c84f5496e0d7dc4388fdd0bcc15d5f72ec77689bf"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/test/test_dspi_dotprod_u8_aes3.c",
+      "sha256": "c036236e81d4cd9564887c7253bbec51e78c9f9c52615887b0ef053349e37167"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/dotprod/test/test_dspi_dotprod_u8_ansi.c",
+      "sha256": "9086d363f4b25848be3a2dda1e549ae9d2cfb6de4492ab1a1f3ccd3fcf0739f7"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fft/fixed/dsps_fft2r_sc16_ae32.S",
+      "sha256": "b21c480819194dee978152efb679dabbcb07015436ffa8c5b68565ed0066acae"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fft/fixed/dsps_fft2r_sc16_aes3.S",
+      "sha256": "a0c0fa11ac44cb5862633347838737083e4a7a0eea2593e418f50f153fda3684"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fft/fixed/dsps_fft2r_sc16_ansi.c",
+      "sha256": "5811ef592935a07c24f7e59f955b1dc34b5a1182dfc94e74e8c1be2eb370048a"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fft/fixed/dsps_fft2r_sc16_arp4.S",
+      "sha256": "9b2823715b75a8438cb931f9940405173f5f40e432a1ccedddc10afa07374389"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fft/float/dsps_bit_rev_lookup_fc32_aes3.S",
+      "sha256": "9d173b7a1af6688ab130fd9eae460f894c05146de15c883c076ba88e556d900a"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fft/float/dsps_fft2r_bitrev_tables_fc32.c",
+      "sha256": "5aeffab252b3d597e33c51eee072fac51ac1d1e83187c6a4ae1c89f2cedd7386"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fft/float/dsps_fft2r_fc32_ae32.c",
+      "sha256": "a33fd400a43fef6d3013ae306179022131ed10191044543e50eee2b0aa309f51"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fft/float/dsps_fft2r_fc32_ae32_.S",
+      "sha256": "461ae3c570a23ec5021be19dcba1875eab056bf95a6a896393f2805b461975b4"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fft/float/dsps_fft2r_fc32_aes3_.S",
+      "sha256": "b1a6492aa397fe8f3563d738e258c6a1fd7cf9efc276b33b3a0a3dd7f3647548"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fft/float/dsps_fft2r_fc32_ansi.c",
+      "sha256": "10e9d9916c691a8bc61df0d6cf91c9c4d7ee98240e64dbf059991dac340d3d8c"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fft/float/dsps_fft2r_fc32_arp4.S",
+      "sha256": "a5ecc890827802c0ffaf30f61c15d952d5b519b9be6bc083f87e4b104fd710a6"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fft/float/dsps_fft4r_bitrev_tables_fc32.c",
+      "sha256": "b46bc5b5d3d0532fb586734bca2e56c58cc3a4d65169fa8085d1891d93406a63"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fft/float/dsps_fft4r_fc32_ae32.c",
+      "sha256": "1351148c641ce340074ad27609b85886bc24563f55349c5c37e7a9e050077d80"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fft/float/dsps_fft4r_fc32_ae32_.S",
+      "sha256": "3c771f6af6e83174f968bd9c2856844c6e9557eb495de2cdfdfc32fbb0bef04f"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fft/float/dsps_fft4r_fc32_aes3_.S",
+      "sha256": "49f64870a59f88da8f645ada1bd36764c1864d1c715a7cc2a74c0ac89f3b4b38"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fft/float/dsps_fft4r_fc32_ansi.c",
+      "sha256": "bebc2d5729de5a64055d7eceb8ab4105d729435366ad9f18798613c7b1a22c50"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fft/float/dsps_fft4r_fc32_arp4.S",
+      "sha256": "865a80f593de49d4d9a7bfa185762656c024e52635f6c7e79945394a6ec4c2d9"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fft/include/dsps_fft2r.h",
+      "sha256": "c4a1a7111859fb503fa1068bfa8d985d0cbec3710329424c4d52087b2dde6dbe"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fft/include/dsps_fft2r_platform.h",
+      "sha256": "f8c8ec359abe829ca12e047ce3e5ba449957b1c612c0876555251d6858e47262"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fft/include/dsps_fft4r.h",
+      "sha256": "510fa76ce53f2c03322f65744b27202b0cba83ec74eb06df623c672db67341a3"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fft/include/dsps_fft4r_platform.h",
+      "sha256": "d72e57632e97e06d8be9068db1bafa61cf3526474a1f3b747e6ccc4e8917c746"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fft/include/dsps_fft_tables.h",
+      "sha256": "6aef7ca9d1f674770c9f646b725b752c4bb246c5d5ea8880dbd4821208f37a76"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fft/test/test_dsps_fft2r_fc32_ae32.c",
+      "sha256": "fbf523071059fb314854970c194f09781a37815d3f55669088659692182f6f63"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fft/test/test_dsps_fft2r_fc32_ansi.c",
+      "sha256": "d8d0054760690e24fccc324aad7090b984023425a0c4159f732803182998ea75"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fft/test/test_dsps_fft2r_sc16_ae32.c",
+      "sha256": "2b77e703ec0b3c4a8ddb6e32874393892b5e09e9cb8563dd70a93b04b575028e"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fft/test/test_dsps_fft2r_sc16_ansi.c",
+      "sha256": "73c8e88b7e4ebd928c0ffadf02dadb8e1c3a226e7839ce0caaf7b6772aab4455"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fft/test/test_dsps_fft4r_fc32_ae32.c",
+      "sha256": "c8c93fe40c0e29befd27fe727a9bb31f7e8b5282e133aad22bfa3e7cdd3c4999"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fft/test/test_dsps_fft4r_fc32_ansi.c",
+      "sha256": "1f77d51d8653ce8d245fe3e3d8828970cf3a73c33688c65b5dd556d913bc1eb1"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fft/test_sim/main.c",
+      "sha256": "89b43c06e0f77286c6fb17f692c3f9a64ebc0d1aba0224b62b5ae4b70d139d0a"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fft/test_sim/test_fft2r.c",
+      "sha256": "277748ed238f811ac0799d58be005739d523568a1cac5501bd795ab252bbdc9b"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fir/fixed/dsps_fird_init_s16.c",
+      "sha256": "4cc241ffa94a0576d84846c61f61bebb549877b174d8e2e38157bc24b3d5a94e"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fir/fixed/dsps_fird_s16_ae32.S",
+      "sha256": "33e2cbec8bcb42a422177db0a0a4074a556540bf151c05da89245eb9b298c0b8"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fir/fixed/dsps_fird_s16_aes3.S",
+      "sha256": "2f98475d1e45339d10b0c4007beaa99b650b422730529940113238796f5b6d1c"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fir/fixed/dsps_fird_s16_ansi.c",
+      "sha256": "46bb77821a214112cb4173a3253f0e981ac728b1a117e3bef6b7421963c2b49d"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fir/fixed/dsps_fird_s16_arp4.S",
+      "sha256": "0691e74e8586b480bbe5850d34d8f487324eedf05fad9e9625d3bc3c55ee781b"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fir/fixed/dsps_fir_s16_m_ae32.S",
+      "sha256": "487b737fc0a92681e8b94645cd0050143794cbd42e1943722b4e018990047651"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fir/float/dsps_fird_f32_ae32.S",
+      "sha256": "edf8bdb0756f321aba5731ba441b0218c5f3e9f8387a4b59bbb469e4765c5668"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fir/float/dsps_fird_f32_aes3.S",
+      "sha256": "45acc5226b82b287c873f72c55036d97ee47d22a736f9f449364b1f6e0e92acc"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fir/float/dsps_fird_f32_ansi.c",
+      "sha256": "05f364e480b16632bb85f7f398aa91cc00fa29110712d4b56d6999abe5ec86c3"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fir/float/dsps_fird_f32_arp4.S",
+      "sha256": "cc2921b5c21f3abeefd6187c78feca053fe8d1625655506a5f877f81bafa56d9"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fir/float/dsps_fird_init_f32.c",
+      "sha256": "0a3ea0d93a4945cd02d76e53c82a58bf470fa508aec08e99527140a5a339ceb1"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fir/float/dsps_fir_f32_ae32.S",
+      "sha256": "3c986aec0caa3a81879ef7a8c24fbda75d5437a1ddb7654909eefa1a6b7a3342"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fir/float/dsps_fir_f32_aes3.S",
+      "sha256": "ac6a92c14149006dcb563c3b34de5590911b345a3ec5752c80bbfccd58454976"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fir/float/dsps_fir_f32_ansi.c",
+      "sha256": "d8ca1028e3e47d74b04d217ec54c14446cbe73273b8378cdda1f14e77d26a0a2"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fir/float/dsps_fir_init_f32.c",
+      "sha256": "6da3910ac928241a7542e91bc62e842f586a3403c56dd06dab99c71cf2638b10"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fir/include/dsps_fir.h",
+      "sha256": "b0721c178c7263f1a706e55a736a81d674f7ad503caf58626a5ba507d917a72e"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fir/include/dsps_fir_platform.h",
+      "sha256": "8b798c7971cd380d7c6cad2e20e282d6bfa6179779d1d93e172b0bec353abbf2"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fir/test/test_dsps_fird_f32_ae32.c",
+      "sha256": "edcd861cff333c19e50ea07cde0b3ffeb348df28f6b60644bf5aa8c19844fbb1"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fir/test/test_dsps_fird_f32_ansi.c",
+      "sha256": "1e4e8cad1dc77767ed386eb3e05596444e591a37f52883587724f521026b6719"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fir/test/test_dsps_fird_s16_ae32.c",
+      "sha256": "118eaaacee97c963808d90a1d9d17182eadf335c3c0ea09875a00e2becb7e38a"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fir/test/test_dsps_fird_s16_ansi.c",
+      "sha256": "90c1b1e4c48dc4a77d9e0d71683271b99d4b8370072269e8f63efb8c9dfebc62"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fir/test/test_dsps_fir_f32_ae32.c",
+      "sha256": "2f4e11c38d8fe1d0ef0f867ddd6c2456947cb66e2bc9e01628a39c9456a48891"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fir/test/test_dsps_fir_f32_ansi.c",
+      "sha256": "725041427dcc5226d67a406afb529575b118778a6e56cc45081adf8d49c019e9"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fir/test_sim/main.c",
+      "sha256": "186eb18184547797a71de3fdb5bf250fe87f7818177484227275acb486177443"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/fir/test_sim/test_fir.c",
+      "sha256": "3de1bfc0cfbcd58938bcfcda5a565580b847c28554c231e215b56678b8fee286"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/iir/biquad/dsps_biquad_f32_ae32.S",
+      "sha256": "54fb678320aaa3cf141a4a10dc165dc2a57c59b1e20016312bd12b8e9e792176"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/iir/biquad/dsps_biquad_f32_aes3.S",
+      "sha256": "cf91c8d1f643850dcf0f7643b4bfb4338afe2b595b805c2bf17c8ae614bb21ef"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/iir/biquad/dsps_biquad_f32_ansi.c",
+      "sha256": "ed57aa2d44353c6983b2ea9cb6f6e3fe72ce08fdcd49a697094f4f0a5a45c576"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/iir/biquad/dsps_biquad_f32_arp4.S",
+      "sha256": "0f300d94d80902d4ff1f920f489f075ec2ca841c5a7c8bddfcee662ad97968f8"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/iir/biquad/dsps_biquad_gen_f32.c",
+      "sha256": "671acf0a9cec3939e4d1dbf381d576967f4eca05e01aac4a01d8f91b3a80893e"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/iir/biquad/dsps_biquad_sf32_ae32.S",
+      "sha256": "f1b760c479893ae24b008190cbff2b9f73c501930e0cc1c1ca612341769a98c3"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/iir/biquad/dsps_biquad_sf32_ansi.c",
+      "sha256": "3a3d6dbeea6abf4f20a3c488ad5c5264b4cda1a146582c63e7bfc7d742d7a2ac"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/iir/biquad/dsps_biquad_sf32_arp4.S",
+      "sha256": "36f14ea96cc4246c5043d668439b5f1e791489dbc32088a82e28b87be70dfa4b"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/iir/include/dsps_biquad.h",
+      "sha256": "4272060ce56422edf85918d111b3488730bef93e6dec601dbf6c7bfd8a019465"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/iir/include/dsps_biquad_gen.h",
+      "sha256": "b9d57bfeff1121421f6b932381a29626301b39540ed011f2538b81d7119d6f1a"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/iir/include/dsps_biquad_platform.h",
+      "sha256": "c01247fe0524e4891fbef3d7532e88d1d8133c2d814f15b1f699ff10d4fd7d5c"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/iir/test/test_bq_f32_ae32.c",
+      "sha256": "1456b35aba938a0b1e6c6dd5c958634125197d5b9ab52070e68f9f963a2384f0"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/iir/test/test_bq_f32_ansi.c",
+      "sha256": "eb675ff8ffd2bd446661c7e9f40d4cda5326c7100c8b2722d6a12f5bb5d10776"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/iir/test/test_bq_sf32_ae32.c",
+      "sha256": "690d1acd213dfbc516c67adebec26db506b1506dde3c241b4d72545c8f8002b1"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/iir/test/test_bq_sf32_ansi.c",
+      "sha256": "b2db8d6f31ac1f26e638d0f7ffdb8064de07a81b8a197d314f9ea3789c95bbef"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/iir/test_sim/main.c",
+      "sha256": "cf385a1e649bb6de30f52124b1dce1386635321a961c88329bd292d01ce902e9"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/iir/test_sim/test_iir_biquad.c",
+      "sha256": "32eca0721c084d8638653bda97cd057185709759348bf68ecb2018553d9c8cee"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/kalman/ekf/CMakeLists.txt",
+      "sha256": "e5c3b81ca6f8e9744bf601549c3df1ae8f6e29dad890215472cbed4cf0283cff"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/kalman/ekf/common/ekf.cpp",
+      "sha256": "b3c1b4031ea35d73e304421daf33b65be496e2b552c6a1b91a666c3470b1dd95"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/kalman/ekf/include/ekf.h",
+      "sha256": "9f5ca91f4f7a4af8ceae924617dde4b968896eb06550c69b5fddfc10560f4db3"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/kalman/ekf_imu13states/ekf_imu13states.cpp",
+      "sha256": "aa0895e73afc8fdfb96eac1a5065e79cd50b38a94daf0790b907c0ae82cf15ce"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/kalman/ekf_imu13states/docs/README.md",
+      "sha256": "69be2fa7ddc48e3fb1f1296cfdec2f136f142a20347b1750ff47c41aa03f25ce"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/kalman/ekf_imu13states/include/ekf_imu13states.h",
+      "sha256": "ecd4c68ee2ce2c9f63b9f0663659115fbe8196f4fefb468f32d9cee89d9d2b6b"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/kalman/ekf_imu13states/test/test_ekf_imu13states.cpp",
+      "sha256": "a5d610a41d359e431ceec64f886e0b14c5d1eaa0ba532c98638288774fc7f4bb"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/add/fixed/dsps_add_s16_ae32.S",
+      "sha256": "07c4ca8203a3c59d3fae034f0c6357fc93c6e48f0ad92f5e21943ddea5ab0bde"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/add/fixed/dsps_add_s16_aes3.S",
+      "sha256": "e67e34e2fcf408858af6ace4f7daa6d73a24d7a61888a28290f9b25bbe71fd8d"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/add/fixed/dsps_add_s16_ansi.c",
+      "sha256": "066cfaa46d7bf9503cc7cfa95bedb97806808c6daa7975b11e206d31268ea5b3"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/add/fixed/dsps_add_s8_aes3.S",
+      "sha256": "db54dfb2ddf11cc780374943de9316aa9fe4dc317005a5a960486eb5ee488530"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/add/fixed/dsps_add_s8_ansi.c",
+      "sha256": "4fccf478905d8db9dd218fe81cd3226486e3003df986605a0bd7014a4d1b1455"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/add/float/dsps_add_f32_ae32.S",
+      "sha256": "12a84edbba2ecadd397d31f338f478cd262292f3c9f2f172d9327b7ac55667c4"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/add/float/dsps_add_f32_ansi.c",
+      "sha256": "cc15f7c4de7f1ba7263ad5d326299b12efc736adac52ce9c9fb7e84816a6e364"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/add/include/dsps_add.h",
+      "sha256": "204e8121c54543327aba207286d877eb808dab01610497448ba587675b72aff9"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/add/include/dsps_add_platform.h",
+      "sha256": "040ab19808088f5009c938a936a60392d70d704debac867766d5a496dd8725ba"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/add/test/test_dsps_add_f32_ansi.c",
+      "sha256": "46b971883de581b959a9edda7eddb0c1b201e05d839904d3c75a8219f5696406"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/add/test/test_dsps_add_s16_ae32.c",
+      "sha256": "3b385cec7d3751d2c5c9324fc728512c51fd2214a2be6f483df823ed519cef38"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/add/test/test_dsps_add_s16_aes3.c",
+      "sha256": "a2e77b851f1a27d79412295f546a3a51a4b033f715a4591e4fb3ed1431c7cf18"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/add/test/test_dsps_add_s16_ansi.c",
+      "sha256": "d4a0d19e635e1bf8af842238fcc054a2a20c08f4ae58e4880bfc179a317705c4"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/add/test/test_dsps_add_s8_aes3.c",
+      "sha256": "3cfa8820cc9d085a9ca1c9a1ccc66962d05b8744b71d85edf67c38111d09be05"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/add/test/test_dsps_add_s8_ansi.c",
+      "sha256": "b8ff4ce9ab66b03ce39704f2bc4df0f0c090ba768a64df6415cda6105c0778f3"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/addc/float/dsps_addc_f32_ae32.S",
+      "sha256": "7b4d35658c096abc9be9b1940217a8d33cb01ca47ca7c488e9046e8ad01cc04d"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/addc/float/dsps_addc_f32_ansi.c",
+      "sha256": "ca1992c1da208c7fec9e8bee43414416ff0cd93db3eb9da3b9a5f355dc2082fe"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/addc/include/dsps_addc.h",
+      "sha256": "33e81404ac5c03dc3ea3ab7de6ec5e7bc37892c4f3cac2a1bddf82bae3603d9d"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/addc/include/dsps_addc_platform.h",
+      "sha256": "85e7bfbf8d2657d3621a5405cd4b1c17540a7878526204eba43469031a235f32"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/addc/test/test_dsps_addc_f32_ansi.c",
+      "sha256": "2d455cf781e8455b3077de906e43737e24e24a345ca249814a066f2bac959b99"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/include/dsps_math.h",
+      "sha256": "d07b8ffdf64b96c17ed00c959f9ffddd49687ee00d96f8afbb1e91704906f1e4"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/mul/fixed/dsps_mul_s16_ae32.S",
+      "sha256": "9a3c85d2ea170ad3693a82c5b8a724d079a6409e4c086a30692e86a7ffe919f5"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/mul/fixed/dsps_mul_s16_aes3.S",
+      "sha256": "d1c98ce11da7bc2d7de310cce5c527cf07af5a494aaf5f04ef1980234ea997d2"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/mul/fixed/dsps_mul_s16_ansi.c",
+      "sha256": "ac4dc90315b23c296d100afa909e61a94aefdf1cc7a88fc0500a350b3fbc6b09"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/mul/fixed/dsps_mul_s8_aes3.S",
+      "sha256": "044c7e0f1d3ec866f110513ba959f50054b9c39e3f0abc14802f712ebade704a"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/mul/fixed/dsps_mul_s8_ansi.c",
+      "sha256": "79e9c710e48990e3a069865fbd20353563351f4713fa2e029295a9cd55220e4e"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/mul/float/dsps_mul_f32_ae32.S",
+      "sha256": "197e5835c956cfed993b82bbc41af353b27f34a03510f96f2cc4e3ff2b8c202c"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/mul/float/dsps_mul_f32_ansi.c",
+      "sha256": "95888327d1d3a83d1dac1e199e28a33d1107113507d33d30ac61d73eda71ac55"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/mul/include/dsps_mul.h",
+      "sha256": "fbb07b63a1dd7f6e6a0ba6f92ee89e208e58298be7964e5475909f2a54dcf735"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/mul/include/dsps_mul_platform.h",
+      "sha256": "3f85ab8abdc00759c62442f91e619631f6d941b3749ee4c49ebd79853ad4bee0"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/mul/test/test_dsps_mul_f32_ansi.c",
+      "sha256": "3bec5d6dfd48c56784ab95007f5745117c38db9eba288407e594d428f8d426bd"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/mul/test/test_dsps_mul_s16_ae32.c",
+      "sha256": "2370802e4669d764893d5d5ba0cde6efa217829215986b73fbba5e69a47ab1f4"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/mul/test/test_dsps_mul_s16_aes3.c",
+      "sha256": "8a14b4a43e52cc4a4e0b6665b032f6056f9a98ba6929661628f7d1a35f8ae0ae"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/mul/test/test_dsps_mul_s16_ansi.c",
+      "sha256": "28a108a3e51c9fb4869b330b98ae6d05eaa85f9fef4d30f0edd73d2c5257435d"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/mul/test/test_dsps_mul_s8_aes3.c",
+      "sha256": "b1a0daf6c32f171de5b60d096d5df376df195fd02ca08e98a7305fa149e8672d"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/mul/test/test_dsps_mul_s8_ansi.c",
+      "sha256": "d3da0f1becf648eb9c5174e7f5d61e5d4c21e106474b667f6f84183e244cddb5"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/mulc/fixed/dsps_mulc_s16_ae32.S",
+      "sha256": "7df5b165efb6f352426d877cf1a038a0f80f1715380842aa33f84a6d6e3479d1"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/mulc/fixed/dsps_mulc_s16_ansi.c",
+      "sha256": "447e308234070b93826049da8f76fabb552b127349e4226ee9a33c3722bb410b"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/mulc/float/dsps_mulc_f32_ae32.S",
+      "sha256": "75d6637d248c73af004e8aed3ce352dfb82c0a930c938caa4491466a524fb435"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/mulc/float/dsps_mulc_f32_ansi.c",
+      "sha256": "a32d213288339b419708b80cc96d56fb6fc9245751557598794592a66d6ab9c0"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/mulc/include/dsps_mulc.h",
+      "sha256": "86638fa090c4bb217218ea8ec994de7ff44ab47c500d8fe8a5b82db8ecc4eae3"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/mulc/include/dsps_mulc_platform.h",
+      "sha256": "9d19639a45a4ae9c70687a04ef421cb2a437bf0a6bd523cd838a9956d0df11f7"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/mulc/test/test_dsps_mulc_f32_ansi.c",
+      "sha256": "f6bd58213a41b2c79252e98ef1b50ec67b04fa7d809e6b3499043787aac4e8d9"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/mulc/test/test_dsps_mulc_s16_ae32.c",
+      "sha256": "173e0016a060370df2fa9a08bed85c883e890ce4da80afa275f21030f04051d0"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/mulc/test/test_dsps_mulc_s16_ansi.c",
+      "sha256": "8d62c89bd61c2502a16a8695f024571c4003f5736462a6a1d210e43c27d58d1f"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/sqrt/float/dsps_sqrt_f32_ansi.c",
+      "sha256": "482a5a720389379db034411a7e5e4b22b07a7005281aee45b6c967bcd885c60d"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/sqrt/include/dsps_sqrt.h",
+      "sha256": "1cd6e0aa59d2952cc57f564cbc2712a227958a17fb8fcc2fb60f68e1f2bc619b"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/sqrt/test/test_dsps_sqrt_f32_ansi.c",
+      "sha256": "53805ff348f24a04295522c5f999db7faaf544af0e3febd0814e4284423e64c6"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/sub/fixed/dsps_sub_s16_ae32.S",
+      "sha256": "62363fc0bf952c14b4b6d2efc5513d6cf8af58137938aa7c4da0879e2cbfe062"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/sub/fixed/dsps_sub_s16_aes3.S",
+      "sha256": "f2e854ca589a7bd084a9764ba3c1a3ac70335ccef1f2c65d4f6b477c2e84a25d"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/sub/fixed/dsps_sub_s16_ansi.c",
+      "sha256": "fe08b1567559dbbf253bc12d108aa96361d03e812ec5e71649c2605f1b4b93a4"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/sub/fixed/dsps_sub_s8_aes3.S",
+      "sha256": "a67352319278a32374168a724cd8ea15f83ce5238adeb95683a353f8af667697"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/sub/fixed/dsps_sub_s8_ansi.c",
+      "sha256": "364c4aee6b7c8113ec2d0ed9e2b018e09981ea24db3a1cc14b85d521bf5c05f8"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/sub/float/dsps_sub_f32_ae32.S",
+      "sha256": "e5e2a909e95c0d364acf309772bc5593f2f0e4c8b02fedc2e4026471c905dace"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/sub/float/dsps_sub_f32_ansi.c",
+      "sha256": "7e69f16f5ae7106ed04cc0824b80155140a6724e0b761c256c1bfb965baa0077"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/sub/include/dsps_sub.h",
+      "sha256": "62aad965c650568f3c20708d1926c443366dde6ce57b9ae47aa6536eecdca2cf"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/sub/include/dsps_sub_platform.h",
+      "sha256": "683580efdf928c8b162d87ddf5135bdabf996ec8689ee88d712fa1f36d24a229"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/sub/test/test_dsps_sub_f32_ansi.c",
+      "sha256": "6d69edc676441ff5feffd7be929ed7027e6d81e0349fe35c58e1f902fa1a4b31"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/sub/test/test_dsps_sub_s16_ae32.c",
+      "sha256": "aaa7f2589433a2385ff3e54cf984a05dc554a9201094f350989a4ffc10c6eb75"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/sub/test/test_dsps_sub_s16_aes3.c",
+      "sha256": "0eaafaaf02655c77c12c3a0f9c7ed5e518b851f7211da0085113e2ac31908130"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/sub/test/test_dsps_sub_s16_ansi.c",
+      "sha256": "d24dca769678435eba3421a0189f8727930ef2612b295f4209f6210e81c4000a"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/sub/test/test_dsps_sub_s8_aes3.c",
+      "sha256": "3773ae68f85598773584dd44b33d6a86aac1e5d5a7c560d3c528fc1ba2eeec69"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/math/sub/test/test_dsps_sub_s8_ansi.c",
+      "sha256": "ecfb9ad072326d0ddef5feea1327f26951475a826f79cd1174446e9cd42347b0"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/add/float/dspm_add_f32_ae32.S",
+      "sha256": "4fa1299cde01128e3fd0e79980cc11da20c8d335b644ae40b95cfa44b80fbdd3"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/add/float/dspm_add_f32_ansi.c",
+      "sha256": "7e6c1125293936f72722b89e86c655c29c8a87a079c354267988e981275793a3"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/add/include/dspm_add.h",
+      "sha256": "6e5f3e29713dbf2bbf925ea3a7d1754e4346889fb6b7f94913d9b5c9b6c96bb7"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/add/include/dspm_add_platform.h",
+      "sha256": "1a24d8c96705912bdb024a2e276849939798d0731106975e9c76d991b2d2e9dd"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/add/test/test_dspm_add_f32_ae32.cpp",
+      "sha256": "941d33f4cc9d75fdbb9c09334e7a3a9b3a2ae78b8e948e2eb30eeb772206addf"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/add/test/test_dspm_add_f32_ansi.cpp",
+      "sha256": "89d4697b60993135c8e1dc60e4446b262e0476f725bc0a57903a59c44b87b85a"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/addc/float/dspm_addc_f32_ae32.S",
+      "sha256": "0b3854200b201f77703a548bcd0f2cbcd0158137e6803856b8e4df0c4faad081"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/addc/float/dspm_addc_f32_ansi.c",
+      "sha256": "247ec0088815196d108a9eaab965bb606e91bcc7d8d38785a2c5ba2dd78ced98"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/addc/include/dspm_addc.h",
+      "sha256": "a20726f7628e28052d16778e78e5abf51dfac836e1ada0f6ae117458ec9847da"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/addc/include/dspm_addc_platform.h",
+      "sha256": "6523d20bebe14e20cf55201a25cf3edd6a4e7baf1cc3631ba55002ae6343ce84"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/addc/test/test_dspm_addc_f32_ansi.cpp",
+      "sha256": "c8419cfc87fc44a2a0006187d7afa240607ca5db522ec3923066d3e4316de42e"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/include/dspm_matrix.h",
+      "sha256": "a96bb83b09fe289f3d7b289ef07b1040b2fd290660768c02f6ee83fa907810ea"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/include/mat.h",
+      "sha256": "34e836f376e3c243dc642ea79ae725c1ae08b7a1d4a05bd0cf321ff953c3ae9d"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mat/mat.cpp",
+      "sha256": "a449e1931b302ecfa0e4aeafe085620924f019c3482056dc6436950fc0d5ce32"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/fixed/dspm_mult_s16_ae32.S",
+      "sha256": "df0d49efd06e4fee295a2a207ee3fe84662468e601f0d8d3e36e15567f310ab9"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/fixed/dspm_mult_s16_aes3.S",
+      "sha256": "9bbb744732c06f9ebe42577a36ff4856c1f6cc55d9748e56611fcc3c8b0b9496"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/fixed/dspm_mult_s16_ansi.c",
+      "sha256": "57786c6bbf07f82d4eb06098e7d9f1f501c5eacf935861786a6384138f3481fc"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/fixed/dspm_mult_s16_arp4.S",
+      "sha256": "f497a7e186fc02b3ab96d05964f46bded55b5e9fd20ab4ce59319adc7ff62c14"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/fixed/dspm_mult_s16_m_ae32.S",
+      "sha256": "dd5088db6554a6a779d18984e355246def67ab288a70edce048fd51d336c2fc4"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/fixed/dspm_mult_s16_m_ae32_vector.S",
+      "sha256": "fbd47918377b1aee86fa63a44aeb2350b43810a3f2a69a34f2363d63546e948a"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/float/dspm_mult_3x3x1_f32_ae32.S",
+      "sha256": "78ebd0686df65358433a5619b51c9dc56063737773c96cc7e8172290d097a428"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/float/dspm_mult_3x3x3_f32_ae32.S",
+      "sha256": "0c1cb0c53ec0f51772584c47889478827460809f7e17b72d93bb8e7f47d953ba"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/float/dspm_mult_4x4x1_f32_ae32.S",
+      "sha256": "a0a562fd62526afe6cf6bd47948c53727a18854f7e2cff401641424fa7e134ad"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/float/dspm_mult_4x4x4_f32_ae32.S",
+      "sha256": "60f10826d59487d692327524901f7dd3b084aba947ee77cdee42fa7edb9c96c5"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/float/dspm_mult_ex_f32_ae32.S",
+      "sha256": "16f0ba1843fce01d991f572e970ace6aea4173ad428e3b23cb6ec032b6918641"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/float/dspm_mult_ex_f32_aes3.S",
+      "sha256": "d5613f80153d2a89b58d55ae04cacb22e67bed07a4307760e56d08e1a14937e8"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/float/dspm_mult_ex_f32_ansi.c",
+      "sha256": "133ba9da61125add8a67e4a49339e928cfc4469dcdb392c834b1a12f2d8d4183"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/float/dspm_mult_ex_f32_arp4.S",
+      "sha256": "04c6ea3f7faa37378fe29708503e90c4b858aa885fe441138e974b2cdc045e3c"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/float/dspm_mult_f32_ae32.S",
+      "sha256": "105f6129dbc4fda4cdd006e6b53499c4b8b73369969c2a5dab5c57d2f4a43cf6"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/float/dspm_mult_f32_aes3.S",
+      "sha256": "36fbbe7aeb5302b172607c9fe8c16f6556ffe2e74b927f35c06b4f39300c473a"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/float/dspm_mult_f32_ansi.c",
+      "sha256": "f11bfbd2f8700fbf709f46f784c43114dd7dd1c9819a4c0ed16e3df5d1178820"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/float/dspm_mult_f32_arp4.S",
+      "sha256": "d5dfaf64c766744e255e8d49931c2314be6aa82371d79e979b2781c29e904edb"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/include/dspm_mult.h",
+      "sha256": "c7a3ea97b634ac3575acc377b620cdcd105ea8f53141a6d6a0b0b0059d7458ab"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/include/dspm_mult_platform.h",
+      "sha256": "9e453fb8e1dacc7c4b4390f8e903c11431d02176ccff66f819ba33ea46f9c064"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/test/test_mat_common.cpp",
+      "sha256": "72afb03fb5fa459700321a6b86372dcc2fb4741f870ab86574aba143d7b67dbb"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/test/test_mat_f32.cpp",
+      "sha256": "e79fe3b8b1efdce782e42e599b78c5d6d601492682b2896502eb71c7e5bb5f71"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/test/test_mat_sub_f32.cpp",
+      "sha256": "42bcbeb7c62dd7848b88b864521ad268105bdbb21c07789d3c0b2601b2a7b8b2"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/test/test_mmult_3x3xx_f32_ae32.c",
+      "sha256": "b31dd488439784062f4f2f6527382fb3602483cdb871990ca66c2e334869b534"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/test/test_mmult_4x4xx_f32_ae32.c",
+      "sha256": "8b6dcb01c8e3119b7635d95c7ebb48feebc86b375b8abe9f02ffd9f10f8170bd"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/test/test_mmult_ex_f32_aexx.cpp",
+      "sha256": "921b283bb5ab5515f6c36cffb84f554d8e4fb367e7c81c51a74d8e6efe00e392"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/test/test_mmult_ex_f32_ansi.cpp",
+      "sha256": "f00a0a59c6d994a277c2a53920b247736311ffecbdb46d8a43327b035694a206"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/test/test_mmult_f32_ae32.c",
+      "sha256": "5ffc8268eb5b7ab68de65edfb001b39ceee47a4d37507754312733ad2cb7c5b3"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/test/test_mmult_f32_ansi.c",
+      "sha256": "3da14580935288c083cd8fb79fa6a6803deac79aec7e9056823f417160bc3ac1"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/test/test_mmult_s16_ae32.c",
+      "sha256": "ea2a91292f9efc4f7aa9b79c1fc6e9b5d7e679fcfda9e4d5fd3ee1d483297350"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/test/test_mmult_s16_ansi.c",
+      "sha256": "0386ea7bc66bce7ddc28f3c1b7e71c1c74fe2d0d499c6e22b0dea514bf9808b3"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/test/include/test_mat_common.h",
+      "sha256": "5a71f5d02c08ff7aa1168449b742df54cc1d4c0806e5c4242107e24358c09a33"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/test_sim/main.c",
+      "sha256": "7d22977ce739431bd203c1d4a53ec00c15332e459b849abfcc2c388606e10e1a"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mul/test_sim/test_mmult.c",
+      "sha256": "caff0a83b1291e3a45bc47614acc2c6d5351f2fbb264868f71a3e65cf01fa7a4"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mulc/float/dspm_mulc_f32_ae32.S",
+      "sha256": "6db88c2546ac773f745175025c881f2dc50c6f424ede18a850d5b6abf218de52"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mulc/float/dspm_mulc_f32_ansi.c",
+      "sha256": "3e642f51b9eb0abbb418b7159ea8db6a2f67ce6b808d419de4529d609e1fbfd2"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mulc/include/dspm_mulc.h",
+      "sha256": "d56f79534838741649249be1745acca5a4977c452c0066ca9faddd878c87e6db"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mulc/include/dspm_mulc_platform.h",
+      "sha256": "cafd76333e1404d1daeaf63cbb017e8c57cddf1a4b5ebb0d686b607431fab7af"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/mulc/test/test_dspm_mulc_f32_ansi.cpp",
+      "sha256": "2ab79003a8eb2da538592d35603298931e04e65e74b0021e5a1b994bddd51fc6"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/sub/float/dspm_sub_f32_ae32.S",
+      "sha256": "74961bd504f0d4fe365c96d40e56c803a99c793973197de8ff3324643345608c"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/sub/float/dspm_sub_f32_ansi.c",
+      "sha256": "b8f49f629327da3f514b4f81063cd1543b5708fdc95fe7d09d3f0e817631099f"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/sub/include/dspm_sub.h",
+      "sha256": "744347d67edf42e2be6ceee37939235f68ca14349a9574e45f1955864561eac6"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/sub/include/dspm_sub_platform.h",
+      "sha256": "cd40caf93701aac031e28979da7cb98a76141641b73b2a24d769686bbda4dc6a"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/matrix/sub/test/test_dspm_sub_f32_ansi.cpp",
+      "sha256": "5a29204e08359b53fc5360285020a76bf905170f1fc6fd5f470d023838c634f4"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/support/cplx_gen/dsps_cplx_gen.c",
+      "sha256": "678bf5431cbd29c3594313ef6607a97255da6bd2f63e60f812bf44490d5714e1"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/support/cplx_gen/dsps_cplx_gen.S",
+      "sha256": "e23ad597532c61ff557226e726d2e4ac76d76a95dd47331d81a45bae0e37bf15"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/support/cplx_gen/dsps_cplx_gen_init.c",
+      "sha256": "eb85f4bf7edf9f5538caccd22e134c3aa8452fdca43f1560c71afa3f137808b3"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/support/cplx_gen/test/test_cplx_gen.c",
+      "sha256": "fabfc28c5f63f9d300f696172e3e70b18763d0cb43b0eb2a9138752fb6978144"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/support/include/dsps_cplx_gen.h",
+      "sha256": "b1a6902e9e9b4facb61dc839dd01d7a4ddc0739da8c1e999a065bd88f63520c9"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/support/include/dsps_cplx_gen_platform.h",
+      "sha256": "f8a5fddbb264b155d08faa4948bc9d28ce2bc09bc08ad0e0fd3cfc381682f574"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/support/include/dsps_d_gen.h",
+      "sha256": "af44ac21b7db0f1e951129be82bc69de2fbe8fb623ec2197762c78a9bc0c91cb"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/support/include/dsps_h_gen.h",
+      "sha256": "12beb9c6205d77ce9686153fa40c9ed8c2507cab5dad8671f83dd452035bddff"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/support/include/dsps_sfdr.h",
+      "sha256": "10217d87caa2a5c39965d1bace5a3a31ba4fff56736142682f9a68f20200db63"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/support/include/dsps_snr.h",
+      "sha256": "2a26993141ad3a9c9111a46b89137ceecce679b3bbea3b3d34fda3880c502f01"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/support/include/dsps_tone_gen.h",
+      "sha256": "6c7a3800b311a9b87ccfe1413e63e7d920432a6a88e867c757a553b04d8e6b97"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/support/include/dsps_view.h",
+      "sha256": "8c4cbf6d17aebe1893c62cad9d136459ebc8964adcdf8d5133745766ec8b9565"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/support/mem/esp32s3/dsps_memcpy_aes3.S",
+      "sha256": "52c435175af8c5c8204bb4a9de83976591692ab59367585b38937e0741cd8759"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/support/mem/esp32s3/dsps_memset_aes3.S",
+      "sha256": "08d6388a8f1c10a2f3536d6926415629aa536720cf95bb3d18a11ab3fa379b0e"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/support/mem/include/dsps_mem.h",
+      "sha256": "83a0604f6fe4a0fc137101bf21d26f96fd1716d50789c7916147dbf216d56e8e"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/support/mem/include/dsps_mem_platform.h",
+      "sha256": "4bd1987b5980ea4a36923876ea53208fc7ba344eacc5e8893200b567d4f94f1c"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/support/mem/test/test_dsps_memcpy_memset.c",
+      "sha256": "0cde7c20828468b3de46c44bc23e3e8c25a1d852cfc58c2e43439fd81c1479c4"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/support/misc/dsps_d_gen.c",
+      "sha256": "b0f518ec5c27322d9b7fb7390c7fc56a0a5f0cc13a1c61c1301fe87cd32e7986"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/support/misc/dsps_h_gen.c",
+      "sha256": "ce25585a3b4f2a2f91faeb6a79d56df738f6e70373f80b83af072e7969ce8691"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/support/misc/dsps_tone_gen.c",
+      "sha256": "650cc6001549bc98cb8ccbfe4cff98870d5f477c870b4a70102cae127822dfd5"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/support/sfdr/float/dsps_sfdr_f32.cpp",
+      "sha256": "b7107c37b80ea4aa2a17bed15f4ffae74123604a94b4ac3dd7161a7393526907"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/support/sfdr/test/test_dsps_sfdr_f32.c",
+      "sha256": "41702428c35f26aaac0e8de017c93cd7c06551eec8e100564c82c3ea86b1f2f5"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/support/snr/float/dsps_snr_f32.cpp",
+      "sha256": "7fe5489b48c4b6dfab244f2c93cea77bd51ddbbb598fea4326468159e4d23f86"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/support/snr/test/test_dsps_snr_f32.c",
+      "sha256": "556b08136b11fde7b22dcadb8e4a42c797f7a623e87aea2614f29eebb210045c"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/support/view/dsps_view.cpp",
+      "sha256": "65071b6454b3c672bfd9ed96ebb56a9910cea395e30e5fa50e19a6bbed8b3393"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/support/view/test/test_dsps_view.c",
+      "sha256": "8acc8d4114fffd2ad4dd92c3fb751de86ef83ed5555fd164a576d7f1a5c6d62a"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/windows/blackman/float/dsps_wind_blackman_f32.c",
+      "sha256": "69a23a7405fae1a8fcb0315775d2e22a4a0db54a228e4e63bc1d3730c6081831"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/windows/blackman/include/dsps_wind_blackman.h",
+      "sha256": "abea49be504686d3a63f3b01aec0296447d6e72a3de51ed7b29c10f48511cd0b"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/windows/blackman_harris/float/dsps_wind_blackman_harris_f32.c",
+      "sha256": "b521bcd365102822af1d4ba0d3b55e9df90452d3c39e337c82b062002d9a8b4d"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/windows/blackman_harris/include/dsps_wind_blackman_harris.h",
+      "sha256": "54d22e065290f37084f81932dffa9e79a2fa00fdfdc4ab0408f19d4baf8808dd"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/windows/blackman_nuttall/float/dsps_wind_blackman_nuttall_f32.c",
+      "sha256": "ec48747e9b7994dc62484e06bc90f663e9b24360cda9e0847338f8438bfdc54c"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/windows/blackman_nuttall/include/dsps_wind_blackman_nuttall.h",
+      "sha256": "a4a289765648fc8498630e92dc9aa3a2f557d075dc2c332fdae4a96a33d2a292"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/windows/flat_top/float/dsps_wind_flat_top_f32.c",
+      "sha256": "1cc340c9fe29ee7b7aebd1959a42fbac37ceacfb1da2943df3f36fba35ecc994"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/windows/flat_top/include/dsps_wind_flat_top.h",
+      "sha256": "2316256fe5c1bc95d2f6da032e647b85f89b23cea4dc35716179473d6ff9e4a4"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/windows/hann/float/dsps_wind_hann_f32.c",
+      "sha256": "b05d749eecc268e252247d12b59a06de4f7e4a80d4aeb1fa793f069069248058"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/windows/hann/include/dsps_wind_hann.h",
+      "sha256": "77c777fc558d8fc4e27f90c1ede0669e43c28cf9dedb82fc61ec106483f57dff"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/windows/include/dsps_wind.h",
+      "sha256": "ac26d17e84cac5d88ef80f0f9ca26a3560dc6a89b64f31df625347e97ebf853a"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/windows/nuttall/float/dsps_wind_nuttall_f32.c",
+      "sha256": "89142d43f40d035ae31bd105e9dd1ccc2756dddc052b9cb7f3f1d81fe20a89a6"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/windows/nuttall/include/dsps_wind_nuttall.h",
+      "sha256": "c51f74c79b81bfd5c719385cfd45d75cdddd74bfff20debdb045a1cf9d96c975"
+    },
+    {
+      "path": "espressif__esp-dsp/modules/windows/test/test_wind_f32.c",
+      "sha256": "fcc18c0d5ed5e432206f12640f3f8483038d9b4d640579bf0e215b4c3744f769"
+    },
+    {
+      "path": "espressif__esp-sr/.codespellrc",
+      "sha256": "c1e5dc46f5d386225f6ffe1f7a52ade8e0a438609447e33d590044880fb7a83f"
+    },
+    {
+      "path": "espressif__esp-sr/.component_hash",
+      "sha256": "3b285a09396857e811fc050a006aa2fe9d456db902c470c3be3ff1ff2449e8bb"
+    },
+    {
+      "path": "espressif__esp-sr/.gitignore",
+      "sha256": "d2aa1b8c17e24e8b9a8c9653620e7625ce86bbbbae71656f6fcb1170a032e085"
+    },
+    {
+      "path": "espressif__esp-sr/.pre-commit-config.yaml",
+      "sha256": "fbcca7a876d5bfa4f70c0135b8177071caffb58a3dc16888a8225d36d7482d2d"
+    },
+    {
+      "path": "espressif__esp-sr/CHANGELOG.md",
+      "sha256": "3b1935fc9f9d2ebe0c19678ce3ba7a192c7caf00b59a61e98db15b8a488b49cf"
+    },
+    {
+      "path": "espressif__esp-sr/CHECKSUMS.json",
+      "sha256": "3e7019bb066a60cfc9ba3176e90ca3d817ae417c17ebf15a1047c69ef76737ae"
+    },
+    {
+      "path": "espressif__esp-sr/CMakeLists.txt",
+      "sha256": "948c4549d6d53702220f521f88d6b20858ebc94245873938209a3796ab9e76cc"
+    },
+    {
+      "path": "espressif__esp-sr/component.mk",
+      "sha256": "9bc6a375ebacf4cb4ec52fa344278e78bc4041d118a3a2ea0041050b1437ac12"
+    },
+    {
+      "path": "espressif__esp-sr/conftest.py",
+      "sha256": "0f19842154cfe331125858fe7ca4b29d7b3d9ac800e5650d822f2d564a3a55eb"
+    },
+    {
+      "path": "espressif__esp-sr/idf_component.yml",
+      "sha256": "9e2539de57c5a268561273525e6b6d31dec1bdf687c228292e7710b00ed95272"
+    },
+    {
+      "path": "espressif__esp-sr/Kconfig.projbuild",
+      "sha256": "770f16172b48807802084eed8743ac67e1c27952eaa8fecbf5b469b913e5aa02"
+    },
+    {
+      "path": "espressif__esp-sr/LICENSE",
+      "sha256": "7d916fb00bc0742c47cafb0d0144b67f826d76779730b1cb8796045ea6ba1b9a"
+    },
+    {
+      "path": "espressif__esp-sr/pytest.ini",
+      "sha256": "d8631aeb00a95282ccef18b1350bccae120c3cc06bb821ab1e805e2771dd3f56"
+    },
+    {
+      "path": "espressif__esp-sr/README.md",
+      "sha256": "eacab43b07f1ef98f76f13d138423c895ac571d9b95afe6f1e82a19c1ab7c29a"
+    },
+    {
+      "path": "espressif__esp-sr/esp-tts/esp_tts_chinese/esp32s3/libesp_tts_chinese.a",
+      "sha256": "7034c1075a464ae355eb4452d267e27831ecb519bf4629b85464be03796819f3"
+    },
+    {
+      "path": "espressif__esp-sr/esp-tts/esp_tts_chinese/esp32s3/libvoice_set_xiaole.a",
+      "sha256": "3cf241ca026f7497fec3ea961e83a7e7ccdfc7fa5440811be5e71ebc964fb08e"
+    },
+    {
+      "path": "espressif__esp-sr/esp-tts/esp_tts_chinese/include/esp_tts.h",
+      "sha256": "ef925074e8b8da7a7149a04f3a09cc14899a5415643a47a18dc80bbe270e3a4a"
+    },
+    {
+      "path": "espressif__esp-sr/esp-tts/esp_tts_chinese/include/esp_tts_parser.h",
+      "sha256": "9c5cbe71ee2c2a118e9a1e38c995b990c31315d292731657799b604fd5893447"
+    },
+    {
+      "path": "espressif__esp-sr/esp-tts/esp_tts_chinese/include/esp_tts_player.h",
+      "sha256": "5aa2ce687931f01cb5ba3788e8a9e37df6d6167d73abc108b9c4fc6a80b9112e"
+    },
+    {
+      "path": "espressif__esp-sr/esp-tts/esp_tts_chinese/include/esp_tts_stretcher.h",
+      "sha256": "4b0551818004ab1941a7cd3eed80e55b4a15ab75fd6dbebb02f64179a5b139ff"
+    },
+    {
+      "path": "espressif__esp-sr/esp-tts/esp_tts_chinese/include/esp_tts_voice.h",
+      "sha256": "40496276b98bb25413d3abe015151806f40507ecf26b894e7558547a22eb496e"
+    },
+    {
+      "path": "espressif__esp-sr/esp-tts/esp_tts_chinese/include/esp_tts_voice_template.h",
+      "sha256": "d3e6aebae238a76c55445de63ba93a5d592575e4c6bb5bd9969ddcdb1fcf3bcd"
+    },
+    {
+      "path": "espressif__esp-sr/esp-tts/esp_tts_chinese/include/esp_tts_voice_xiaole.h",
+      "sha256": "b7b9610f9ba1beac20eb0d58ef6b942e3b9099ee8bedb0622b0d4bef5e77e4ae"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/c_speech_features_config.h",
+      "sha256": "905b0469ccfd4f0f97f66566837c85b4470699e624f5c963bd0b2c6736b95394"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/dl_lib.h",
+      "sha256": "8afaa38d0f176eeb53e361bde387669bccacfe08732b1a8a59699ccbdd1c5cfb"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/dl_lib_coefgetter_if.h",
+      "sha256": "558f93ef6393553875d920ac9e1f9dc6c820f40ed99b4ba82626317a43c64d50"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/dl_lib_convq8_queue.h",
+      "sha256": "a0b0d7bd343154d9a3974d4ad58c81ada8a5c4cc82d5384d14479f28aaa6809c"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/dl_lib_convq_queue.h",
+      "sha256": "ed3853c2a17a95670b0488ffd46c52b631b46668a8534b244cf8f905e32ab35a"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/dl_lib_conv_queue.h",
+      "sha256": "3e8e080d36413f8ef7502a1daceb382d61133bb3d6f7e7ba76b3c3bd3a8ac31d"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/dl_lib_matrix.h",
+      "sha256": "e9e31c5c2b27997fe0def78bfdb7ee920875040047dbfa44ace12b7141ea9d7d"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/dl_lib_matrixq.h",
+      "sha256": "7d9d25ed23cda0018d22a1835b6327ff4e742a481d8496f6675e5d7e8ba1f980"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/dl_lib_matrixq8.h",
+      "sha256": "c1e56678d5a65cf1e30a7ce4186513f14e42a76d71a4b779a22ff0c6678d6246"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/esp_aec.h",
+      "sha256": "973cc94833f2797ad5434624f08333d31dbb15213f58faf0a9c9ee3db2a5cd23"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/esp_afe_aec.h",
+      "sha256": "c6af1d3f37e8fce4405e6138122a35e69346384d4562f8eadd674c41af36690a"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/esp_afe_config.h",
+      "sha256": "c145ea08a4aaec0785c6cf2da0faf31625bb11f7efeae2a493eff5980128037b"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/esp_afe_doa.h",
+      "sha256": "22d1d290d3b40d449ecaad1455ae9bdb845cda47a563ed0f59582482ce319af5"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/esp_afe_sr_iface.h",
+      "sha256": "3b7d725cf681c1217538cbeb03871ddf216a9ceb94dc27804d01ad2bf424a34e"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/esp_afe_sr_models.h",
+      "sha256": "96ead6893f831aed6b78c62f2cbd0167c49b0531f5b52f0022cee349d998be3d"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/esp_agc.h",
+      "sha256": "e013b9b2f21cb2c78557e4a60f5671ea4f81033c4eeba8b12bee2efce8c3d4d6"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/esp_doa.h",
+      "sha256": "096958044df9f92a7de235b19ca832110182fee7b994c22967171b38a466f176"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/esp_mase.h",
+      "sha256": "a4e3ad6ee45f30184d9f0949e42bdc2ab8101b0ad1f0b970da10606e46d5608d"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/esp_mfcc_iface.h",
+      "sha256": "9e82754f83d1b3002615eaa6fb03fdcc3942ad07d0fa61ec89e7e17cafe927ed"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/esp_mfcc_models.h",
+      "sha256": "d2654a4ca11aed7f496b7c438e2ea9bb504b8574d8f71c154c037d113bae788a"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/esp_mn_iface.h",
+      "sha256": "74f031979ac525cfee66e088cc9c856052727d562489b64e3bee6be3b5e05349"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/esp_mn_models.h",
+      "sha256": "87de5c35fce529c735ff93b961bf1643db09647608078fc78a1ac2dfab90d97e"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/esp_ns.h",
+      "sha256": "c027230ab1145cd5eb025e8e5ebc4ea7495597cbc41de94b133c9cc8d6ae99b2"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/esp_nsn_iface.h",
+      "sha256": "66dd501469a9709a343bc4dd93c117d9e9fd19c1a7ff87f2c3014566e19057af"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/esp_nsn_models.h",
+      "sha256": "bb2826d863c149553e406e476a55cf1bfc4ebbee52d57ef1243784442b3206ef"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/esp_speech_features.h",
+      "sha256": "0f89d26a1eada074c6896d172dc9de2bb783d2a7a77fcac5a003aa93061ac6cf"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/esp_sr_webrtc.h",
+      "sha256": "1d319609af7904198bc5b4f58d751b5a226897a329dfc0360eba7ea889ebcc7e"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/esp_vad.h",
+      "sha256": "afa170ef12dac8eab504055ba8b38a9bfc9c4f41d6aec8fe3268f8ac0d46cf4b"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/esp_vadn_iface.h",
+      "sha256": "96def58f1b0be11a4826141b35af6f49d6329895224271136048779e1381e79f"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/esp_vadn_models.h",
+      "sha256": "d4fcea705a5a78b57598eb0ebe10a31f7e7a317c6cd8324fade571e1a41df74a"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/esp_wn_iface.h",
+      "sha256": "b80819758d9263a058d5be29339bfeae379355799c84524d518501c5ae151979"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/esp_wn_models.h",
+      "sha256": "893806a239865bd1a42bea5c9b26823340eb9f163a6f193382693de8898fc5c8"
+    },
+    {
+      "path": "espressif__esp-sr/include/esp32s3/flite_g2p.h",
+      "sha256": "6b1b018272ee6e3946aec6c0c7c7f45d02cb6885fe71fa8b16c08123f1a8c25e"
+    },
+    {
+      "path": "espressif__esp-sr/lib/esp32s3/libc_speech_features.a",
+      "sha256": "e1f9f328659c9b8fb02b791e9b98c48288333e26851301ad6e66206400dc3ff8"
+    },
+    {
+      "path": "espressif__esp-sr/lib/esp32s3/libdl_lib.a",
+      "sha256": "0299cea1f4fde129641069c9d180ca92b5657c9c780693dfe961f2b3d7111d8f"
+    },
+    {
+      "path": "espressif__esp-sr/lib/esp32s3/libesp_audio_front_end.a",
+      "sha256": "0f8b45d5fe9267479dbe9a35148b4f0820ae61375d134a886215f535d6fac2dd"
+    },
+    {
+      "path": "espressif__esp-sr/lib/esp32s3/libesp_audio_processor.a",
+      "sha256": "9499e6548944fc39b40b0246719e7a7446d2e839f72f50a9a35e718785334178"
+    },
+    {
+      "path": "espressif__esp-sr/lib/esp32s3/libflite_g2p.a",
+      "sha256": "90c6490bb8c170886bfd475cf5cad9fc3cf61f55920e09805ccc5a525550b291"
+    },
+    {
+      "path": "espressif__esp-sr/lib/esp32s3/libfst.a",
+      "sha256": "32951e3dbcde0a73b3061e99008d7bff13c82356981826e6978d3c7d946c044c"
+    },
+    {
+      "path": "espressif__esp-sr/lib/esp32s3/libhufzip.a",
+      "sha256": "1aa2356377e5f31a754c38f2c214355db33d952d2063cb2a291255ba5691e677"
+    },
+    {
+      "path": "espressif__esp-sr/lib/esp32s3/libmultinet.a",
+      "sha256": "92431596a614dcc2671a8dd36231f4f4fef5f793e232601ee178134759aa910b"
+    },
+    {
+      "path": "espressif__esp-sr/lib/esp32s3/libnsnet.a",
+      "sha256": "185e4ffb73452b27f4c02a05cad876f6f0709051d9e4f9f76534b01bbc79353e"
+    },
+    {
+      "path": "espressif__esp-sr/lib/esp32s3/libvadnet.a",
+      "sha256": "bf68cc6ed4a58a58adece7683f05067de31981ac30e1452c54c9af4692615eac"
+    },
+    {
+      "path": "espressif__esp-sr/lib/esp32s3/libwakenet.a",
+      "sha256": "53333459e780fa3e5df8c6be2e5bc5e296268f74dae5bdae8d812ced5f9bd2bc"
+    },
+    {
+      "path": "espressif__esp-sr/model/movemodel.py",
+      "sha256": "ef121c22dee3f2ecc9e041d00aa4c72b82dfdca2cb746cb32f2d9855acc8888c"
+    },
+    {
+      "path": "espressif__esp-sr/model/pack_model.py",
+      "sha256": "fe753aa8e64f6442459362bb71d29ec714cb271e4aa476b5b3807864ea318346"
+    },
+    {
+      "path": "espressif__esp-sr/model/multinet_model/mn5q8_cn/mn5q8_data",
+      "sha256": "ad8b051c4e995c46b6bbc4c9727d53678aabed1f452afbf2a82bd093317ae8bb"
+    },
+    {
+      "path": "espressif__esp-sr/model/multinet_model/mn5q8_cn/mn5q8_index",
+      "sha256": "252740046c9383f69c2a7d2da04dd1b1fa8069ba06a20cd4f91fe495bfb26eaa"
+    },
+    {
+      "path": "espressif__esp-sr/model/multinet_model/mn5q8_cn/_MODEL_INFO_",
+      "sha256": "b0092f625bf2489b8243916d36647e12aa6349a6b9dd22972c580ab5fa8bdb9f"
+    },
+    {
+      "path": "espressif__esp-sr/src/esp_afe_sr_1mic.ref",
+      "sha256": "2ded841bfe853bf369baa81bb496b888fa72e99969356d18a337cbf1a6983f6a"
+    },
+    {
+      "path": "espressif__esp-sr/src/esp_mn_speech_commands.c",
+      "sha256": "57c14f35dc3107db84d038f9e16d560831106698280895d7bae73a7a3cfd7885"
+    },
+    {
+      "path": "espressif__esp-sr/src/esp_process_sdkconfig.c",
+      "sha256": "201f562996729751e1ad9ec88bc1ad81f51927166bb2131523f8cab3318be812"
+    },
+    {
+      "path": "espressif__esp-sr/src/esp_sr_debug.c",
+      "sha256": "df7c18bb7852fcb7433c2eccda5e29b79db09f196af8f5c46b0f0ddf823b15c5"
+    },
+    {
+      "path": "espressif__esp-sr/src/model_path.c",
+      "sha256": "fe70344f814f14e568db0adf3f2a470ff0c4e023ef7f40519d19736341f6cfa5"
+    },
+    {
+      "path": "espressif__esp-sr/src/include/esp_mn_speech_commands.h",
+      "sha256": "26c86a0195cc24f3e0e8bc26ac9fc346a06cb01828d8d22c8066c60dd4f7b342"
+    },
+    {
+      "path": "espressif__esp-sr/src/include/esp_process_sdkconfig.h",
+      "sha256": "29fd60bf115b59ef4e7e4ddc94168e1ac0eb36053f31c5ee7824bcc3e35f8b7e"
+    },
+    {
+      "path": "espressif__esp-sr/src/include/esp_sr_debug.h",
+      "sha256": "c9ca7a369773218d616446db0e9a09c8405eecb14a15ed385f0de8f5267c9e9e"
+    },
+    {
+      "path": "espressif__esp-sr/src/include/model_path.h",
+      "sha256": "4710e50166b5600c3de98d0f2ebbae5c9167666e3696e2f46bf29d2d20407741"
+    }
+  ]
+}
